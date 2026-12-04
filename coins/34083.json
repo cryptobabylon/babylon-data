@@ -1,0 +1,42 @@
+{
+  "id": 34083,
+  "symbol": "ZEREBRO",
+  "name": "Zerebro",
+  "slug": "zerebro",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zerebro.org"
+    ],
+    "twitter": [
+      "https://twitter.com/0xzerebro"
+    ],
+    "message_board": [
+      "https://warpcast.com/zerebro"
+    ],
+    "explorer": [
+      "https://solscan.io/token/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn"
+    ]
+  },
+  "added": "2024-11-19T16:27:39.000Z",
+  "supply": {
+    "circulating": 999945276.212732,
+    "total": 999945506.103548,
+    "max": 1000000000
+  }
+}

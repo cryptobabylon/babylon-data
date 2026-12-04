@@ -1,0 +1,55 @@
+{
+  "id": 37430,
+  "symbol": "TA",
+  "name": "Trusta.AI",
+  "slug": "trusta-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Identity"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Linea Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x539ae81a166e5e80aed211731563e549c411b140"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x539ae81a166e5e80aed211731563e549c411b140"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.trustalabs.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/TrustaLabs"
+    ],
+    "chat": [
+      "https://t.me/TrustalabsAnn",
+      "https://discord.com/invite/rtwSQxDM6F"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x539ae81a166e5e80aed211731563e549c411b140",
+      "https://lineascan.build/token/0x539ae81a166e5e80aed211731563e549c411b140"
+    ],
+    "technical_doc": [
+      "https://www.trustalabs.ai/whitepaper"
+    ],
+    "announcement": [
+      "https://x.com/binance/status/1946155994557415732"
+    ]
+  },
+  "added": "2025-07-20T07:37:06.000Z",
+  "supply": {
+    "circulating": 426111435,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 3640,
+  "symbol": "LPT",
+  "name": "Livepeer",
+  "slug": "livepeer",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "AI & Big Data",
+      "Distributed Computing",
+      "Video",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Harmony Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x58b6a8a3302369daec383334672404ee733ab239"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0xbd3e698b51d340cc53b0cc549b598c13e0172b7c"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://livepeer.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Livepeer"
+    ],
+    "message_board": [
+      "https://medium.com/livepeer-blog",
+      "https://forum.livepeer.org/"
+    ],
+    "chat": [
+      "https://discord.com/invite/uaPhtyrWsF",
+      "https://t.me/livepeerorg"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x58b6a8a3302369daec383334672404ee733ab239",
+      "https://explorer.livepeer.org/",
+      "https://ethplorer.io/address/0x58b6a8a3302369daec383334672404ee733ab239",
+      "https://hubble.figment.network/livepeer/chains/mainnet"
+    ],
+    "reddit": [
+      "https://reddit.com/r/livepeer"
+    ],
+    "technical_doc": [
+      "https://github.com/livepeer/wiki/blob/master/WHITEPAPER.md"
+    ],
+    "source_code": [
+      "https://github.com/livepeer"
+    ]
+  },
+  "added": "2018-12-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 59669160.02368759,
+    "total": 59669160.02368759
+  }
+}

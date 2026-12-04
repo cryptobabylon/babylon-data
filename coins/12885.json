@@ -1,0 +1,63 @@
+{
+  "id": 12885,
+  "symbol": "ASTR",
+  "name": "Astar",
+  "slug": "astar",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Polkadot",
+      "Astar Ecosystem",
+      "Soneium Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xF27441230EADEaC85B764610325Cc9a0D7859689"
+    },
+    {
+      "chain": "Astar",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://astar.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/AstarNetwork"
+    ],
+    "message_board": [
+      "https://forum.astar.network"
+    ],
+    "chat": [
+      "https://t.me/PlasmAnnouncement",
+      "https://discord.gg/astarnetwork"
+    ],
+    "explorer": [
+      "https://astar.subscan.io",
+      "https://polkadot.js.org/",
+      "https://astar.blockscout.com/",
+      "https://soneium.blockscout.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AstarNetwork/"
+    ],
+    "technical_doc": [
+      "https://docs.astar.network/"
+    ],
+    "source_code": [
+      "https://github.com/AstarNetwork/Astar"
+    ],
+    "announcement": [
+      "https://astar.network/blog/"
+    ]
+  },
+  "added": "2021-10-19T09:53:03.000Z",
+  "supply": {
+    "circulating": 8848138473,
+    "total": 8848916677,
+    "max": 10000000000
+  }
+}

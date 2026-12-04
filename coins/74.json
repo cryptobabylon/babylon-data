@@ -1,0 +1,75 @@
+{
+  "id": 74,
+  "symbol": "DOGE",
+  "name": "Dogecoin",
+  "slug": "dogecoin",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "Scrypt"
+    ],
+    "industry": [
+      "Medium of Exchange",
+      "Memes",
+      "Payments"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "Doge Chain Ecosystem",
+      "Osmosis Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xba2ae424d960c26247dd6c32edc70b295c744c43"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "factory/osmo10pk4crey8fpdyqd62rsau0y02e3rk055w5u005ah6ly7k849k5tsf72x40/alloyed/allDOGE"
+    },
+    {
+      "chain": "Dogechain(EVM)",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "Solana",
+      "address": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://dogecoin.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/dogecoin"
+    ],
+    "chat": [
+      "http://webchat.freenode.net/?nick=Shibe..&channels=%23dogecoin&prompt=1"
+    ],
+    "explorer": [
+      "https://blockchair.com/dogecoin",
+      "http://dogechain.info/chain/Dogecoin",
+      "https://www.oklink.com/doge",
+      "https://explorer.viabtc.com/doge"
+    ],
+    "reddit": [
+      "https://reddit.com/r/dogecoin"
+    ],
+    "technical_doc": [
+      "https://github.com/dogecoin/dogecoin/blob/master/README.md"
+    ],
+    "source_code": [
+      "https://github.com/dogecoin/dogecoin"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=361813.0"
+    ]
+  },
+  "added": "2013-12-15T00:00:00.000Z",
+  "supply": {
+    "circulating": 157013212859.06805,
+    "total": 157013212859.06805
+  }
+}

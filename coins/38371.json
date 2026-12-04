@@ -1,0 +1,61 @@
+{
+  "id": 38371,
+  "symbol": "ZKC",
+  "name": "Boundless",
+  "slug": "boundless",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x000006c2a22ff4a44ff1f5d0f2ed65f781f55555"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x15247e6E23D3923a853cCf15940A20CCdf16e94a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://boundless.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/BoundlessHQ"
+    ],
+    "message_board": [
+      "https://boundless.network/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/boundlessxyz",
+      "https://t.me/boundlessannouncements"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x000006c2a22ff4a44ff1f5d0f2ed65f781f55555",
+      "https://bscscan.com/token/0x15247e6E23D3923a853cCf15940A20CCdf16e94a",
+      "https://explorer.boundless.network/"
+    ],
+    "technical_doc": [
+      "https://read.boundless.network/"
+    ],
+    "source_code": [
+      "https://github.com/boundless-xyz"
+    ],
+    "announcement": [
+      "https://boundless.network/"
+    ]
+  },
+  "added": "2025-09-11T18:26:01.000Z",
+  "supply": {
+    "circulating": 587341467,
+    "total": 1081728619
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": 7278,
+  "symbol": "AAVE",
+  "name": "Aave",
+  "slug": "aave",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "HECO Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Gnosis Chain Ecosystem",
+      "Sora Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9"
+    },
+    {
+      "chain": "HECO",
+      "address": "0x202b4936fe1a82a4965220860ae46d7d3939bb25"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0xDF613aF6B44a31299E48131e9347F034347E2F00"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x6a07A792ab2965C72a5B8088d3a069A7aC3a993B"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x8ce2dee54bb9921a2ae0a63dbb2df8ed88b91dd9"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xd6df932a45c0f255f85145f286ea0b292b21c90b"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfb6115445bff7b52feb98650c87f44907e58f802"
+    },
+    {
+      "chain": "Sora",
+      "address": "0x0091bd8d8295b25cab5a7b8b0e44498e678cfc15d872ede3215f7d4c7635ba36"
+    },
+    {
+      "chain": "Solana",
+      "address": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1"
+    },
+    {
+      "chain": "Near",
+      "address": "7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9.factory.bridge.near"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xba5ddd1f9d7f570dc94a51479a000e3bce967196"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aave.com/",
+      "https://ethlend.io"
+    ],
+    "twitter": [
+      "https://twitter.com/aave"
+    ],
+    "message_board": [
+      "https://medium.com/aave"
+    ],
+    "chat": [
+      "https://aave.com/discord",
+      "https://t.me/Aavesome"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "https://solscan.io/token/3vAs4D1WE6Na4tCgt4BApgFfENbm8WY7q4cSPD1yM4Cg",
+      "https://explorer-mainnet.maticvigil.com/tokens/0xd6df932a45c0f255f85145f286ea0b292b21c90b/token-transfers",
+      "https://scan.hecochain.com/address/0x202b4936fe1a82a4965220860ae46d7d3939bb25"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Aave_Official"
+    ],
+    "technical_doc": [
+      "https://github.com/aave/aave-protocol/blob/master/docs/Aave_Protocol_Whitepaper_v1_0.pdf"
+    ],
+    "source_code": [
+      "https://github.com/aave"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2090735.0"
+    ]
+  },
+  "added": "2020-10-02T00:00:00.000Z",
+  "supply": {
+    "circulating": 15445339.39489114,
+    "total": 16000000
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": 34466,
+  "symbol": "PENGU",
+  "name": "Pudgy Penguins",
+  "slug": "pudgy-penguins",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "HyperEVM Ecosystem",
+      "Abstract Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x6418c0dd099a9fda397c766304cdd918233e8847"
+    },
+    {
+      "chain": "HyperEVM",
+      "address": "0xfa44c2634ff17cbe26dc3007d36bd61c79068c14"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6418c0dd099a9fda397c766304cdd918233e8847"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x74BE72AFFAFbC8de30F0C11247814036314D625f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.pengu.pudgypenguins.com",
+      "https://www.pudgypenguins.com"
+    ],
+    "twitter": [
+      "https://twitter.com/pudgypenguins"
+    ],
+    "message_board": [
+      "https://www.tiktok.com/@pudgykindness"
+    ],
+    "chat": [
+      "https://discord.gg/pudgypenguins",
+      "https://instagram.com/pudgypenguins",
+      "https://giphy.com/pudgypenguins/",
+      "https://www.tiktok.com/@pudgypenguins"
+    ],
+    "facebook": [
+      "https://www.facebook.com/p/Pudgy-Penguins-61556686464196/"
+    ],
+    "explorer": [
+      "https://solscan.io/token/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "https://robinhoodchain.blockscout.com/token/0x74BE72AFFAFbC8de30F0C11247814036314D625f",
+      "https://abscan.org/token/0x9ebe3a824ca958e4b3da772d2065518f009cba62",
+      "https://bscscan.com/token/0x6418c0dd099a9fda397c766304cdd918233e8847",
+      "https://hyperevmscan.io/token/0xfa44c2634ff17cbe26dc3007d36bd61c79068c14"
+    ],
+    "reddit": [
+      "https://reddit.com/r/pudgypenguins"
+    ],
+    "technical_doc": [
+      "https://www.pengu.pudgypenguins.com"
+    ]
+  },
+  "added": "2024-12-17T14:00:00.000Z",
+  "supply": {
+    "circulating": 62860396090.04,
+    "total": 76724221264.3,
+    "max": 88888888888
+  }
+}

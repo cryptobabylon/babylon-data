@@ -1,0 +1,62 @@
+{
+  "id": 34297,
+  "symbol": "F",
+  "name": "SynFutures",
+  "slug": "synfutures",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6e15A54B5EcAc17e58daDedDbe8506a7560252F9"
+    },
+    {
+      "chain": "Base",
+      "address": "0x2c24497d4086490e7ead87cc12597fb50c2e6ed6"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc9cCbd76c2353e593Cc975F13295e8289d04D3Bb"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.synfutures.com/",
+      "https://oyster.synfutures.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/synfuturesdefi"
+    ],
+    "message_board": [
+      "https://medium.com/synfutures/introducing-synfutures-foundation-and-the-f-token-207bf843f0eb"
+    ],
+    "chat": [
+      "https://discord.com/invite/synfutures",
+      "https://t.me/synfutures_Defi",
+      "https://warpcast.com/synfuturesdefi"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6e15A54B5EcAc17e58daDedDbe8506a7560252F9",
+      "https://basescan.org/token/0x2c24497d4086490e7ead87cc12597fb50c2e6ed6",
+      "https://bscscan.com/token/0xc9cCbd76c2353e593Cc975F13295e8289d04D3Bb"
+    ],
+    "technical_doc": [
+      "https://www.synfutures.com/v3-whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://etherscan.io/token/0x6e15A54B5EcAc17e58daDedDbe8506a7560252F9#code"
+    ]
+  },
+  "added": "2024-12-06T10:15:16.000Z",
+  "supply": {
+    "circulating": 5272340433,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

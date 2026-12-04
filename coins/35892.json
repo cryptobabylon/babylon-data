@@ -1,0 +1,41 @@
+{
+  "id": 35892,
+  "symbol": "TUT",
+  "name": "Tutorial",
+  "slug": "tutorial",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xCAAE2A2F939F51d97CdFa9A86e79e3F085b799f3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.tutorialtoken.com"
+    ],
+    "twitter": [
+      "https://twitter.com/tutorialtoken"
+    ],
+    "chat": [
+      "https://t.me/TUTPortal"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xcaae2a2f939f51d97cdfa9a86e79e3f085b799f3"
+    ]
+  },
+  "added": "2025-02-26T10:44:14.000Z",
+  "supply": {
+    "circulating": 830766367.1877284,
+    "total": 830766367.1877284,
+    "max": 1000000000
+  }
+}

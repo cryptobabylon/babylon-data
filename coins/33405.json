@@ -1,0 +1,41 @@
+{
+  "id": 33405,
+  "symbol": "KOMA",
+  "name": "Koma Inu",
+  "slug": "koma-inu",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd5eaAaC47bD1993d661bc087E15dfb079a7f3C19"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://komabnb.com"
+    ],
+    "twitter": [
+      "https://twitter.com/komabnb"
+    ],
+    "chat": [
+      "https://t.me/komabnb"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xd5eaAaC47bD1993d661bc087E15dfb079a7f3C19"
+    ]
+  },
+  "added": "2024-10-11T08:45:17.000Z",
+  "supply": {
+    "circulating": 387462984.5483827,
+    "total": 605954336.8885533,
+    "max": 1000000000
+  }
+}

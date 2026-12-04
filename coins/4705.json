@@ -1,0 +1,51 @@
+{
+  "id": 4705,
+  "symbol": "PAXG",
+  "name": "PAX Gold",
+  "slug": "pax-gold",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x45804880de22913dafe09f4980848ece6ecbaf78"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.paxg.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/paxosglobal"
+    ],
+    "message_board": [
+      "https://www.paxos.com/blog/pax-gold-the-safest-way-to-own-gold-today"
+    ],
+    "chat": [
+      "https://www.linkedin.com/company/paxos"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x45804880de22913dafe09f4980848ece6ecbaf78",
+      "https://solscan.io/token/5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+      "https://www.oklink.com/eth/token/0x45804880de22913dafe09f4980848ece6ecbaf78"
+    ],
+    "technical_doc": [
+      "https://www.paxos.com/pax-gold"
+    ],
+    "source_code": [
+      "https://github.com/paxosglobal/paxos-gold-contract"
+    ],
+    "announcement": [
+      "https://www.paxos.com/newsroom/paxos-launches-pax-gold-physical-gold-on-the-blockchain"
+    ]
+  },
+  "added": "2019-09-26T00:00:00.000Z",
+  "supply": {
+    "circulating": 447315.288111,
+    "total": 447315.288111
+  }
+}

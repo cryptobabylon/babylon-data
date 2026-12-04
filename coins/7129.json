@@ -1,0 +1,112 @@
+{
+  "id": 7129,
+  "symbol": "USTC",
+  "name": "TerraClassicUSD",
+  "slug": "terrausd",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Terra Ecosystem",
+      "Harmony Ecosystem",
+      "Injective Ecosystem",
+      "Oasis Ecosystem",
+      "Moonbeam Ecosystem",
+      "Osmosis Ecosystem",
+      "Secret Ecosystem",
+      "Aurora Ecosystem"
+    ],
+    "industry": [
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa47c8bf37f92aBed4A126BDA807A7b7498661acD"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x23396cf899ca06c4472205fc903bdb4de249d6fc"
+    },
+    {
+      "chain": "Solana",
+      "address": "9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i"
+    },
+    {
+      "chain": "Terra Classic",
+      "address": "uusd"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x846e4d51d7e2043c1a87e0ab7490b93fb940357b"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x692597b009d13C4049a947CAB2239b7d6517875F"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xb599c3590F42f8F995ECfa0f85D2980B76862fc1"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0x224e64ec1bdce3870a6a6c777edd450454068fec"
+    },
+    {
+      "chain": "Moonbeam",
+      "address": "0x085416975fe14c2a731a97ec38b9bf8135231f62"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "IBC/BE1BB42D4BE3C30D50B68D7C41DB4DFCE9678E8EF8C539F6E6A9345048894FCC"
+    },
+    {
+      "chain": "Oasis Network",
+      "address": "0xa1E73c01E0cF7930F5e91CB291031739FE5Ad6C2"
+    },
+    {
+      "chain": "Secret",
+      "address": "secret129h4vu66y3gry6wzwa24rw0vtqjyn8tujuwtn9"
+    },
+    {
+      "chain": "Aurora",
+      "address": "0x5ce9f0b6afb36135b5ddbf11705ceb65e634a9dc"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.terra-classic.io"
+    ],
+    "twitter": [
+      "https://twitter.com/terra_money"
+    ],
+    "message_board": [
+      "https://medium.com/terra-money"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xa47c8bf37f92aBed4A126BDA807A7b7498661acD",
+      "https://finder.terra.money",
+      "https://solscan.io/token/9vMJfxuKxXBoEa7rM12mYLMwTacLMLDJqHozw96WQL8i"
+    ],
+    "technical_doc": [
+      "https://classic-docs.terra.money"
+    ],
+    "source_code": [
+      "https://github.com/classic-terra"
+    ],
+    "announcement": [
+      "https://t.me/terra_announcements"
+    ]
+  },
+  "added": "2020-09-21T00:00:00.000Z",
+  "supply": {
+    "circulating": 5571896949.588683,
+    "total": 6071030831.447142,
+    "max": 6071030831.447142
+  }
+}

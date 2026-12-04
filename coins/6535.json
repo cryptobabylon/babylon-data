@@ -1,0 +1,58 @@
+{
+  "id": 6535,
+  "symbol": "NEAR",
+  "name": "NEAR Protocol",
+  "slug": "near-protocol",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Near Protocol Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x85f17cf997934a597031b2e18a9ab6ebd4b9f6a4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://near.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/NEARProtocol"
+    ],
+    "message_board": [
+      "https://near.org/blog/",
+      "https://medium.com/nearprotocol"
+    ],
+    "chat": [
+      "https://t.me/cryptonear",
+      "https://near.org/wechat/"
+    ],
+    "explorer": [
+      "https://nearblocks.io/",
+      "https://getblock.io/explorers/near/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/nearprotocol/"
+    ],
+    "technical_doc": [
+      "https://near.org/papers/the-official-near-white-paper"
+    ],
+    "source_code": [
+      "https://github.com/near"
+    ],
+    "announcement": [
+      "https://near.org/blog"
+    ]
+  },
+  "added": "2020-08-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 1313442781,
+    "total": 1313442781
+  }
+}

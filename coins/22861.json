@@ -1,0 +1,59 @@
+{
+  "id": 22861,
+  "symbol": "TIA",
+  "name": "Celestia",
+  "slug": "celestia",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/D79E7D83AB399BFFF93433E54FAA480C191248FC556924A2A8351AE2638B3877"
+    },
+    {
+      "chain": "Injective",
+      "address": "ibc/F51BB221BAA275F2EBF654F70B005627D7E713AFFD6D86AFD1E43CAA886149F4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.celestia.org"
+    ],
+    "twitter": [
+      "https://twitter.com/celestia"
+    ],
+    "message_board": [
+      "https://blog.celestia.org/"
+    ],
+    "chat": [
+      "https://t.me/CelestiaCommunity",
+      "https://discord.com/invite/YsnTPcSfWQ",
+      "https://www.youtube.com/watch?v=r1Ftl24xu6Q"
+    ],
+    "explorer": [
+      "https://celenium.io",
+      "https://mintscan.io/celestia"
+    ],
+    "reddit": [
+      "https://reddit.com/r/CelestiaNetwork"
+    ],
+    "technical_doc": [
+      "https://arxiv.org/abs/1905.09274"
+    ],
+    "source_code": [
+      "https://github.com/celestiaorg"
+    ],
+    "announcement": [
+      "https://blog.celestia.org/"
+    ]
+  },
+  "added": "2023-10-31T16:51:41.000Z",
+  "supply": {
+    "circulating": 996484173.15712,
+    "total": 1182989668.794107
+  }
+}

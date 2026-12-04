@@ -1,0 +1,68 @@
+{
+  "id": 2010,
+  "symbol": "ADA",
+  "name": "Cardano",
+  "slug": "cardano",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DPoS",
+      "PoS"
+    ],
+    "industry": [
+      "Research"
+    ],
+    "platform": [
+      "Cardano Ecosystem",
+      "Cardano"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.cardano.org"
+    ],
+    "twitter": [
+      "https://twitter.com/cardano"
+    ],
+    "message_board": [
+      "https://cardano.org/news/atom.xml",
+      "https://forum.cardano.org/"
+    ],
+    "chat": [
+      "https://t.me/Cardano"
+    ],
+    "facebook": [
+      "https://www.facebook.com/groups/CardanoCommunity/"
+    ],
+    "explorer": [
+      "https://explorer.cardano.org",
+      "https://cardanoscan.io/",
+      "https://blockchair.com/cardano",
+      "https://bscscan.com/token/0x3ee2200efb3400fabb9aacf31297cbdd1d435d47"
+    ],
+    "reddit": [
+      "https://reddit.com/r/cardano"
+    ],
+    "technical_doc": [
+      "https://developers.cardano.org/"
+    ],
+    "source_code": [
+      "https://cardanoupdates.com/"
+    ],
+    "announcement": [
+      "https://t.me/CardanoAnnouncements"
+    ]
+  },
+  "added": "2017-10-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 36834864193.19914,
+    "total": 44994575661.16076,
+    "max": 45000000000
+  }
+}

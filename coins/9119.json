@@ -1,0 +1,61 @@
+{
+  "id": 9119,
+  "symbol": "TLM",
+  "name": "Alien Worlds",
+  "slug": "alien-worlds",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Entertainment"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x888888848B652B3E3a0f34c96E00EEC0F3a23F72"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2222227e22102fe3322098e4cbfe18cfebd57c95"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://alienworlds.io",
+      "https://play.alienworlds.io"
+    ],
+    "twitter": [
+      "https://twitter.com/AlienWorlds"
+    ],
+    "message_board": [
+      "https://alienworlds.medium.io"
+    ],
+    "chat": [
+      "https://discord.io/alienworlds",
+      "https://t.me/AlienWorldsOffical"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x888888848B652B3E3a0f34c96E00EEC0F3a23F72",
+      "https://wax.bloks.io/tokens/TLM-wax-alien.worlds",
+      "https://ethplorer.io/address/0x888888848B652B3E3a0f34c96E00EEC0F3a23F72",
+      "https://bscscan.com/token/0x2222227e22102fe3322098e4cbfe18cfebd57c95"
+    ],
+    "technical_doc": [
+      "https://docs.google.com/document/d/1JiA97Y3JZMcC6HG2VPXEiZDd7UtA5yJSRUY2DQ5VSRI/edit?usp=sharing"
+    ],
+    "source_code": [
+      "https://github.com/Alien-Worlds/"
+    ]
+  },
+  "added": "2021-04-06T00:00:00.000Z",
+  "supply": {
+    "circulating": 7095917284.9449005,
+    "total": 7147447922.5115,
+    "max": 10000000000
+  }
+}

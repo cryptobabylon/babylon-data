@@ -1,0 +1,56 @@
+{
+  "id": 4558,
+  "symbol": "FLOW",
+  "name": "Flow",
+  "slug": "flow",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Flow Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x5c147e74D63B1D31AA3Fd78Eb229B65161983B2b"
+    },
+    {
+      "chain": "Flow",
+      "address": "A.1654653399040a61.FlowToken.Vault"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://flow.com"
+    ],
+    "twitter": [
+      "https://twitter.com/flow_blockchain"
+    ],
+    "message_board": [
+      "https://www.flow.com/blog"
+    ],
+    "chat": [
+      "http://discord.gg/flow",
+      "https://t.me/flow_blockchain"
+    ],
+    "explorer": [
+      "https://www.flowscan.io/",
+      "https://evm.flowscan.io/",
+      "https://www.flowscan.io/ft/token/A.1654653399040a61.FlowToken.Vault"
+    ],
+    "technical_doc": [
+      "https://www.flow.com/technical-paper"
+    ],
+    "source_code": [
+      "https://github.com/onflow"
+    ],
+    "announcement": [
+      "https://www.flow.com/blog"
+    ]
+  },
+  "added": "2021-01-27T00:00:00.000Z",
+  "supply": {
+    "circulating": 1707589361.479332,
+    "total": 1707589361.479332
+  }
+}

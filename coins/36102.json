@@ -1,0 +1,55 @@
+{
+  "id": 36102,
+  "symbol": "PARTI",
+  "name": "Particle Network",
+  "slug": "particle-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x59264f02D301281f3393e1385c0aEFd446Eb0F00"
+    },
+    {
+      "chain": "Base",
+      "address": "0x59264f02D301281f3393e1385c0aEFd446Eb0F00"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://particle.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/ParticleNtwrk"
+    ],
+    "message_board": [
+      "https://blog.particle.network/"
+    ],
+    "chat": [
+      "https://discord.com/invite/particlenetwork"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x59264f02D301281f3393e1385c0aEFd446Eb0F00",
+      "https://basescan.org/token/0x59264f02D301281f3393e1385c0aEFd446Eb0F00"
+    ],
+    "technical_doc": [
+      "https://whitepaper.particle.network/"
+    ],
+    "source_code": [
+      "https://github.com/Particle-Network/"
+    ],
+    "announcement": [
+      "https://x.com/okx/status/1904111468871901369"
+    ]
+  },
+  "added": "2025-03-24T02:22:29.000Z",
+  "supply": {
+    "circulating": 680033320.9999996,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": 4006,
+  "symbol": "AWE",
+  "name": "AWE",
+  "slug": "awe-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Payments"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x1B4617734C43F6159F3a70b7E06d883647512778"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.awenetwork.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/awenetwork_ai"
+    ],
+    "message_board": [
+      "https://www.awenetwork.ai/blog"
+    ],
+    "chat": [
+      "https://t.me/AWEofficial",
+      "https://discord.gg/We8AyHvH"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x1B4617734C43F6159F3a70b7E06d883647512778",
+      "https://basescan.org/address/0x1b4617734c43f6159f3a70b7e06d883647512778"
+    ],
+    "technical_doc": [
+      "https://open.awenetwork.ai/litepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/STPDevteam"
+    ],
+    "announcement": [
+      "https://x.com/awenetwork_ai"
+    ]
+  },
+  "added": "2019-06-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 1942420282.5203903,
+    "total": 1942420282.5203903,
+    "max": 1942420283.027067
+  }
+}

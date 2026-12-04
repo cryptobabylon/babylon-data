@@ -1,0 +1,105 @@
+{
+  "id": 8104,
+  "symbol": "1INCH",
+  "name": "1inch",
+  "slug": "1inch",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "zkSync Era Ecosystem",
+      "Base Ecosystem",
+      "Linea Ecosystem",
+      "Unichain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x111111111117dc0aa78b770fa6a738034120c302"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x111111111117dc0aa78b770fa6a738034120c302"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xd501281565bf7789224523144Fe5D98e8B28f267"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xad42d013ac31486b73b6b059e748172994736426"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x6314c31a7a1652ce482cffe247e9cb7c3f4bb9af"
+    },
+    {
+      "chain": "zkSync Era",
+      "address": "0x3f0b8b206a7fbdb3ecfc08c9407ca83f5ab1ce59"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x10f04e61bd6019d6c9b0bf4907e805a64b92ee3e"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc5fecc3a29fb57b5024eec8a2239d4621e111cbe"
+    },
+    {
+      "chain": "Unichain",
+      "address": "0xbe41cde1c5e75a7b6c2c70466629878aa9acd06e"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x1755c2910c126ee1b0cf1e08a307dc9e787285a0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://1inch.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/1inch"
+    ],
+    "message_board": [
+      "https://1inch.com/blog"
+    ],
+    "chat": [
+      "https://t.me/OneInchNetworkNews",
+      "https://discord.com/invite/1inch"
+    ],
+    "facebook": [
+      "https://www.facebook.com/1inchcom"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x111111111117dc0aa78b770fa6a738034120c302",
+      "https://arbiscan.io/token/0x6314c31a7a1652ce482cffe247e9cb7c3f4bb9af",
+      "https://basescan.org/token/0xc5fecC3a29Fb57B5024eEc8a2239d4621e111CBE",
+      "https://bscscan.com/token/0x111111111117dc0aa78b770fa6a738034120c302",
+      "https://robinhoodchain.blockscout.com/token/0x1755C2910c126eE1b0CF1E08a307Dc9E787285a0"
+    ],
+    "reddit": [
+      "https://reddit.com/r/1inch"
+    ],
+    "technical_doc": [
+      "https://business.1inch.com/portal/documentation/overview"
+    ],
+    "source_code": [
+      "https://github.com/1inch"
+    ],
+    "announcement": [
+      "https://blog.1inch.com/tag/announcement/"
+    ]
+  },
+  "added": "2020-12-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 1426745413.9463916,
+    "total": 1500000000,
+    "max": 1500000000
+  }
+}

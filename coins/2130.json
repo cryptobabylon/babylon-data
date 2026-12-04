@@ -1,0 +1,53 @@
+{
+  "id": 2130,
+  "symbol": "ENJ",
+  "name": "Enjin Coin",
+  "slug": "enjin-coin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "VR/AR",
+      "Gaming"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://enjin.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/enjin"
+    ],
+    "message_board": [
+      "https://enjin.io/blog"
+    ],
+    "chat": [
+      "https://t.me/enjin",
+      "https://discord.gg/qVA6uDr2f8"
+    ],
+    "facebook": [
+      "https://www.facebook.com/enjinsocial/"
+    ],
+    "explorer": [
+      "https://enjin.subscan.io",
+      "https://matrix.subscan.io"
+    ],
+    "reddit": [
+      "https://reddit.com/r/EnjinCoin"
+    ],
+    "technical_doc": [
+      "https://docs.enjin.io/"
+    ],
+    "source_code": [
+      "https://github.com/enjin/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2042871.0"
+    ]
+  },
+  "added": "2017-11-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 2022258295.0108328,
+    "total": 2044374701.3701568
+  }
+}

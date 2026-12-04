@@ -1,0 +1,65 @@
+{
+  "id": 7334,
+  "symbol": "CFX",
+  "name": "Conflux",
+  "slug": "conflux-network",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "Hybrid - PoW & DPoS"
+    ],
+    "industry": [
+      "Payments",
+      "Research",
+      "Web3"
+    ],
+    "platform": [
+      "Injective Ecosystem",
+      "Conflux Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Conflux",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://confluxnetwork.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Conflux_Network"
+    ],
+    "message_board": [
+      "https://confluxnetwork.medium.com",
+      "https://forum.conflux.fun"
+    ],
+    "chat": [
+      "https://discord.gg/XXRdZa2vNd",
+      "https://t.me/Conflux_English"
+    ],
+    "explorer": [
+      "https://www.confluxscan.org/",
+      "https://evm.confluxscan.org"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Conflux_Network"
+    ],
+    "technical_doc": [
+      "https://confluxnetwork.org/files/Conflux_Economic_Paper_20201230.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Conflux-Chain"
+    ],
+    "announcement": [
+      "https://t.me/confluxofficialannouncements"
+    ]
+  },
+  "added": "2020-11-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 5259656913.87,
+    "total": 5259656913.87
+  }
+}

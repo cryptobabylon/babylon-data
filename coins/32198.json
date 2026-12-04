@@ -1,0 +1,45 @@
+{
+  "id": 32198,
+  "symbol": "BABY",
+  "name": "Babylon",
+  "slug": "babylon",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "http://babylon.foundation",
+      "http://babylonlabs.io"
+    ],
+    "twitter": [
+      "https://twitter.com/bbn_foundation"
+    ],
+    "message_board": [
+      "https://forum.babylon.foundation"
+    ],
+    "chat": [
+      "https://babylonlabs.io/community"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/babylon",
+      "https://babylon-explorer.xangle.io/mainnet/home"
+    ],
+    "technical_doc": [
+      "http://docs.babylonlabs.io"
+    ],
+    "source_code": [
+      "https://github.com/babylonlabs-io/babylon"
+    ],
+    "announcement": [
+      "https://babylon.foundation/blogs"
+    ]
+  },
+  "added": "2024-07-15T10:03:41.000Z",
+  "supply": {
+    "circulating": 5477464014.98,
+    "total": 11100398584
+  }
+}

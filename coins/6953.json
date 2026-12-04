@@ -1,0 +1,77 @@
+{
+  "id": 6953,
+  "symbol": "FRAX",
+  "name": "Frax (prev. FXS)",
+  "slug": "frax-share",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Fantom Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xe48A3d7d0Bc88d552f730B62c006bC925eadB9eE"
+    },
+    {
+      "chain": "Solana",
+      "address": "6LX8BhMQ4Sy2otmAWj7Y5sKd9YTVVUgfMsBzT6B9W7ct"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x82f8cb20c14f134fe6ebf7ac3b903b2117aafa62"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xD67de0e0a0Fd7b15dC8348Bb9BE742F3c5850454"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x9d2f299715d94d8a7e6f5eaa8e654e8c74a988a7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://frax.com"
+    ],
+    "twitter": [
+      "https://twitter.com/fraxfinance"
+    ],
+    "message_board": [
+      "https://fraxfinancecommunity.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/fraxfinance"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0",
+      "https://solscan.io/token/6LX8BhMQ4Sy2otmAWj7Y5sKd9YTVVUgfMsBzT6B9W7ct",
+      "https://bscscan.com/token/0xe48A3d7d0Bc88d552f730B62c006bC925eadB9eE"
+    ],
+    "technical_doc": [
+      "https://docs.frax.com/protocol/frax/overview"
+    ],
+    "source_code": [
+      "https://github.com/fraxfinance"
+    ],
+    "announcement": [
+      "https://x.com/fraxfinance/status/1917204290906820682"
+    ]
+  },
+  "added": "2020-09-08T00:00:00.000Z",
+  "supply": {
+    "circulating": 115403556.55607651,
+    "total": 142999997.56562343,
+    "max": 143000000
+  }
+}

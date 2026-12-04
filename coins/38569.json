@@ -1,0 +1,45 @@
+{
+  "id": 38569,
+  "symbol": "APR",
+  "name": "Capricorn",
+  "slug": "apriori",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Monad Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x5A9610919f5e81183823A2be4Bd1BeB2B4da2a20"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x299AD4299Da5b2b93Fba4c96967B040C7F611099"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.capricorn.tech/"
+    ],
+    "twitter": [
+      "https://twitter.com/capricorn_tech"
+    ],
+    "chat": [
+      "https://discord.com/invite/apriori"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x5A9610919f5e81183823A2be4Bd1BeB2B4da2a20",
+      "https://bscscan.com/address/0x299AD4299Da5b2b93Fba4c96967B040C7F611099"
+    ]
+  },
+  "added": "2025-10-05T21:46:26.000Z",
+  "supply": {
+    "circulating": 402083333.33,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

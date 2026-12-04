@@ -1,0 +1,30 @@
+{
+  "id": 25028,
+  "symbol": "ORDI",
+  "name": "ORDI",
+  "slug": "ordi",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Bitcoin Ecosystem",
+      "Ordinals - BRC20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ordinals - BRC20",
+      "address": "b61b0172d95e266c18aea0c624db987e971a5d6d4ebc2aaed85da4642d635735i0"
+    }
+  ],
+  "urls": {
+    "explorer": [
+      "https://ordinalswallet.com/inscription/b61b0172d95e266c18aea0c624db987e971a5d6d4ebc2aaed85da4642d635735i0"
+    ]
+  },
+  "added": "2023-05-08T05:51:24.000Z",
+  "supply": {
+    "circulating": 21000000,
+    "total": 21000000,
+    "max": 21000000
+  }
+}

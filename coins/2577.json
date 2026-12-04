@@ -1,0 +1,52 @@
+{
+  "id": 2577,
+  "symbol": "RVN",
+  "name": "Ravencoin",
+  "slug": "ravencoin",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW"
+    ],
+    "industry": [
+      "Crowdfunding"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://ravencoin.org/",
+      "https://getravencoin.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/ravencoin"
+    ],
+    "message_board": [
+      "https://medium.com/@ravencoin"
+    ],
+    "chat": [
+      "https://t.me/RavencoinDev",
+      "https://discordapp.com/invite/CqbfUZd"
+    ],
+    "explorer": [
+      "https://ravencoin.network/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Ravencoin"
+    ],
+    "technical_doc": [
+      "https://ravencoin.org/whitepaper/"
+    ],
+    "source_code": [
+      "https://github.com/RavenProject/Ravencoin"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=3238497"
+    ]
+  },
+  "added": "2018-03-10T00:00:00.000Z",
+  "supply": {
+    "circulating": 16600478249.119675,
+    "total": 16600478249.119675,
+    "max": 21000000000
+  }
+}

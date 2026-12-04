@@ -1,0 +1,55 @@
+{
+  "id": 36119,
+  "symbol": "WAL",
+  "name": "Walrus",
+  "slug": "walrus-xyz",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Sui Ecosystem"
+    ],
+    "industry": [
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.walrus.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/walrusprotocol"
+    ],
+    "message_board": [
+      "http://discord.gg/walrusprotocol"
+    ],
+    "chat": [
+      "http://discord.gg/walrusprotocol"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+      "https://suiscan.xyz/mainnet/coin/0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+      "https://walruscan.com/mainnet/home"
+    ],
+    "technical_doc": [
+      "https://docs.wal.app/walrus.pdf"
+    ],
+    "source_code": [
+      "https://github.com/MystenLabs/walrus"
+    ],
+    "announcement": [
+      "https://www.walrus.xyz/blog/public-mainnet-launch"
+    ]
+  },
+  "added": "2025-03-26T06:11:29.000Z",
+  "supply": {
+    "circulating": 2724375000,
+    "total": 4999881792.576046,
+    "max": 5000000000
+  }
+}

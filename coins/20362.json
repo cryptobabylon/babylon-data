@@ -1,0 +1,38 @@
+{
+  "id": 20362,
+  "symbol": "POLYX",
+  "name": "Polymesh",
+  "slug": "polymesh",
+  "category": "token",
+  "urls": {
+    "website": [
+      "https://polymesh.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/PolymeshNetwork"
+    ],
+    "message_board": [
+      "https://polymesh.network/discord"
+    ],
+    "chat": [
+      "https://polymesh.network/discord"
+    ],
+    "explorer": [
+      "https://polymesh.subscan.io/"
+    ],
+    "technical_doc": [
+      "https://developers.polymesh.network/"
+    ],
+    "source_code": [
+      "https://github.com/PolymeshAssociation/Polymesh"
+    ],
+    "announcement": [
+      "https://polymesh.network/blog"
+    ]
+  },
+  "added": "2022-05-30T12:38:57.000Z",
+  "supply": {
+    "circulating": 1345827446.175749,
+    "total": 1345955751.879794
+  }
+}

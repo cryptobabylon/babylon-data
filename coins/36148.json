@@ -1,0 +1,61 @@
+{
+  "id": 36148,
+  "symbol": "USD1",
+  "name": "World Liberty Financial USD",
+  "slug": "usd1",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Tron20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d"
+    },
+    {
+      "chain": "Tron20",
+      "address": "TPFqcBAaaUMCSVRCqPaQ9QnzKhmuoLR6Rc"
+    },
+    {
+      "chain": "Aptos",
+      "address": "0x05fabd1b12e39967a3c24e91b7b8f67719a6dacee74f3c8b9fb7d93e855437d2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.worldlibertyfinancial.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/worldlibertyfi"
+    ],
+    "chat": [
+      "https://t.me/defiant1s"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d",
+      "https://solscan.io/token/USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "https://etherscan.io/address/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d"
+    ],
+    "technical_doc": [
+      "https://static.worldlibertyfinancial.com/docs/gold-paper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/worldliberty/usd1-smart-contracts"
+    ]
+  },
+  "added": "2025-04-13T05:37:56.000Z",
+  "supply": {
+    "circulating": 2227290641.441488,
+    "total": 2227290641.441488
+  }
+}

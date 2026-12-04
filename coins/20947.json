@@ -1,0 +1,56 @@
+{
+  "id": 20947,
+  "symbol": "SUI",
+  "name": "Sui",
+  "slug": "sui",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x2::sui::SUI"
+    },
+    {
+      "chain": "Solana",
+      "address": "suifhC9gU1VbJAPYPTBkHJyyyStKGLLYPVDTmPoqbvA"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://sui.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/SuiNetwork"
+    ],
+    "message_board": [
+      "https://blog.sui.io/"
+    ],
+    "chat": [
+      "https://discord.gg/sui"
+    ],
+    "explorer": [
+      "https://suivision.xyz/",
+      "https://suiscan.xyz/mainnet/home",
+      "https://www.okx.com/web3/explorer/sui"
+    ],
+    "reddit": [
+      "https://reddit.com/r/sui/"
+    ],
+    "technical_doc": [
+      "https://docs.sui.io/paper/sui.pdf"
+    ],
+    "source_code": [
+      "https://github.com/MystenLabs"
+    ]
+  },
+  "added": "2022-07-12T08:03:11.000Z",
+  "supply": {
+    "circulating": 4159640598.620363,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

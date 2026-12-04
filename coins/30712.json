@@ -1,0 +1,60 @@
+{
+  "id": 30712,
+  "symbol": "MERL",
+  "name": "Merlin Chain",
+  "slug": "merlin-chain",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Merlin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa0c56a8c0692bD10B3fA8f8bA79Cf5332B7107F9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa0c56a8c0692bD10B3fA8f8bA79Cf5332B7107F9"
+    },
+    {
+      "chain": "Merlin",
+      "address": "0x5c46bFF4B38dc1EAE09C5BAc65872a1D8bc87378"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://merlinchain.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/MerlinLayer2"
+    ],
+    "message_board": [
+      "https://medium.com/@merlinchaincrypto"
+    ],
+    "chat": [
+      "https://t.me/merlin_chain"
+    ],
+    "explorer": [
+      "https://scan.merlinchain.io/token/0x5c46bFF4B38dc1EAE09C5BAc65872a1D8bc87378"
+    ],
+    "technical_doc": [
+      "https://docs.merlinchain.io/merlin-docs"
+    ],
+    "source_code": [
+      "https://github.com/MerlinLayer2"
+    ],
+    "announcement": [
+      "https://x.com/MerlinLayer2"
+    ]
+  },
+  "added": "2024-04-17T02:01:42.000Z",
+  "supply": {
+    "circulating": 1468443964,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

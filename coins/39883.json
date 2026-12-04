@@ -1,0 +1,49 @@
+{
+  "id": 39883,
+  "symbol": "AI",
+  "name": "Gensyn",
+  "slug": "gensyn",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4d7078DDd6cCFED2F85dB5B7D3Ff16828d378d48"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gensyn.foundation/",
+      "https://gensyn.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/gensynai"
+    ],
+    "chat": [
+      "https://discord.gg/gensyn"
+    ],
+    "explorer": [
+      "https://gensyn-mainnet.explorer.alchemy.com/address/0x4e742319f6b0FeC4afA504fC8ED3cEAB0fb751A2",
+      "https://etherscan.io/token/0x4d7078DDd6cCFED2F85dB5B7D3Ff16828d378d48"
+    ],
+    "technical_doc": [
+      "https://docs.gensyn.ai/litepaper"
+    ],
+    "source_code": [
+      "https://github.com/gensyn-ai"
+    ]
+  },
+  "added": "2026-04-28T22:00:41.000Z",
+  "supply": {
+    "circulating": 1304675313,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

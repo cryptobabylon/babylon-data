@@ -1,0 +1,66 @@
+{
+  "id": 23335,
+  "symbol": "THE",
+  "name": "THENA",
+  "slug": "thena",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Services",
+      "Software",
+      "Web3"
+    ],
+    "platform": [
+      "Binance Chain",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem",
+      "opBNB Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xF4C8E32EaDEC4BFe97E0F595AdD0f4450a863a11"
+    },
+    {
+      "chain": "opBNB",
+      "address": "0x9d94a7ff461e83f161c8c040e78557e31d8cba72"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://thena.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/thenafi_"
+    ],
+    "message_board": [
+      "https://medium.com/@ThenaFi"
+    ],
+    "chat": [
+      "https://t.me/Thena_Fi",
+      "https://discord.gg/thena"
+    ],
+    "facebook": [
+      "https://www.facebook.com/profile.php?id=61555896159299"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xf4c8e32eadec4bfe97e0f595add0f4450a863a11"
+    ],
+    "technical_doc": [
+      "https://docs.thena.fi"
+    ],
+    "source_code": [
+      "https://github.com/ThenafiBNB/THENA-Contracts"
+    ],
+    "announcement": [
+      "https://x.com/thenafi/status/1975932750466052465"
+    ]
+  },
+  "added": "2023-01-06T07:00:00.000Z",
+  "supply": {
+    "circulating": 177985474.04914162,
+    "total": 326432217.0588686,
+    "max": 326120291
+  }
+}

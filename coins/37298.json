@@ -1,0 +1,60 @@
+{
+  "id": 37298,
+  "symbol": "VELVET",
+  "name": "Velvet",
+  "slug": "velvet",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8b194370825E37b33373e74A41009161808C1488"
+    },
+    {
+      "chain": "Base",
+      "address": "0xbF927b841994731C573BDF09ceB0c6B0Aa887cDd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://velvet.capital"
+    ],
+    "twitter": [
+      "https://twitter.com/velvet_capital"
+    ],
+    "message_board": [
+      "https://blog.velvet.capital"
+    ],
+    "chat": [
+      "https://t.me/velvetcapital/",
+      "https://discord.gg/dakqq6d8Yf/"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x8b194370825E37b33373e74A41009161808C1488",
+      "https://basescan.org/token/0xbF927b841994731C573BDF09ceB0c6B0Aa887cDd"
+    ],
+    "technical_doc": [
+      "https://docs.velvet.capital"
+    ],
+    "source_code": [
+      "https://github.com/Velvet-Capital"
+    ],
+    "announcement": [
+      "https://blog.velvet.capital"
+    ]
+  },
+  "added": "2025-07-09T10:28:24.000Z",
+  "supply": {
+    "circulating": 473856247.4718938,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

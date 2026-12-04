@@ -1,0 +1,35 @@
+{
+  "id": 34285,
+  "symbol": "CLANKER",
+  "name": "tokenbot",
+  "slug": "tokenbot-2",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x1bc0c42215582d5a085795f4badbac3ff36d1bcb"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.clanker.world/"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x1bc0c42215582d5a085795f4badbac3ff36d1bcb"
+    ]
+  },
+  "added": "2024-11-28T11:23:05.000Z",
+  "supply": {
+    "circulating": 986277.21403593,
+    "total": 1000000,
+    "max": 1000000
+  }
+}

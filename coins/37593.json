@@ -1,0 +1,53 @@
+{
+  "id": 37593,
+  "symbol": "PROVE",
+  "name": "Succinct",
+  "slug": "succinct",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6BEF15D938d4E72056AC92Ea4bDD0D76B1C4ad29"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7DDf164CEcfddd0f992299D033B5a11279A15929"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.succinct.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/succinctlabs"
+    ],
+    "message_board": [
+      "https://blog.succinct.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/succinctlabs"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6BEF15D938d4E72056AC92Ea4bDD0D76B1C4ad29",
+      "https://bscscan.com/token/0x7DDf164CEcfddd0f992299D033B5a11279A15929"
+    ],
+    "technical_doc": [
+      "https://docs.succinct.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/succinctlabs"
+    ]
+  },
+  "added": "2025-08-02T17:21:51.000Z",
+  "supply": {
+    "circulating": 195000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

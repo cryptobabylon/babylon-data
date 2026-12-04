@@ -1,0 +1,69 @@
+{
+  "id": 5309,
+  "symbol": "OG",
+  "name": "OG Fan Token",
+  "slug": "og-fan-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Sports"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "Chiliz Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Chiliz Chain",
+      "address": "0xb3f2e39acc68f98229b2587361a8ce30acdf0442"
+    },
+    {
+      "chain": "Solana",
+      "address": "BtjXf3LA7Z3jxAcQkKUqKYpLFS5B7GuB7pfjzeas1tdB"
+    },
+    {
+      "chain": "Base",
+      "address": "0xccd6ee493ce30ba25291f563f8b6892af4ba202a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.socios.com/og/"
+    ],
+    "twitter": [
+      "https://twitter.com/FanTokens"
+    ],
+    "message_board": [
+      "https://medium.com/socios",
+      "https://www.socios.com/blog/"
+    ],
+    "chat": [
+      "https://t.me/chiliztrade"
+    ],
+    "facebook": [
+      "https://www.facebook.com/sociosdotcom"
+    ],
+    "explorer": [
+      "https://scan.chiliz.com/token/0xb3f2E39Acc68F98229B2587361a8cE30aCDf0442",
+      "https://solscan.io/token/BtjXf3LA7Z3jxAcQkKUqKYpLFS5B7GuB7pfjzeas1tdB",
+      "https://basescan.org/token/0xccd6ee493ce30ba25291f563f8b6892af4ba202a"
+    ],
+    "reddit": [
+      "https://reddit.com/r/chiliz"
+    ],
+    "technical_doc": [
+      "https://www.socios.com/legal-hub/whitepaper/og-whitepaper/"
+    ],
+    "announcement": [
+      "https://www.socios.com/blog/"
+    ]
+  },
+  "added": "2020-03-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 4982977.72200772,
+    "total": 5000000,
+    "max": 5000000
+  }
+}

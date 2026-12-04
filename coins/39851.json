@@ -1,0 +1,47 @@
+{
+  "id": 39851,
+  "symbol": "OFC",
+  "name": "OneFootball Credits",
+  "slug": "onefootball-credits",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Sports"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x752C5a95d202972E124390F30a50154409d3c858"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x9CB7A4EF0cAE65B07362bc679a0B874041E3da53"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://club.onefootball.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/ofc_the_club"
+    ],
+    "message_board": [
+      "https://farcaster.xyz/onefootballclub"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x752C5a95d202972E124390F30a50154409d3c858",
+      "https://etherscan.io/token/0x9CB7A4EF0cAE65B07362bc679a0B874041E3da53"
+    ]
+  },
+  "added": "2026-04-09T03:55:20.000Z",
+  "supply": {
+    "circulating": 410046662.3432211,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

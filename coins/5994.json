@@ -1,0 +1,76 @@
+{
+  "id": 5994,
+  "symbol": "SHIB",
+  "name": "Shiba Inu",
+  "slug": "shiba-inu",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Etherlink Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
+    },
+    {
+      "chain": "Base",
+      "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2859e4544c4bb03966803b044a93563bd2d0dd4d"
+    },
+    {
+      "chain": "Solana",
+      "address": "shib5gSoVKPjwkXrxRk7SbQFzb2R9rQB3TgQWYX4RwW"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://shibatoken.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/shibtoken"
+    ],
+    "message_board": [
+      "https://medium.com/@allhailtheshiba/all-hail-the-shiba-an-experiment-in-decentralization-87e3792e92f2"
+    ],
+    "chat": [
+      "https://discord.com/invite/shibatoken",
+      "https://t.me/ShibaInu_Dogecoinkiller"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+      "https://solscan.io/token/CiKu4eHsVrc1eueVQeHn7qhXTcVu95gSQmBpX4utjL9z",
+      "https://bscscan.com/token/0xb1547683DA678f2e1F003A780143EC10Af8a832B",
+      "https://finder.terra.money/mainnet/address/terra1huku2lecfjhq9d00k5a8dh73gw7dwe6vvuf2dd"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SHIBArmy"
+    ],
+    "technical_doc": [
+      "https://github.com/shytoshikusama/woofwoofpaper/raw/main/SHIBA_INU_WOOF_WOOF.pdf"
+    ],
+    "source_code": [
+      "https://github.com/shytoshikusama/"
+    ],
+    "announcement": [
+      "https://shibatoken.com/"
+    ]
+  },
+  "added": "2020-08-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 589237902644098.5,
+    "total": 589495526655227.6,
+    "max": 589552695333683
+  }
+}

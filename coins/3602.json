@@ -1,0 +1,50 @@
+{
+  "id": 3602,
+  "symbol": "BSV",
+  "name": "Bitcoin SV",
+  "slug": "bitcoin-sv",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "SHA-256"
+    ],
+    "industry": [
+      "Medium of Exchange"
+    ],
+    "platform": [
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.bsvblockchain.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/BSVBlockchain"
+    ],
+    "chat": [
+      "https://discord.com/invite/bsv"
+    ],
+    "explorer": [
+      "https://whatsonchain.com/",
+      "https://bananablocks.com/",
+      "https://bitails.io/"
+    ],
+    "technical_doc": [
+      "https://docs.bsvblockchain.org/"
+    ],
+    "source_code": [
+      "https://github.com/bsv-blockchain"
+    ],
+    "announcement": [
+      "https://x.com/bsvassociation"
+    ]
+  },
+  "added": "2018-11-09T00:00:00.000Z",
+  "supply": {
+    "circulating": 20119693.75,
+    "total": 20119693.75,
+    "max": 21000000
+  }
+}

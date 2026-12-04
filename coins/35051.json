@@ -1,0 +1,50 @@
+{
+  "id": 35051,
+  "symbol": "SONIC",
+  "name": "Sonic SVM",
+  "slug": "sonic-svm",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sonic.game/"
+    ],
+    "twitter": [
+      "https://twitter.com/SonicSVM"
+    ],
+    "message_board": [
+      "https://blog.sonic.game/"
+    ],
+    "chat": [
+      "https://discord.com/invite/joinmirrorworld",
+      "https://t.me/SonicSVM\r\nhttps://discord.com/invite/joinmirrorworld"
+    ],
+    "explorer": [
+      "https://solscan.io/token/SonicxvLud67EceaEzCLRnMTBqzYUUYNr93DBkBdDES"
+    ],
+    "technical_doc": [
+      "https://github.com/mirrorworld-universe/reports/blob/master/Sonic%20SVM%20%E2%80%93%20A%20HyperGrid%20Scaling%20Future%20of%20Solana.pdf"
+    ],
+    "source_code": [
+      "https://github.com/mirrorworld-universe"
+    ]
+  },
+  "added": "2025-01-07T12:00:00.000Z",
+  "supply": {
+    "circulating": 909615903.0020732,
+    "total": 2399995843.6640406
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 38309,
+  "symbol": "HOLO",
+  "name": "Holoworld AI",
+  "slug": "holoworld-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Content Creation",
+      "Entertainment"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1a5D7E4c3A7F940B240b7357a4bFED30D17f9497"
+    },
+    {
+      "chain": "Solana",
+      "address": "69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://holoworld.com"
+    ],
+    "twitter": [
+      "https://twitter.com/holoworldai"
+    ],
+    "message_board": [
+      "https://medium.com/@holoworldai"
+    ],
+    "chat": [
+      "https://discord.gg/EEnQApZC7x"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x1a5D7E4c3A7F940B240b7357a4bFED30D17f9497",
+      "https://solscan.io/token/69RX85eQoEsnZvXGmLNjYcWgVkp9r2JjahVm99KbJETU"
+    ],
+    "technical_doc": [
+      "https://rolling-filters.s3.us-east-1.amazonaws.com/Holoworld+Whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/hologramxyz/holo-token"
+    ],
+    "announcement": [
+      "https://x.com/HoloworldAI/status/1963166840105972176"
+    ]
+  },
+  "added": "2025-09-08T03:44:34.000Z",
+  "supply": {
+    "circulating": 866672709.7274715,
+    "total": 2047999950.2138898,
+    "max": 2048000000
+  }
+}

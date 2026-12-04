@@ -1,0 +1,62 @@
+{
+  "id": 8916,
+  "symbol": "ICP",
+  "name": "Internet Computer",
+  "slug": "internet-computer",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "[Deprecated] ICP Ecosystem",
+      "Internet Computer Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x00f3C42833C3170159af4E92dbb451Fb3F708917"
+    },
+    {
+      "chain": "ICP",
+      "address": "ryjl3-tyaaa-aaaaa-aaaba-cai"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x00f3C42833C3170159af4E92dbb451Fb3F708917"
+    },
+    {
+      "chain": "Base",
+      "address": "0x00f3C42833C3170159af4E92dbb451Fb3F708917"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://internetcomputer.org/",
+      "https://dfinity.org"
+    ],
+    "twitter": [
+      "https://twitter.com/dfinity"
+    ],
+    "message_board": [
+      "https://www.linkedin.com/company/dfinity/"
+    ],
+    "explorer": [
+      "https://dashboard.internetcomputer.org/"
+    ],
+    "source_code": [
+      "https://github.com/dfinity/ic"
+    ],
+    "announcement": [
+      "https://internetcomputer.org/news"
+    ]
+  },
+  "added": "2021-03-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 559205269.3386676,
+    "total": 559205269.3386676
+  }
+}

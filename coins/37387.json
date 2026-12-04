@@ -1,0 +1,60 @@
+{
+  "id": 37387,
+  "symbol": "BAS",
+  "name": "BAS",
+  "slug": "bnb-attestation-service",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Identity"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0f0df6cb17ee5e883eddfef9153fc6036bdb4e37"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bas.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/basdotio"
+    ],
+    "message_board": [
+      "https://www.bas.io/"
+    ],
+    "chat": [
+      "https://t.me/BASCAN_io"
+    ],
+    "facebook": [
+      "https://www.facebook.com/basdotio"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x0f0df6cb17ee5e883eddfef9153fc6036bdb4e37"
+    ],
+    "reddit": [
+      "https://reddit.com/r/basdotio"
+    ],
+    "technical_doc": [
+      "https://doc.bas.io/"
+    ],
+    "source_code": [
+      "https://github.com/basdotio"
+    ],
+    "announcement": [
+      "https://www.bas.io/"
+    ]
+  },
+  "added": "2025-07-17T02:40:52.000Z",
+  "supply": {
+    "circulating": 2500000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

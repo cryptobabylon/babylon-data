@@ -1,0 +1,58 @@
+{
+  "id": 9104,
+  "symbol": "AIOZ",
+  "name": "AIOZ Network",
+  "slug": "aioz-network",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Media",
+      "AI & Big Data",
+      "Distributed Computing",
+      "Video",
+      "Web3",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x626E8036dEB333b408Be468F951bdB42433cBF18"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x33d08D8C7a168333a85285a68C0042b39fC3741D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aioz.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/AIOZNetwork"
+    ],
+    "message_board": [
+      "https://medium.com/aioz-network"
+    ],
+    "chat": [
+      "https://t.me/aioznetwork",
+      "https://t.me/aiozofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x626E8036dEB333b408Be468F951bdB42433cBF18",
+      "https://explorer.aioz.network/",
+      "https://bscscan.com/token/0x33d08D8C7a168333a85285a68C0042b39fC3741D"
+    ],
+    "source_code": [
+      "https://github.com/AIOZNetwork"
+    ],
+    "announcement": [
+      "https://t.me/aiozofficial"
+    ]
+  },
+  "added": "2021-04-02T00:00:00.000Z",
+  "supply": {
+    "circulating": 1294581256.6842215,
+    "total": 1294581256.6842215
+  }
+}

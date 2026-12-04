@@ -1,0 +1,51 @@
+{
+  "id": 36341,
+  "symbol": "ASTER",
+  "name": "Aster",
+  "slug": "aster",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x000Ae314E2A2172a039B26378814C252734f556A"
+    },
+    {
+      "chain": "Solana",
+      "address": "ASTERYpc2EhivYWSbtuWPuCMdXtZGmHwtH93NqYVw45Z"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.asterdex.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Aster_DEX"
+    ],
+    "message_board": [
+      "https://medium.com/asterdex"
+    ],
+    "chat": [
+      "https://t.me/AsterDEX",
+      "http://discord.gg/invite/HzrgVv7n64"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x000Ae314E2A2172a039B26378814C252734f556A",
+      "https://solscan.io/token/ASTERYpc2EhivYWSbtuWPuCMdXtZGmHwtH93NqYVw45Z"
+    ],
+    "announcement": [
+      "https://x.com/Aster_DEX/status/1964931762930520489"
+    ]
+  },
+  "added": "2025-04-25T06:46:11.000Z",
+  "supply": {
+    "circulating": 2772408486.3152413,
+    "total": 7778932527.2953825,
+    "max": 8000000000
+  }
+}

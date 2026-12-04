@@ -1,0 +1,53 @@
+{
+  "id": 38669,
+  "symbol": "RECALL",
+  "name": "Recall",
+  "slug": "recall-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x1f16e03C1a5908818F47f6EE7bB16690b40D0671"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://recall.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/recallnet"
+    ],
+    "message_board": [
+      "https://blog.recall.network/"
+    ],
+    "chat": [
+      "https://discord.com/invite/recallnet"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x1f16e03C1a5908818F47f6EE7bB16690b40D0671"
+    ],
+    "technical_doc": [
+      "https://docs.recall.network/"
+    ],
+    "source_code": [
+      "https://github.com/recallnet/"
+    ],
+    "announcement": [
+      "https://www.binance.com/en/support/announcement/detail/58a0855c02b141f4886066aa74c32296"
+    ]
+  },
+  "added": "2025-10-13T03:41:00.000Z",
+  "supply": {
+    "circulating": 282490422.61154,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

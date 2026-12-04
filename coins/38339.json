@@ -1,0 +1,66 @@
+{
+  "id": 38339,
+  "symbol": "UB",
+  "name": "Unibase",
+  "slug": "unibase",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x40b8129B786D766267A7a118cF8C07E31CDB6Fde"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x6944E1DF6Bf5972305f9Ab25dF47ef10De01bcc8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.unibase.com",
+      "https://www.bitagent.io"
+    ],
+    "twitter": [
+      "https://twitter.com/unibase_ai"
+    ],
+    "message_board": [
+      "https://medium.com/@unibase"
+    ],
+    "chat": [
+      "https://t.me/unibase_ai"
+    ],
+    "facebook": [
+      "https://www.facebook.com/unibase_ai"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6944E1DF6Bf5972305f9Ab25dF47ef10De01bcc8",
+      "https://www.explorer.unibase.com"
+    ],
+    "reddit": [
+      "https://reddit.com/r/unibase"
+    ],
+    "technical_doc": [
+      "https://openos-labs.gitbook.io/unibase-docs/unibase-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/unibaseio"
+    ],
+    "announcement": [
+      "https://x.com/unibase_ai"
+    ]
+  },
+  "added": "2025-09-10T06:13:16.000Z",
+  "supply": {
+    "circulating": 2500000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

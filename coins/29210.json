@@ -1,0 +1,56 @@
+{
+  "id": 29210,
+  "symbol": "JUP",
+  "name": "Jupiter",
+  "slug": "jupiter-ag",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://jup.ag/",
+      "https://support.jup.ag/"
+    ],
+    "twitter": [
+      "https://twitter.com/JupiterExchange"
+    ],
+    "message_board": [
+      "https://discuss.jup.ag/"
+    ],
+    "chat": [
+      "https://discord.gg/jup",
+      "https://t.me/jup_marketing"
+    ],
+    "explorer": [
+      "https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "https://solana.fm/address/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    ],
+    "reddit": [
+      "https://reddit.com/r/JupiterExchange"
+    ],
+    "technical_doc": [
+      "https://developers.jup.ag/"
+    ],
+    "source_code": [
+      "https://github.com"
+    ],
+    "announcement": [
+      "https://www.jupresear.ch/t/jup-the-genesis-post/478"
+    ]
+  },
+  "added": "2024-01-31T08:38:13.000Z",
+  "supply": {
+    "circulating": 3319369204.37,
+    "total": 6862435229.582892,
+    "max": 6862435229.582892
+  }
+}

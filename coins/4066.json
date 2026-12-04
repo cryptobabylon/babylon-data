@@ -1,0 +1,78 @@
+{
+  "id": 4066,
+  "symbol": "CHZ",
+  "name": "Chiliz",
+  "slug": "chiliz",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Sports",
+      "Communications & Social Media",
+      "Content Creation",
+      "Payments"
+    ],
+    "platform": [
+      "Chiliz Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3506424f91fd33084466f402d5d97f05f8e3b4af"
+    },
+    {
+      "chain": "Solana",
+      "address": "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw"
+    },
+    {
+      "chain": "Base",
+      "address": "0x70c8392DE9b39a1E48d12A70Af6FF4Be25D6D0A2"
+    },
+    {
+      "chain": "Chiliz Chain",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.chiliz.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/chiliz"
+    ],
+    "message_board": [
+      "https://www.chiliz.com/blog/"
+    ],
+    "chat": [
+      "https://t.me/chiliz_io",
+      "https://discord.gg/chiliz"
+    ],
+    "facebook": [
+      "https://www.facebook.com/chilizdotcom"
+    ],
+    "explorer": [
+      "https://app.nansen.ai/token-god-mode?chain=ethereum&tab=transactions&tokenAddress=0x3506424f91fd33084466f402d5d97f05f8e3b4af",
+      "https://chiliscan.com/",
+      "https://etherscan.io/token/0x3506424f91fd33084466f402d5d97f05f8e3b4af",
+      "https://basescan.org/token/0x70c8392DE9b39a1E48d12A70Af6FF4Be25D6D0A2",
+      "https://solscan.io/token/6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw"
+    ],
+    "reddit": [
+      "https://reddit.com/r/chiliZ"
+    ],
+    "technical_doc": [
+      "https://docs.chiliz.com/"
+    ],
+    "source_code": [
+      "https://github.com/chiliz-chain/v2"
+    ],
+    "announcement": [
+      "https://www.chiliz.com/blog/announcements/"
+    ]
+  },
+  "added": "2019-07-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 10642632159,
+    "total": 10642632159
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 4847,
+  "symbol": "STX",
+  "name": "Stacks",
+  "slug": "stacks",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Web3"
+    ],
+    "platform": [
+      "Injective Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://stacks.co"
+    ],
+    "twitter": [
+      "https://twitter.com/Stacks"
+    ],
+    "message_board": [
+      "https://blog.stacks.co/",
+      "https://forum.stacks.org/"
+    ],
+    "chat": [
+      "https://t.me/StacksChat",
+      "https://chat.blockstack.org/"
+    ],
+    "facebook": [
+      "https://www.facebook.com/stacks.btc"
+    ],
+    "explorer": [
+      "https://explorer.stacks.co"
+    ],
+    "reddit": [
+      "https://reddit.com/r/stacks"
+    ],
+    "technical_doc": [
+      "https://stacks-network.github.io/stacks/stacks.pdf"
+    ],
+    "source_code": [
+      "https://github.com/stacks-network"
+    ]
+  },
+  "added": "2019-10-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 1887661237.027979,
+    "total": 1887661237.027979
+  }
+}

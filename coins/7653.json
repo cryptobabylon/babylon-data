@@ -1,0 +1,65 @@
+{
+  "id": 7653,
+  "symbol": "ROSE",
+  "name": "Oasis",
+  "slug": "oasis-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "DePIN"
+    ],
+    "platform": [
+      "Oasis Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xF00600eBC7633462BC4F9C61eA2cE99F5AAEBd4a"
+    },
+    {
+      "chain": "Oasis Network",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://oasis.net/"
+    ],
+    "twitter": [
+      "https://twitter.com/OasisProtocol"
+    ],
+    "message_board": [
+      "https://oasis.net/blog",
+      "https://discord.gg/BQCxwhT5wS"
+    ],
+    "chat": [
+      "https://t.me/oasisprotocolcommunity",
+      "https://forum.oasis.io/",
+      "https://oasis.io/discord"
+    ],
+    "explorer": [
+      "https://explorer.oasis.io/",
+      "https://www.oasisscan.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/oasisnetwork/"
+    ],
+    "technical_doc": [
+      "https://docs.oasis.io/"
+    ],
+    "source_code": [
+      "https://github.com/oasisprotocol/oasis-core"
+    ],
+    "announcement": [
+      "https://docs.oasis.dev/oasis-network-primer/"
+    ]
+  },
+  "added": "2020-11-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 8161988029,
+    "total": 9999999999,
+    "max": 10000000000
+  }
+}

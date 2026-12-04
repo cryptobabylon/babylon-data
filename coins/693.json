@@ -1,0 +1,55 @@
+{
+  "id": 693,
+  "symbol": "XVG",
+  "name": "Verge",
+  "slug": "verge",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "Multiple algorithms"
+    ],
+    "industry": [
+      "Medium of Exchange"
+    ]
+  },
+  "urls": {
+    "website": [
+      "http://vergecurrency.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/vergecurrency"
+    ],
+    "message_board": [
+      "https://medium.com/vergecurrency"
+    ],
+    "chat": [
+      "https://t.me/officialxvg",
+      "https://discord.gg/vergecurrency"
+    ],
+    "facebook": [
+      "https://www.facebook.com/VERGEcurrency"
+    ],
+    "explorer": [
+      "https://verge-blockchain.info/",
+      "https://xvg.tokenview.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/vergecurrency"
+    ],
+    "technical_doc": [
+      "https://vergecurrency.com/static/blackpaper/verge-blackpaper-v5.0.pdf"
+    ],
+    "source_code": [
+      "https://github.com/vergecurrency"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=1365894.0"
+    ]
+  },
+  "added": "2014-10-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 16521951234.841335,
+    "total": 16521951234.841335,
+    "max": 16521951235.741348
+  }
+}

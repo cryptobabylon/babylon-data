@@ -1,0 +1,84 @@
+{
+  "id": 24781,
+  "symbol": "CYBER",
+  "name": "Cyber",
+  "slug": "cyberconnect",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem",
+      "Linea Ecosystem",
+      "CYBER Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x14778860e937f509e651192a90589de711fb88a9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x14778860e937f509e651192a90589de711fb88a9"
+    },
+    {
+      "chain": "Solana",
+      "address": "5gzCDgVf5Nk6gosa5dpYZV6P6RiAytvCyQUaMwAVyf8z"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x14778860e937f509e651192a90589de711fb88a9"
+    },
+    {
+      "chain": "Base",
+      "address": "0x14778860E937f509e651192a90589dE711Fb88a9"
+    },
+    {
+      "chain": "CYBER",
+      "address": "0x14778860e937f509e651192a90589de711fb88a9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cyber.co/"
+    ],
+    "twitter": [
+      "https://twitter.com/BuildOnCyber"
+    ],
+    "message_board": [
+      "https://buildoncyber.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/buildoncyber",
+      "https://t.me/buildoncyber"
+    ],
+    "explorer": [
+      "https://solscan.io/token/5gzCDgVf5Nk6gosa5dpYZV6P6RiAytvCyQUaMwAVyf8z",
+      "https://cyberscan.co/token/0x14778860e937f509e651192a90589de711fb88a9",
+      "https://bscscan.com/token/0x14778860e937f509e651192a90589de711fb88a9"
+    ],
+    "technical_doc": [
+      "https://docs.cyber.co/build-on-cyber/contract-deployment"
+    ],
+    "source_code": [
+      "https://github.com/cyberconnecthq/cybercontracts"
+    ],
+    "announcement": [
+      "https://x.com/BuildOnCyber"
+    ]
+  },
+  "added": "2023-08-15T13:00:00.000Z",
+  "supply": {
+    "circulating": 82161550,
+    "total": 100000000,
+    "max": 100000000
+  }
+}

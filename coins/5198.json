@@ -1,0 +1,50 @@
+{
+  "id": 5198,
+  "symbol": "CTC",
+  "name": "Creditcoin",
+  "slug": "creditcoin",
+  "category": "coin",
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa3ee21c306a700e682abcdfe9baa6a08f3820419"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://creditcoin.org"
+    ],
+    "twitter": [
+      "https://twitter.com/creditcoin"
+    ],
+    "message_board": [
+      "https://creditcoin.org/blog/"
+    ],
+    "chat": [
+      "https://t.me/creditcoinctc",
+      "https://discord.gg/creditcoin"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xa3ee21c306a700e682abcdfe9baa6a08f3820419",
+      "https://ethplorer.io/address/0xa3ee21c306a700e682abcdfe9baa6a08f3820419"
+    ],
+    "reddit": [
+      "https://reddit.com/r/creditcoin"
+    ],
+    "technical_doc": [
+      "https://www.creditcoin.org/white-paper"
+    ],
+    "source_code": [
+      "https://github.com/gluwa/creditcoin"
+    ],
+    "announcement": [
+      "https://t.me/CreditcoinOfficial"
+    ]
+  },
+  "added": "2020-01-31T00:00:00.000Z",
+  "supply": {
+    "circulating": 549564264,
+    "total": 549564264,
+    "max": 600000000
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 36576,
+  "symbol": "HUMA",
+  "name": "Huma Finance",
+  "slug": "huma-finance",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Payments"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x92516e0DDf1dDBF7FAB1b79CaC26689fDC5ba8e6"
+    },
+    {
+      "chain": "Solana",
+      "address": "HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://huma.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/humafinance"
+    ],
+    "message_board": [
+      "https://huma.finance/blog/"
+    ],
+    "chat": [
+      "https://discord.gg/humafinance",
+      "https://www.linkedin.com/company/huma-finance"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x92516e0DDf1dDBF7FAB1b79CaC26689fDC5ba8e6",
+      "https://solscan.io/token/HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw"
+    ],
+    "technical_doc": [
+      "https://docs.huma.finance"
+    ],
+    "source_code": [
+      "https://github.com/00labs"
+    ],
+    "announcement": [
+      "https://discord.gg/humafinance"
+    ]
+  },
+  "added": "2025-05-26T11:00:00.000Z",
+  "supply": {
+    "circulating": 4149029450,
+    "total": 9999994160.016924,
+    "max": 10000000000
+  }
+}

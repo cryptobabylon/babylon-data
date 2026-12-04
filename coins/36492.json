@@ -1,0 +1,76 @@
+{
+  "id": 36492,
+  "symbol": "ACU",
+  "name": "Acurast",
+  "slug": "acurast",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Polkadot Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x216b3643ff8b7bb30d8a48e9f1bd550126202add"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6EF2FFB38D64aFE18ce782DA280b300e358CFeAF"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc5fEd7c8cCC75D8A72b601a66DffD7A489073F0b"
+    },
+    {
+      "chain": "peaq",
+      "address": "0x165bcb970836F83c15b22c3c1622279d97A20446"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://acurast.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Acurast"
+    ],
+    "message_board": [
+      "https://acurast.com/blog",
+      "https://acurast.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/acurastnetwork",
+      "https://discord.com/invite/acurast"
+    ],
+    "explorer": [
+      "https://hub.acurast.com/explorer",
+      "https://etherscan.io/token/0x216b3643ff8b7bb30d8a48e9f1bd550126202add"
+    ],
+    "reddit": [
+      "https://reddit.com/r/acurast"
+    ],
+    "technical_doc": [
+      "https://docs.acurast.com/"
+    ],
+    "source_code": [
+      "https://github.com/Acurast"
+    ],
+    "announcement": [
+      "https://acurast.com/blog/"
+    ]
+  },
+  "added": "2026-01-20T04:00:16.000Z",
+  "supply": {
+    "circulating": 465709652,
+    "total": 1037858799
+  }
+}

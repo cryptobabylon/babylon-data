@@ -1,0 +1,61 @@
+{
+  "id": 19269,
+  "symbol": "COW",
+  "name": "CoW Protocol",
+  "slug": "cow-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Base Ecosystem",
+      "Gnosis Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xDEf1CA1fb7FBcDC777520aa7f396b4E015F497aB"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0x177127622c4A00F3d409B75571e12cB3c8973d3c"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xcb8b5cd20bdcaea9a010ac1f8d835824f5c87a04"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc694a91e6b071bf030a18bd3053a7fe09b6dae69"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cow.fi",
+      "https://cowswap.exchange"
+    ],
+    "twitter": [
+      "https://twitter.com/CoWSwap"
+    ],
+    "message_board": [
+      "https://medium.com/@cow-protocol"
+    ],
+    "chat": [
+      "https://discord.gg/cowprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xDEf1CA1fb7FBcDC777520aa7f396b4E015F497aB",
+      "https://blockscout.com/xdai/mainnet/token/0x177127622c4A00F3d409B75571e12cB3c8973d3c/token-transfers"
+    ],
+    "source_code": [
+      "https://github.com/gnosis/cowswap"
+    ]
+  },
+  "added": "2022-04-01T08:42:05.000Z",
+  "supply": {
+    "circulating": 577650169.3855482,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

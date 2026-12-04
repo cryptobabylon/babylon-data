@@ -1,0 +1,56 @@
+{
+  "id": 10603,
+  "symbol": "IMX",
+  "name": "Immutable",
+  "slug": "immutable-x",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf57e7e7c23978c3caec3c3548e3d615c346e79ff"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.immutable.com/",
+      "https://imx.community/"
+    ],
+    "twitter": [
+      "https://twitter.com/Immutable"
+    ],
+    "message_board": [
+      "https://www.immutable.com/blog",
+      "https://www.immutable.com/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/TUa8a9A"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf57e7e7c23978c3caec3c3548e3d615c346e79ff",
+      "https://www.oklink.com/cn/eth/token/0xf57e7e7c23978c3caec3c3548e3d615c346e79ff"
+    ],
+    "reddit": [
+      "https://reddit.com/r/ImmutableX/"
+    ],
+    "technical_doc": [
+      "https://support.immutable.com/hc/en-us/articles/4405227590799"
+    ],
+    "announcement": [
+      "https://www.immutable.com/token"
+    ]
+  },
+  "added": "2021-06-24T00:00:00.000Z",
+  "supply": {
+    "circulating": 2000000000,
+    "total": 2000000000,
+    "max": 2000000000
+  }
+}

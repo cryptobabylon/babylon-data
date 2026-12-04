@@ -1,0 +1,41 @@
+{
+  "id": 35766,
+  "symbol": "SIREN",
+  "name": "siren",
+  "slug": "siren-bsc",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x997a58129890bbda032231a52ed1ddc845fc18e1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sirenai.me"
+    ],
+    "twitter": [
+      "https://twitter.com/genius_sirenBSC"
+    ],
+    "chat": [
+      "https://t.me/sirenbsc"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x997a58129890bbda032231a52ed1ddc845fc18e1"
+    ]
+  },
+  "added": "2025-02-14T16:40:35.000Z",
+  "supply": {
+    "circulating": 722512289.6927533,
+    "total": 722512289.6927533
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": 6719,
+  "symbol": "GRT",
+  "name": "The Graph",
+  "slug": "the-graph",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Enterprise Solutions",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Injective Ecosystem",
+      "Sora Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc944e90c64b2c07662a292be6244bdf05cda44a7"
+    },
+    {
+      "chain": "Sora",
+      "address": "0x00d1fb79bbd1005a678fbf2de9256b3afe260e8eead49bb07bd3a566f9fe8355"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x8a0cAc13c7da965a312f08ea4229c37869e85cB9"
+    },
+    {
+      "chain": "Solana",
+      "address": "HGsLG4PnZ28L8A4R5nPqKgZd86zUUdmfnkTRnuFJ5dAX"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x9623063377AD1B27544C965cCd7342f7EA7e88C7"
+    },
+    {
+      "chain": "Near",
+      "address": "c944e90c64b2c07662a292be6244bdf05cda44a7.factory.bridge.near"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://thegraph.com"
+    ],
+    "twitter": [
+      "https://twitter.com/graphprotocol"
+    ],
+    "message_board": [
+      "https://thegraph.com/blog/",
+      "https://thegraph.com/#newsletter"
+    ],
+    "chat": [
+      "https://thegraph.com/discord",
+      "https://t.me/GraphProtocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc944e90c64b2c07662a292be6244bdf05cda44a7",
+      "https://solscan.io/token/HGsLG4PnZ28L8A4R5nPqKgZd86zUUdmfnkTRnuFJ5dAX",
+      "https://thegraph.com/explorer/",
+      "https://avascan.info/blockchain/c/token/0x8a0cAc13c7da965a312f08ea4229c37869e85cB9"
+    ],
+    "reddit": [
+      "https://reddit.com/r/thegraph"
+    ],
+    "technical_doc": [
+      "https://thegraph.com/docs/"
+    ],
+    "source_code": [
+      "https://github.com/graphprotocol"
+    ]
+  },
+  "added": "2020-12-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 11072909642.420977,
+    "total": 11705834642.420769
+  }
+}

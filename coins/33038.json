@@ -1,0 +1,40 @@
+{
+  "id": 33038,
+  "symbol": "SKY",
+  "name": "Sky",
+  "slug": "sky",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x56072C95FAA701256059aa122697B133aDEd9279"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://sky.money/"
+    ],
+    "twitter": [
+      "https://twitter.com/SkyEcosystem"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x56072C95FAA701256059aa122697B133aDEd9279",
+      "https://etherscan.io/address/0x56072c95faa701256059aa122697b133aded9279"
+    ]
+  },
+  "added": "2024-09-18T13:25:16.000Z",
+  "supply": {
+    "circulating": 23268362152.072674,
+    "total": 23444661704.605965,
+    "max": 23462665147
+  }
+}

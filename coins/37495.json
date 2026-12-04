@@ -1,0 +1,58 @@
+{
+  "id": 37495,
+  "symbol": "TREE",
+  "name": "Treehouse",
+  "slug": "treehouse",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x77146784315Ba81904d654466968e3a7c196d1f3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x77146784315Ba81904d654466968e3a7c196d1f3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.treehouse.finance/",
+      "https://dor.treehouse.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/TreehouseFi"
+    ],
+    "message_board": [
+      "https://www.treehouse.finance/blog/tree-airdrop-checker"
+    ],
+    "chat": [
+      "https://discord.com/invite/treehousefi",
+      "https://treehouse.finance/blog"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x77146784315Ba81904d654466968e3a7c196d1f3",
+      "https://bscscan.com/token/0x77146784315ba81904d654466968e3a7c196d1f3"
+    ],
+    "reddit": [
+      "https://reddit.com/r/TreehouseFi"
+    ],
+    "technical_doc": [
+      "https://drive.google.com/file/d/1SZte5A_d3trYYiKma0-9KDL4WggZ-KWc/view?usp=sharing"
+    ],
+    "source_code": [
+      "https://github.com/treehouse-gaia"
+    ]
+  },
+  "added": "2025-07-25T07:33:20.000Z",
+  "supply": {
+    "circulating": 156122449,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

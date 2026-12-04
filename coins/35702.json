@@ -1,0 +1,58 @@
+{
+  "id": 35702,
+  "symbol": "NIL",
+  "name": "Nillion",
+  "slug": "nillion",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7Cf9a80db3B29eE8efE3710AadB7b95270572d47"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.nillion.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/nillion"
+    ],
+    "message_board": [
+      "https://nillion.com/news/"
+    ],
+    "chat": [
+      "https://discord.com/invite/nillionnetwork",
+      "https://x.com/buildonnillion"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7Cf9a80db3B29eE8efE3710AadB7b95270572d47",
+      "https://app.nansen.ai/token-god-mode?chain=ethereum&tab=transactions&tokenAddress=0x7Cf9a80db3B29eE8efE3710AadB7b95270572d47"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Nillion"
+    ],
+    "technical_doc": [
+      "https://docs.nillion.com/"
+    ],
+    "source_code": [
+      "https://github.com/NillionNetwork/"
+    ],
+    "announcement": [
+      "http://t.me/nillionofficialannouncements"
+    ]
+  },
+  "added": "2025-02-11T10:24:28.000Z",
+  "supply": {
+    "circulating": 562085705.718627,
+    "total": 1011598493.125196
+  }
+}

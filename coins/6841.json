@@ -1,0 +1,58 @@
+{
+  "id": 6841,
+  "symbol": "PHA",
+  "name": "Phala Network",
+  "slug": "phala-network",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "Gaming",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Polkadot Ecosystem",
+      "Polygon Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6c5bA91642F10282b576d91922Ae6448C9d52f4E"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://phala.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/PhalaNetwork"
+    ],
+    "message_board": [
+      "https://phala.network/blog"
+    ],
+    "chat": [
+      "https://t.me/phalanetwork",
+      "https://discord.com/invite/phala-network"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6c5bA91642F10282b576d91922Ae6448C9d52f4E",
+      "https://ethplorer.io/address/0x6c5bA91642F10282b576d91922Ae6448C9d52f4E"
+    ],
+    "technical_doc": [
+      "https://docs.phala.network/introduction/readme"
+    ],
+    "source_code": [
+      "https://github.com/Phala-Network"
+    ]
+  },
+  "added": "2020-09-13T00:00:00.000Z",
+  "supply": {
+    "circulating": 869701428.7043386,
+    "total": 1000000000
+  }
+}

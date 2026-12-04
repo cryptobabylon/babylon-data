@@ -1,0 +1,38 @@
+{
+  "id": 39049,
+  "symbol": "WET",
+  "name": "Humidifi",
+  "slug": "humidifi",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://humidifi.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/humidifi"
+    ],
+    "chat": [
+      "https://discord.com/invite/humidifixyz"
+    ],
+    "explorer": [
+      "https://solscan.io/token/WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U"
+    ]
+  },
+  "added": "2025-12-03T14:40:45.000Z",
+  "supply": {
+    "circulating": 170749709.382659,
+    "total": 999999695.382659,
+    "max": 1000000000
+  }
+}

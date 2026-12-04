@@ -1,0 +1,66 @@
+{
+  "id": 4030,
+  "symbol": "ALGO",
+  "name": "Algorand",
+  "slug": "algorand",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Research"
+    ],
+    "platform": [
+      "Algorand Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Algorand",
+      "address": "0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://algorand.foundation",
+      "https://algorandtechnologies.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/AlgoFoundation"
+    ],
+    "message_board": [
+      "https://forum.algorand.org/"
+    ],
+    "chat": [
+      "https://www.discord.gg/algorand",
+      "https://t.me/algorand",
+      "https://www.youtube.com/channel/UCYqAUajjZd0PuHyHslY_8Ww",
+      "https://www.youtube.com/@algodevs"
+    ],
+    "explorer": [
+      "https://allo.info/",
+      "https://explorer.perawallet.app/",
+      "https://lora.algokit.io/mainnet",
+      "https://explorer.bitquery.io/algorand"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AlgorandOfficial"
+    ],
+    "technical_doc": [
+      "https://developer.algorand.org/"
+    ],
+    "source_code": [
+      "https://github.com/algorand"
+    ],
+    "announcement": [
+      "https://algorand.foundation/algorand-foundation-marks-new-chapter-in-global-economics-with-inaugural-auction"
+    ]
+  },
+  "added": "2019-06-20T00:00:00.000Z",
+  "supply": {
+    "circulating": 9084715657.90132,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

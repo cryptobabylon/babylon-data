@@ -1,0 +1,45 @@
+{
+  "id": 26998,
+  "symbol": "SCR",
+  "name": "Scroll",
+  "slug": "scroll",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Scroll Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Scroll",
+      "address": "0xd29687c813d741e2f938f4ac377128810e217b1b"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://scroll.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Scroll_ZKP"
+    ],
+    "message_board": [
+      "https://scroll.io/blog",
+      "https://www.youtube.com/@Scroll_ZKP"
+    ],
+    "chat": [
+      "https://discord.com/invite/scroll"
+    ],
+    "explorer": [
+      "https://scrollscan.com/token/0xd29687c813d741e2f938f4ac377128810e217b1b"
+    ],
+    "source_code": [
+      "https://github.com/scroll-tech"
+    ]
+  },
+  "added": "2024-07-04T07:08:51.000Z",
+  "supply": {
+    "circulating": 190000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

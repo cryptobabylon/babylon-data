@@ -1,0 +1,78 @@
+{
+  "id": 32809,
+  "symbol": "ORDER",
+  "name": "Orderly",
+  "slug": "orderly-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xABD4C63d2616A5201454168269031355f4764337"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    },
+    {
+      "chain": "Base",
+      "address": "0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://orderly.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/OrderlyNetwork"
+    ],
+    "message_board": [
+      "https://orderly.network/blog/"
+    ],
+    "chat": [
+      "https://discord.com/invite/orderlynetwork",
+      "https://t.me/Orderly_Discussions/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xABD4C63d2616A5201454168269031355f4764337",
+      "https://arbiscan.io/token/0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8",
+      "https://optimistic.etherscan.io/token/0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8",
+      "https://polygonscan.com/token/0x4E200fE2f3eFb977d5fd9c430A41531FB04d97B8"
+    ],
+    "technical_doc": [
+      "https://orderly.network/docs/introduction/getting-started/what-is-orderly"
+    ],
+    "source_code": [
+      "https://github.com/OrderlyNetwork"
+    ],
+    "announcement": [
+      "https://t.me/OrderlyNetworkAnnouncements"
+    ]
+  },
+  "added": "2024-08-26T10:35:00.000Z",
+  "supply": {
+    "circulating": 432822832.01340294,
+    "total": 994579864.3574206,
+    "max": 1000000000
+  }
+}

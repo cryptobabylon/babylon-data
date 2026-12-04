@@ -1,0 +1,60 @@
+{
+  "id": 34434,
+  "symbol": "REKT",
+  "name": "Rekt (rekt.com)",
+  "slug": "rekt-eth",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xdd3B11eF34cd511a2DA159034a05fcb94D806686"
+    },
+    {
+      "chain": "Base",
+      "address": "0xb3e3c89b8d9c88b1fe96856e382959ee6291ebba"
+    },
+    {
+      "chain": "Solana",
+      "address": "vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x20482b0b4d9d8f60d3ab432b92f4c4b901a0d10c"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://rekt.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/rektcoin"
+    ],
+    "chat": [
+      "https://discord.com/invite/rektguynft",
+      "https://t.me/rektbrands"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xdd3b11ef34cd511a2da159034a05fcb94d806686",
+      "https://solscan.io/token/vQoYWru2pbUdcVkUrRH74ktQDJgVjRcDvsoDbUzM5n9",
+      "https://basescan.org/token/0xb3e3c89b8d9c88b1fe96856e382959ee6291ebba",
+      "http://bscscan.com/token/0x20482b0b4d9d8f60d3ab432b92f4c4b901a0d10c"
+    ]
+  },
+  "added": "2024-12-06T03:06:19.000Z",
+  "supply": {
+    "circulating": 284557466600479,
+    "total": 420690000000000,
+    "max": 420690000000000
+  }
+}

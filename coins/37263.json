@@ -1,0 +1,50 @@
+{
+  "id": 37263,
+  "symbol": "CC",
+  "name": "Canton",
+  "slug": "canton-network",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "Proof-of-Authority"
+    ],
+    "industry": [
+      "Enterprise Solutions"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://canton.network"
+    ],
+    "twitter": [
+      "https://twitter.com/CantonNetwork"
+    ],
+    "message_board": [
+      "https://lists.sync.global/",
+      "https://forum.canton.network/"
+    ],
+    "chat": [
+      "https://app.slack.com/client/T03T53E10/C08AP9QR7K4"
+    ],
+    "explorer": [
+      "https://www.cantonscan.com/",
+      "https://explorer.canton.nodefortress.io/",
+      "https://lighthouse.fivenorth.io/",
+      "https://cc.modo.link/mainnet/home"
+    ],
+    "technical_doc": [
+      "https://docs.canton.network/"
+    ],
+    "source_code": [
+      "https://github.com/canton-network/splice"
+    ],
+    "announcement": [
+      "https://sync.global/press/2024/leading-market-participants-partner-with-the-linux-foundation-to-form-the-global-synchronizer-foundation/"
+    ]
+  },
+  "added": "2025-07-08T04:07:45.000Z",
+  "supply": {
+    "circulating": 40162878338.376755,
+    "total": 40162878338.376755
+  }
+}

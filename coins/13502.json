@@ -1,0 +1,64 @@
+{
+  "id": 13502,
+  "symbol": "WLD",
+  "name": "Worldcoin",
+  "slug": "worldcoin-org",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Identity"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Optimism Ecosystem",
+      "World Chain Mainnet Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x163f8c2467924be0ae7b5347228cabf260318753"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1"
+    },
+    {
+      "chain": "World Chain Mainnet",
+      "address": "0x2cFc85d8E48F8EAB294be644d9E25C3030863003"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://worldcoin.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/worldnetwork"
+    ],
+    "message_board": [
+      "https://worldcoin.org/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/worldnetwork"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x163f8c2467924be0ae7b5347228cabf260318753",
+      "https://optimistic.etherscan.io/token/0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1",
+      "https://www.okx.com/web3/explorer/eth/token/0x163f8c2467924be0ae7b5347228cabf260318753"
+    ],
+    "technical_doc": [
+      "https://whitepaper.worldcoin.org/"
+    ],
+    "source_code": [
+      "https://github.com/worldcoin"
+    ],
+    "announcement": [
+      "https://worldcoin.org/blog/announcements/worldcoin-project-launches"
+    ]
+  },
+  "added": "2021-10-28T15:31:43.000Z",
+  "supply": {
+    "circulating": 3817945280.5501785,
+    "total": 10000000000
+  }
+}

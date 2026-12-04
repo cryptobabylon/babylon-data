@@ -1,0 +1,52 @@
+{
+  "id": 5034,
+  "symbol": "KSM",
+  "name": "Kusama",
+  "slug": "kusama",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Polkadot",
+      "Polkadot Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://kusama.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/kusamanetwork"
+    ],
+    "message_board": [
+      "https://guide.kusama.network/docs/community/",
+      "https://forum.polkadot.network/"
+    ],
+    "chat": [
+      "https://kusama-discord.w3f.tools/"
+    ],
+    "explorer": [
+      "https://kusama.subscan.io/",
+      "https://kusama.statescan.io/",
+      "https://3xpl.com/kusama",
+      "https://blockchair.com/kusama",
+      "https://polkadot.js.org/apps/#/explorer"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Kusama"
+    ],
+    "technical_doc": [
+      "https://guide.kusama.network/docs/kusama-getting-started/"
+    ],
+    "source_code": [
+      "https://github.com/paritytech/polkadot-sdk"
+    ],
+    "announcement": [
+      "https://medium.com/polkadot-network/kusama-network-7446706b8f4c"
+    ]
+  },
+  "added": "2019-12-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 19249117.39295113,
+    "total": 19249117.39295113
+  }
+}

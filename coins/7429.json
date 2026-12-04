@@ -1,0 +1,50 @@
+{
+  "id": 7429,
+  "symbol": "LQTY",
+  "name": "Liquity",
+  "slug": "liquity",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6DEA81C8171D0bA574754EF6F8b412F2Ed88c54D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.liquity.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/LiquityProtocol"
+    ],
+    "message_board": [
+      "https://www.liquity.org/blog"
+    ],
+    "chat": [
+      "https://discord.gg/liquity"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6DEA81C8171D0bA574754EF6F8b412F2Ed88c54D"
+    ],
+    "technical_doc": [
+      "https://docs.liquity.org/v2-documentation/technical-docs-and-audits"
+    ],
+    "source_code": [
+      "https://github.com/liquity"
+    ],
+    "announcement": [
+      "https://www.liquity.org/blog"
+    ]
+  },
+  "added": "2020-10-16T00:00:00.000Z",
+  "supply": {
+    "circulating": 96422077.1046654,
+    "total": 100000000,
+    "max": 100000000
+  }
+}

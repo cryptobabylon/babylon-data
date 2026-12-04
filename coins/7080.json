@@ -1,0 +1,61 @@
+{
+  "id": 7080,
+  "symbol": "GALA",
+  "name": "Gala",
+  "slug": "gala",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "Polygon Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xd1d2Eb1B1e90B638588728b4130137D262C87cae"
+    },
+    {
+      "chain": "Solana",
+      "address": "eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gala.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/GoGalaGames"
+    ],
+    "message_board": [
+      "https://blog.gala.games/"
+    ],
+    "chat": [
+      "http://www.galagames.chat/",
+      "https://t.me/PoweredByGala"
+    ],
+    "facebook": [
+      "https://www.facebook.com/GoGalaGames/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xd1d2Eb1B1e90B638588728b4130137D262C87cae",
+      "https://solscan.io/token/eEUiUs4JWYZrp72djAGF1A8PhpR6rHphGeGN7GbVLp6",
+      "https://www.oklink.com/eth/token/0xd1d2Eb1B1e90B638588728b4130137D262C87cae"
+    ],
+    "reddit": [
+      "https://reddit.com/r/GoGalaGames/"
+    ],
+    "announcement": [
+      "https://blog.gala.games/"
+    ]
+  },
+  "added": "2020-09-16T00:00:00.000Z",
+  "supply": {
+    "circulating": 51754735253.15262,
+    "total": 51754735253.15262,
+    "max": 51721491968.899605
+  }
+}

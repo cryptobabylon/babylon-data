@@ -1,0 +1,39 @@
+{
+  "id": 33440,
+  "symbol": "GOAT",
+  "name": "Goatseus Maximus",
+  "slug": "goatseus-maximus",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://goatchan.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/gospelofgoatse"
+    ],
+    "explorer": [
+      "https://solscan.io/token/CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump"
+    ]
+  },
+  "added": "2024-10-14T10:15:47.000Z",
+  "supply": {
+    "circulating": 999975948.736747,
+    "total": 999975948.736747,
+    "max": 1000000000
+  }
+}

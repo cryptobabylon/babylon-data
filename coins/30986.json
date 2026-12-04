@@ -1,0 +1,50 @@
+{
+  "id": 30986,
+  "symbol": "KMNO",
+  "name": "Kamino",
+  "slug": "kamino-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://kamino.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Kamino"
+    ],
+    "message_board": [
+      "https://gov.kamino.finance/"
+    ],
+    "chat": [
+      "https://discord.com/invite/kamino"
+    ],
+    "explorer": [
+      "https://solscan.io/token/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"
+    ],
+    "technical_doc": [
+      "https://kamino.com/build"
+    ],
+    "source_code": [
+      "https://github.com/Kamino-Finance"
+    ],
+    "announcement": [
+      "https://gov.kamino.finance/t/kamino-the-next-chapter/864"
+    ]
+  },
+  "added": "2024-04-30T06:37:24.000Z",
+  "supply": {
+    "circulating": 6134931899.5,
+    "total": 9999954272.383226,
+    "max": 10000000000
+  }
+}

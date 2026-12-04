@@ -1,0 +1,52 @@
+{
+  "id": 28674,
+  "symbol": "ACE",
+  "name": "Fusionist",
+  "slug": "fusionist",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media",
+      "Gaming"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc27A719105A987b4c34116223CAE8bd8F4B5def4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ace.fusionist.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/fusionistio"
+    ],
+    "message_board": [
+      "https://medium.com/@fusionistio"
+    ],
+    "explorer": [
+      "https://explorer-endurance.fusionist.io/accounts",
+      "https://bscscan.com/token/0xc27A719105A987b4c34116223CAE8bd8F4B5def4"
+    ],
+    "technical_doc": [
+      "https://www.fusionist.io/doc/Fusionist_Endurance_WhitePaper_Ver1.0_Publish.pdf"
+    ],
+    "source_code": [
+      "https://github.com/OpenFusionist"
+    ],
+    "announcement": [
+      "https://t.me/fusionistann"
+    ]
+  },
+  "added": "2023-12-11T13:06:52.000Z",
+  "supply": {
+    "circulating": 119367275,
+    "total": 146307870,
+    "max": 147000000
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 35336,
+  "symbol": "TRUMP",
+  "name": "OFFICIAL TRUMP",
+  "slug": "official-trump",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gettrumpmemes.com/",
+      "https://x.com/realDonaldTrump/status/1880446012168249386"
+    ],
+    "twitter": [
+      "https://twitter.com/GetTrumpMemes"
+    ],
+    "explorer": [
+      "https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+    ]
+  },
+  "added": "2025-01-18T04:19:35.000Z",
+  "supply": {
+    "circulating": 293866749.800815,
+    "total": 999998714.129313,
+    "max": 999998714.129313
+  }
+}

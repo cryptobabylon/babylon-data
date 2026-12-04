@@ -1,0 +1,44 @@
+{
+  "id": 25114,
+  "symbol": "CETUS",
+  "name": "Cetus Protocol",
+  "slug": "cetus-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.cetus.zone/"
+    ],
+    "twitter": [
+      "https://twitter.com/CetusProtocol"
+    ],
+    "message_board": [
+      "https://medium.com/@CetusProtocol"
+    ],
+    "chat": [
+      "https://discord.com/invite/cetusprotocol"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS"
+    ],
+    "announcement": [
+      "https://t.me/cetusprotocol"
+    ]
+  },
+  "added": "2023-05-09T13:55:38.000Z",
+  "supply": {
+    "circulating": 973913043,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

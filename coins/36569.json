@@ -1,0 +1,58 @@
+{
+  "id": 36569,
+  "symbol": "SPK",
+  "name": "Spark",
+  "slug": "spark",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc20059e0317DE91738d13af027DfC4a50781b066"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xAfF2e841851700D1Fc101995Ee6b81Ae21Bb87D7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://spark.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/sparkfinance"
+    ],
+    "message_board": [
+      "http://blog.spark.finance/"
+    ],
+    "chat": [
+      "https://discord.com/invite/sparkfinance",
+      "https://www.linkedin.com/company/sparkfinance/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc20059e0317DE91738d13af027DfC4a50781b066",
+      "https://etherscan.io/address/0xc20059e0317DE91738d13af027DfC4a50781b066",
+      "https://bscscan.com/token/0xAfF2e841851700D1Fc101995Ee6b81Ae21Bb87D7"
+    ],
+    "technical_doc": [
+      "https://docs.spark.finance/"
+    ],
+    "source_code": [
+      "https://github.com/sparkdotfi/spark-alm-controller"
+    ],
+    "announcement": [
+      "http://blog.spark.finance/"
+    ]
+  },
+  "added": "2025-05-21T08:03:34.000Z",
+  "supply": {
+    "circulating": 4090233364.1190124,
+    "total": 9999999999,
+    "max": 10000000000
+  }
+}

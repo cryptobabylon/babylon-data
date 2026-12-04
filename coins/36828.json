@@ -1,0 +1,44 @@
+{
+  "id": 36828,
+  "symbol": "USELESS",
+  "name": "Useless Coin",
+  "slug": "theuselesscoin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://theuselesscoin.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/theuselesscoin"
+    ],
+    "chat": [
+      "https://x.com/i/communities/1921225336253042983"
+    ],
+    "explorer": [
+      "https://solscan.io/token/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+    ],
+    "technical_doc": [
+      "https://theuselesscoin.com/whitepaper"
+    ]
+  },
+  "added": "2025-06-16T03:18:23.000Z",
+  "supply": {
+    "circulating": 999076952.350159,
+    "total": 999076952.350159,
+    "max": 1000000000
+  }
+}

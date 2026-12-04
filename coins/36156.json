@@ -1,0 +1,47 @@
+{
+  "id": 36156,
+  "symbol": "GUN",
+  "name": "GUNZ",
+  "slug": "gunz",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "3jUf2RTyXp867piSB2dt8uUcNiLDW58asjGtXkRAkBbe"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x26deBD39D5eD069770406FCa10A0E4f8d2c743eB"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gunbygunz.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/GUNbyGUNZ"
+    ],
+    "chat": [
+      "https://discord.com/invite/Gunzofficial"
+    ],
+    "explorer": [
+      "https://solscan.io/token/3jUf2RTyXp867piSB2dt8uUcNiLDW58asjGtXkRAkBbe",
+      "https://gunzscan.io/",
+      "https://snowtrace.io/token/0x26deBD39D5eD069770406FCa10A0E4f8d2c743eB?chainid=43114"
+    ],
+    "technical_doc": [
+      "http://www.gunbygunz.com/whitepaper"
+    ]
+  },
+  "added": "2025-03-27T13:48:37.000Z",
+  "supply": {
+    "circulating": 4240125683,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

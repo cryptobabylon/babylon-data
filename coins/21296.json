@@ -1,0 +1,42 @@
+{
+  "id": 21296,
+  "symbol": "ETHW",
+  "name": "EthereumPoW",
+  "slug": "ethereum-pow",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://ethereumpow.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/EthereumPoW"
+    ],
+    "message_board": [
+      "https://medium.com/@ETHW",
+      "https://twitter.com/ETHW_cn"
+    ],
+    "chat": [
+      "https://t.me/ethereumpow_official",
+      "https://t.me/ethereumpow"
+    ],
+    "explorer": [
+      "https://ethwscan.com"
+    ],
+    "source_code": [
+      "https://github.com/ethereumpow"
+    ],
+    "announcement": [
+      "https://linktr.ee/ethw"
+    ]
+  },
+  "added": "2022-08-08T05:19:50.000Z",
+  "supply": {
+    "circulating": 107818999.04993,
+    "total": 107818999.04993
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": 38408,
+  "symbol": "BARD",
+  "name": "Lombard",
+  "slug": "lombard",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf0DB65D17e30a966C2ae6A21f6BBA71cea6e9754"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd23A186A78c0B3B805505E5f8ea4083295ef9f3a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.lombard.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/lombard_finance"
+    ],
+    "message_board": [
+      "https://www.lombard.finance/blog/"
+    ],
+    "chat": [
+      "https://discord.com/invite/2HG7G69twc",
+      "https://t.me/+yKL57AkmSg84YTgx"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf0DB65D17e30a966C2ae6A21f6BBA71cea6e9754",
+      "https://bscscan.com/address/0xd23a186a78c0b3b805505e5f8ea4083295ef9f3a"
+    ],
+    "technical_doc": [
+      "https://docs.lombard.finance/"
+    ],
+    "source_code": [
+      "https://github.com/Liquid-Bitcoin/BARD/tree/main"
+    ]
+  },
+  "added": "2025-09-16T05:37:38.000Z",
+  "supply": {
+    "circulating": 419375000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

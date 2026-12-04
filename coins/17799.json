@@ -1,0 +1,110 @@
+{
+  "id": 17799,
+  "symbol": "AXL",
+  "name": "Axelar",
+  "slug": "axelar",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "Osmosis Ecosystem",
+      "Base Ecosystem",
+      "Linea Ecosystem",
+      "Sei Ecosystem",
+      "Mantle Ecosystem",
+      "Scroll Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x467719aD09025FcC6cF6F8311755809d45a5E5f3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8b1f4432F943c465A973FeDC6d7aa50Fc96f1f65"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x6e4E624106Cb12E168E6533F8ec7c82263358940"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x44c784266cf024a60e8acf2427b9857ace194c5d"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/903A61A498756EA560B85A85132D3AEE21B5DEDD41213725D22ABF276EA6945E"
+    },
+    {
+      "chain": "Base",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x8b1f4432F943c465A973FeDC6d7aa50Fc96f1f65"
+    },
+    {
+      "chain": "Scroll",
+      "address": "0x23ee2343B892b1BB63503a4FAbc840E0e2C6810f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://axelar.network/",
+      "https://app.squidrouter.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/axelarnetwork"
+    ],
+    "message_board": [
+      "https://medium.com/axelar"
+    ],
+    "chat": [
+      "https://discord.gg/axelar",
+      "https://t.me/axelarcommunity"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x467719aD09025FcC6cF6F8311755809d45a5E5f3",
+      "https://axelarscan.io/",
+      "https://bscscan.com/token/0x8b1f4432F943c465A973FeDC6d7aa50Fc96f1f65",
+      "https://polygonscan.com/token/0x6e4E624106Cb12E168E6533F8ec7c82263358940"
+    ],
+    "reddit": [
+      "https://reddit.com/r/axelar"
+    ],
+    "technical_doc": [
+      "https://axelar.network/wp-content/uploads/2021/07/axelar_whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/axelarnetwork"
+    ]
+  },
+  "added": "2022-02-02T02:48:14.000Z",
+  "supply": {
+    "circulating": 1259473001.700137,
+    "total": 1262149250.844559
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 39035,
+  "symbol": "ZKP",
+  "name": "zkPass",
+  "slug": "zkpass",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Data Provenance"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xe1be424f442d0687129128c6c38aace44f8c8dbc"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd89B7dD376E671c124352267516BEF1C2cc231a3"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc6c1be6c6d828f9cea70f1b8351879510fbf0065"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zkpass.org"
+    ],
+    "twitter": [
+      "https://twitter.com/zkPass"
+    ],
+    "message_board": [
+      "https://medium.com/zkPass"
+    ],
+    "chat": [
+      "https://discord.gg/zkpass"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xe1be424f442d0687129128c6c38aace44f8c8dbc",
+      "https://bscscan.com/token/0xd89B7dD376E671c124352267516BEF1C2cc231a3",
+      "https://basescan.org/token/0xc6c1be6c6d828f9cea70f1b8351879510fbf0065"
+    ],
+    "reddit": [
+      "https://reddit.com/r/zkpass"
+    ],
+    "technical_doc": [
+      "https://paper.zkpass.org/tech.pdf"
+    ],
+    "source_code": [
+      "https://github.com/zkPassOfficial"
+    ],
+    "announcement": [
+      "https://x.com/zkPass"
+    ]
+  },
+  "added": "2025-12-01T06:02:51.000Z",
+  "supply": {
+    "circulating": 315000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

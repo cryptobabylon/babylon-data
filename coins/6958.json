@@ -1,0 +1,60 @@
+{
+  "id": 6958,
+  "symbol": "ACH",
+  "name": "Alchemy Pay",
+  "slug": "alchemy-pay",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xed04915c23f00a313a544955524eb7dbd823143d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xBc7d6B50616989655AfD682fb42743507003056D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://alchemypay.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/AlchemyPay"
+    ],
+    "message_board": [
+      "https://alchemypay.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/alchemy_official"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xed04915c23f00a313a544955524eb7dbd823143d",
+      "https://bscscan.com/token/0xBc7d6B50616989655AfD682fb42743507003056D",
+      "https://www.oklink.com/eth/token/0xed04915c23f00a313a544955524eb7dbd823143d"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AlchemyPay/"
+    ],
+    "technical_doc": [
+      "https://file.alchemytech.io/Alchemy_WP-EN.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Alchemy-GPS"
+    ],
+    "announcement": [
+      "https://www.youtube.com/c/AlchemyPay"
+    ]
+  },
+  "added": "2020-09-09T00:00:00.000Z",
+  "supply": {
+    "circulating": 10311934420.959066,
+    "total": 15346246088,
+    "max": 15346246088
+  }
+}

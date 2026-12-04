@@ -1,0 +1,72 @@
+{
+  "id": 6783,
+  "symbol": "AXS",
+  "name": "Axie Infinity",
+  "slug": "axie-infinity",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Harmony Ecosystem",
+      "Ronin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xbb0e17ef65f82ab018d8edd776e8dd940327b28b"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x715d400f88c167884bbcc41c5fea407ed4d2f8a0"
+    },
+    {
+      "chain": "Solana",
+      "address": "HysWcbHiYY9888pHbaqhwLYZQeZrcQMXKQWRqS7zcPK5"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0x14a7b318fed66ffdcc80c1517c172c13852865de"
+    },
+    {
+      "chain": "Ronin",
+      "address": "0x97a9107c1793bc407d6f527b77e7fff4d812bece"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://axieinfinity.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/AxieInfinity"
+    ],
+    "message_board": [
+      "https://axieinfinity.medium.com"
+    ],
+    "chat": [
+      "https://discord.com/invite/axie",
+      "https://t.me/axieinfinity"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xbb0e17ef65f82ab018d8edd776e8dd940327b28b",
+      "https://solscan.io/token/HysWcbHiYY9888pHbaqhwLYZQeZrcQMXKQWRqS7zcPK5",
+      "https://bscscan.com/token/0x715d400f88c167884bbcc41c5fea407ed4d2f8a0",
+      "https://explorer.harmony.one/address/0x14a7b318fed66ffdcc80c1517c172c13852865de"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AxieInfinity"
+    ],
+    "technical_doc": [
+      "https://whitepaper.axieinfinity.com/"
+    ]
+  },
+  "added": "2020-08-31T00:00:00.000Z",
+  "supply": {
+    "circulating": 175597599.66801068,
+    "total": 270000000
+  }
+}

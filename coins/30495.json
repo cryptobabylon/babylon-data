@@ -1,0 +1,61 @@
+{
+  "id": 30495,
+  "symbol": "MON",
+  "name": "Monad",
+  "slug": "monad",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "Parallelized EVM"
+    ],
+    "platform": [
+      "Monad Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "CrAr4RRJMBVwRsZtT62pEhfA9H5utymC2mVx8e7FreP2"
+    },
+    {
+      "chain": "Monad",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.monad.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/monad"
+    ],
+    "message_board": [
+      "https://monadlabs.substack.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/monad",
+      "https://t.me/monad_xyz",
+      "https://www.youtube.com/@MonadFoundation"
+    ],
+    "explorer": [
+      "https://monadvision.com/",
+      "https://monadscan.com/",
+      "https://solscan.io/token/CrAr4RRJMBVwRsZtT62pEhfA9H5utymC2mVx8e7FreP2"
+    ],
+    "technical_doc": [
+      "https://docs.monad.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/category-labs"
+    ],
+    "announcement": [
+      "https://www.monad.xyz/announcements"
+    ]
+  },
+  "added": "2024-07-04T07:03:38.000Z",
+  "supply": {
+    "circulating": 25856174171,
+    "total": 101901864150,
+    "max": 114166666695
+  }
+}

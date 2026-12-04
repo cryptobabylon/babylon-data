@@ -1,0 +1,58 @@
+{
+  "id": 35268,
+  "symbol": "GPS",
+  "name": "GoPlus Security",
+  "slug": "goplus-security",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9a4a67721573f2c9209dfff972c52be4e3f6642e"
+    },
+    {
+      "chain": "Base",
+      "address": "0x0c1dc73159e30c4b06170f2593d3118968a0dca5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gopluslabs.io",
+      "https://app.gopluslabs.io"
+    ],
+    "twitter": [
+      "https://twitter.com/GoPlusSecurity"
+    ],
+    "message_board": [
+      "https://goplussecurity.medium.com/"
+    ],
+    "chat": [
+      "https://discord.gg/goplus",
+      "https://t.me/GoPlusSecurity"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x9a4a67721573f2c9209dfff972c52be4e3f6642e",
+      "https://basescan.org/address/0x0c1dc73159e30c4b06170f2593d3118968a0dca5"
+    ],
+    "technical_doc": [
+      "https://whitepaper.gopluslabs.io/goplus-network"
+    ],
+    "source_code": [
+      "https://github.com/GoPlusSecurity"
+    ],
+    "announcement": [
+      "https://x.com/goplussecurity"
+    ]
+  },
+  "added": "2025-01-16T08:01:34.000Z",
+  "supply": {
+    "circulating": 5959485800.579626,
+    "total": 9822841355.88599,
+    "max": 10000000000
+  }
+}

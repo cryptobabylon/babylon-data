@@ -1,0 +1,57 @@
+{
+  "id": 35114,
+  "symbol": "NAORIS",
+  "name": "NaoX Protocol",
+  "slug": "naoris-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1b379A79c91a540b2bcd612b4d713f31De1b80cc"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1b379a79c91a540b2bcd612b4d713f31de1b80cc"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.naox.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/NaoXProtocol"
+    ],
+    "message_board": [
+      "https://www.naox.org/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/naoxprotocol",
+      "https://t.me/NaorisProtocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x1b379A79c91a540b2bcd612b4d713f31De1b80cc",
+      "https://bscscan.com/token/0x1b379a79c91a540b2bcd612b4d713f31de1b80cc"
+    ],
+    "technical_doc": [
+      "https://www.naorisprotocol.com/whitepapers"
+    ],
+    "source_code": [
+      "https://github.com/Naoris-Protocol/naoris-token"
+    ],
+    "announcement": [
+      "https://blockchaintechnology-news.com/news/naoris-protocol-unveils-worlds-first-post-quantum-depin-for-cybersecurity-and-digital-trust/"
+    ]
+  },
+  "added": "2025-07-30T11:11:35.000Z",
+  "supply": {
+    "circulating": 542231153.3,
+    "total": 4000000000,
+    "max": 4000000000
+  }
+}

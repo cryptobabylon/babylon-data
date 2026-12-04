@@ -1,0 +1,62 @@
+{
+  "id": 33251,
+  "symbol": "WLFI",
+  "name": "World Liberty Financial",
+  "slug": "world-liberty-financial-wlfi",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xdA5e1988097297dCdc1f90D4dFE7909e847CBeF6"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x47474747477b199288bF72a1D702f7Fe0Fb1DEeA"
+    },
+    {
+      "chain": "Solana",
+      "address": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.worldlibertyfinancial.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/worldlibertyfi"
+    ],
+    "message_board": [
+      "https://governance.worldlibertyfinancial.com/"
+    ],
+    "chat": [
+      "https://t.me/defiant1s"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+      "https://solscan.io/token/WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+      "https://bscscan.com/token/0x47474747477b199288bF72a1D702f7Fe0Fb1DEeA"
+    ],
+    "technical_doc": [
+      "https://static.worldlibertyfinancial.com/docs/gold-paper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/worldliberty"
+    ],
+    "announcement": [
+      "https://x.com/worldlibertyfi/"
+    ]
+  },
+  "added": "2024-10-01T02:34:47.000Z",
+  "supply": {
+    "circulating": 26673035402,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

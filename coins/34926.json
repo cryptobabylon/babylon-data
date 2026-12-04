@@ -1,0 +1,38 @@
+{
+  "id": 34926,
+  "symbol": "ARC",
+  "name": "AI Rig Complex",
+  "slug": "ai-rig-complex",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.arc.fun/index.html"
+    ],
+    "twitter": [
+      "https://twitter.com/arcdotfun"
+    ],
+    "explorer": [
+      "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump"
+    ]
+  },
+  "added": "2024-12-27T10:34:59.000Z",
+  "supply": {
+    "circulating": 999981736.584733,
+    "total": 999981736.584733,
+    "max": 999998319
+  }
+}

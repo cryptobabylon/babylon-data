@@ -1,0 +1,68 @@
+{
+  "id": 5229,
+  "symbol": "ASR",
+  "name": "AS Roma Fan Token",
+  "slug": "as-roma-fan-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Sports"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "Chiliz Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Chiliz Chain",
+      "address": "0x0ac7bf9783ca1dcd86a39b5a2607160d29256eb0"
+    },
+    {
+      "chain": "Solana",
+      "address": "3cVuTnMj8FeqK82PDgK4JzKnLP7LM6GauqTyqnxtcSk1"
+    },
+    {
+      "chain": "Base",
+      "address": "0x53838837f258f8ef337c8b4ceb60a89190ecba8b"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.socios.com/asroma/"
+    ],
+    "twitter": [
+      "https://twitter.com/FanTokens"
+    ],
+    "message_board": [
+      "https://medium.com/socios"
+    ],
+    "chat": [
+      "https://t.me/chiliztrade"
+    ],
+    "facebook": [
+      "https://www.facebook.com/sociosdotcom"
+    ],
+    "explorer": [
+      "https://chiliscan.com/token/0x0Ac7bf9783CA1dcd86A39B5a2607160D29256EB0",
+      "https://solscan.io/token/3cVuTnMj8FeqK82PDgK4JzKnLP7LM6GauqTyqnxtcSk1",
+      "https://basescan.org/token/0x53838837f258f8Ef337C8b4CEb60a89190EcBa8B"
+    ],
+    "reddit": [
+      "https://reddit.com/r/chiliz"
+    ],
+    "technical_doc": [
+      "https://www.socios.com/legal-hub/whitepaper/asr-whitepaper/"
+    ],
+    "announcement": [
+      "https://www.socios.com/blog/"
+    ]
+  },
+  "added": "2020-02-13T00:00:00.000Z",
+  "supply": {
+    "circulating": 9245406.31205131,
+    "total": 9995000,
+    "max": 9995000
+  }
+}

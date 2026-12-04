@@ -1,0 +1,54 @@
+{
+  "id": 2300,
+  "symbol": "WAXP",
+  "name": "WAX",
+  "slug": "wax",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Media",
+      "Gaming",
+      "Entertainment",
+      "Payments"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x2a79324c19ef2b89ea98b23bc669b7e7c9f8a517"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://wax.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/WAX_io"
+    ],
+    "message_board": [
+      "https://wax-io.medium.com/"
+    ],
+    "chat": [
+      "https://go.wax.io/Discord",
+      "https://t.me/waxtokenannoucements"
+    ],
+    "explorer": [
+      "https://waxblock.io/",
+      "https://etherscan.io/token/0x2a79324c19ef2b89ea98b23bc669b7e7c9f8a517"
+    ],
+    "technical_doc": [
+      "https://github.com/worldwide-asset-exchange/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/worldwide-asset-exchange/"
+    ],
+    "announcement": [
+      "https://wax-io.medium.com/"
+    ]
+  },
+  "added": "2017-12-21T00:00:00.000Z",
+  "supply": {
+    "circulating": 4734861304.034442,
+    "total": 4735887559.727481
+  }
+}

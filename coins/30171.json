@@ -1,0 +1,49 @@
+{
+  "id": 30171,
+  "symbol": "ENA",
+  "name": "Ethena",
+  "slug": "ethena",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x57e114B691Db790C35207b2e685D4A43181e6061"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.ethena.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/ethena_labs"
+    ],
+    "message_board": [
+      "https://mirror.xyz/0xF99d0E4E3435cc9C9868D1C6274DfaB3e2721341"
+    ],
+    "chat": [
+      "https://t.me/ethena_labs",
+      "https://discord.com/ethena"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x57e114B691Db790C35207b2e685D4A43181e6061",
+      "https://www.okx.com/web3/explorer/eth/token/0x57e114B691Db790C35207b2e685D4A43181e6061"
+    ],
+    "technical_doc": [
+      "https://ethena-labs.gitbook.io/ethena-labs/"
+    ],
+    "source_code": [
+      "https://github.com/ethena-labs"
+    ]
+  },
+  "added": "2024-03-29T04:42:08.000Z",
+  "supply": {
+    "circulating": 13500000000,
+    "total": 15000000000,
+    "max": 15000000000
+  }
+}

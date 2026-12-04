@@ -1,0 +1,55 @@
+{
+  "id": 4807,
+  "symbol": "CTK",
+  "name": "Shentu",
+  "slug": "shentu",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Cybersecurity",
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "Cosmos Ecosystem",
+      "Injective Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa8c2b8eec3d368c0253ad3dae65a5f2bbb89c929"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.shentu.technology/"
+    ],
+    "twitter": [
+      "https://twitter.com/ShentuChain"
+    ],
+    "message_board": [
+      "https://medium.com/shentu-foundation"
+    ],
+    "chat": [
+      "https://t.me/shentu_chain",
+      "https://discord.com/invite/PsJ95xPqbC"
+    ],
+    "explorer": [
+      "https://explorer.shentu.technology",
+      "https://bscscan.com/token/0xa8c2b8eec3d368c0253ad3dae65a5f2bbb89c929",
+      "https://etherscan.io/token/0x4c67B8392fC17892338d590e5AE1aB7BE485BE50",
+      "https://polygonscan.com/token/0x799a88F32EBB23aA9Ef440a7A1cb37653af74422"
+    ],
+    "technical_doc": [
+      "https://www.shentu.technology/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/ShentuChain"
+    ]
+  },
+  "added": "2019-10-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 167036769,
+    "total": 167036769
+  }
+}

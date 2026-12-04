@@ -1,0 +1,60 @@
+{
+  "id": 38466,
+  "symbol": "BLESS",
+  "name": "Bless",
+  "slug": "bless",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "IoT",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7C8217517ed4711fe2DECCdFefFE8d906b9Ae11F"
+    },
+    {
+      "chain": "Solana",
+      "address": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bless.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/theblessnetwork"
+    ],
+    "message_board": [
+      "https://blessnetwork.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/blessnetwork",
+      "https://www.linkedin.com/company/blessnetwork"
+    ],
+    "explorer": [
+      "https://solscan.io/token/A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S",
+      "https://explorer.solana.com/address/A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S?cluster=",
+      "https://bscscan.com/token/0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f"
+    ],
+    "technical_doc": [
+      "https://bless.network/Bless%20Whitepaper_English.pdf"
+    ],
+    "source_code": [
+      "https://github.com/blessnetwork"
+    ]
+  },
+  "added": "2025-09-21T08:30:20.000Z",
+  "supply": {
+    "circulating": 2678378798.6927323,
+    "total": 9999959766.162731,
+    "max": 10000000000
+  }
+}

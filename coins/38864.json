@@ -1,0 +1,90 @@
+{
+  "id": 38864,
+  "symbol": "FOLKS",
+  "name": "Folks Finance",
+  "slug": "folks-finance",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Asset Management"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Algorand Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    },
+    {
+      "chain": "Algorand",
+      "address": "3203964481"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    },
+    {
+      "chain": "Base",
+      "address": "0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://folks.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/FolksFinance"
+    ],
+    "message_board": [
+      "https://folksfinance.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/folksfinance",
+      "https://t.me/FolksfinanceOfficial/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B",
+      "https://avascan.info/blockchain/all/address/0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B",
+      "https://polygonscan.com/address/0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B",
+      "https://bscscan.com/address/0xFF7F8F301F7A706E3CfD3D2275f5dc0b9EE8009B"
+    ],
+    "reddit": [
+      "https://reddit.com/r/FolksFinance"
+    ],
+    "technical_doc": [
+      "https://docs.xapp.folks.finance/"
+    ],
+    "source_code": [
+      "https://github.com/Folks-Finance/"
+    ],
+    "announcement": [
+      "https://x.com/FolksFinance/status/1985061632272187755"
+    ]
+  },
+  "added": "2025-11-03T03:03:56.000Z",
+  "supply": {
+    "circulating": 18327118.606077,
+    "total": 50000000,
+    "max": 50000000
+  }
+}

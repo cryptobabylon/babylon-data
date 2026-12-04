@@ -1,0 +1,57 @@
+{
+  "id": 39666,
+  "symbol": "BLEND",
+  "name": "Fluent",
+  "slug": "fluent",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xd8a271974e8edae9d7b58e3370dc1669427503f4"
+    },
+    {
+      "chain": "Solana",
+      "address": "BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.fluent.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/fluentxyz"
+    ],
+    "message_board": [
+      "https://www.fluent.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/fluentxyz"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xd8a271974e8edae9d7b58e3370dc1669427503f4",
+      "https://solscan.io/token/BWsnyEa1XtsNRdgPaDoA1WVUonF7BBGZTd2zc72NQsWT",
+      "https://fluentscan.xyz/address/0x1385B8f55A84f2BdA13EeD4099d29Eae03d553b2"
+    ],
+    "technical_doc": [
+      "https://docs.fluent.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/fluentlabs-xyz"
+    ],
+    "announcement": [
+      "https://www.fluent.xyz/"
+    ]
+  },
+  "added": "2026-04-22T19:39:33.000Z",
+  "supply": {
+    "circulating": 200000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

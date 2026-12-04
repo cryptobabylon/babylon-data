@@ -1,0 +1,53 @@
+{
+  "id": 1759,
+  "symbol": "SNT",
+  "name": "Status",
+  "slug": "status",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "Communications & Social Media",
+      "Content Creation"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x744d70fdbe2ba4cf95131626614a1763df805b9e"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://status.im/"
+    ],
+    "twitter": [
+      "https://twitter.com/ethstatus"
+    ],
+    "chat": [
+      "https://join.status.im/status"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
+      "https://etherscan.io/token/StatusNetwork",
+      "https://ethplorer.io/address/0x744d70fdbe2ba4cf95131626614a1763df805b9e"
+    ],
+    "reddit": [
+      "https://reddit.com/r/statusim"
+    ],
+    "technical_doc": [
+      "https://status.im/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/status-im"
+    ]
+  },
+  "added": "2017-06-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 4812295482.0327635,
+    "total": 6804870174.878168
+  }
+}

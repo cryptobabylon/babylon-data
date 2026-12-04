@@ -1,0 +1,65 @@
+{
+  "id": 38668,
+  "symbol": "ENSO",
+  "name": "Enso",
+  "slug": "enso",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x699F088b5DddcAFB7c4824db5B10B57B37cB0C66"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef"
+    },
+    {
+      "chain": "Base",
+      "address": "0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.enso.build/"
+    ],
+    "twitter": [
+      "https://twitter.com/EnsoBuild"
+    ],
+    "message_board": [
+      "https://blog.enso.build/"
+    ],
+    "chat": [
+      "https://discord.com/invite/enso-build"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x699F088b5DddcAFB7c4824db5B10B57B37cB0C66",
+      "https://etherscan.io/address/0x699F088b5DddcAFB7c4824db5B10B57B37cB0C66",
+      "https://bscscan.com/token/0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef"
+    ],
+    "technical_doc": [
+      "https://docs.enso.build/home"
+    ],
+    "source_code": [
+      "https://github.com/EnsoBuild/"
+    ],
+    "announcement": [
+      "https://x.com/EnsoBuild/status/1973757412495819073"
+    ]
+  },
+  "added": "2025-10-12T09:13:05.000Z",
+  "supply": {
+    "circulating": 20590000,
+    "total": 100000000,
+    "max": 127339703
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 29420,
+  "symbol": "VIRTUAL",
+  "name": "Virtuals Protocol",
+  "slug": "virtual-protocol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x44ff8620b8cA30902395A7bD3F2407e1A091BF73"
+    },
+    {
+      "chain": "Solana",
+      "address": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y"
+    },
+    {
+      "chain": "Base",
+      "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.virtuals.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/virtuals_io"
+    ],
+    "chat": [
+      "https://t.me/virtuals"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x44ff8620b8cA30902395A7bD3F2407e1A091BF73",
+      "https://solscan.io/token/3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+      "https://basescan.org/token/0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
+      "https://robinhoodchain.blockscout.com/token/0xc6911796042b15d7fa4f6cde69e245ddcd3d9c31"
+    ],
+    "technical_doc": [
+      "https://whitepaper.virtuals.io/"
+    ],
+    "source_code": [
+      "https://github.com/Virtual-Protocol"
+    ],
+    "announcement": [
+      "https://x.com/virtuals_io"
+    ]
+  },
+  "added": "2024-02-15T07:33:29.000Z",
+  "supply": {
+    "circulating": 659051770.388132,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

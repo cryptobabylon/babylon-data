@@ -1,0 +1,92 @@
+{
+  "id": 7288,
+  "symbol": "XVS",
+  "name": "Venus",
+  "slug": "venus",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "zkSync Era Ecosystem",
+      "Base Ecosystem",
+      "opBNB Ecosystem",
+      "Unichain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xd3CC9d8f3689B83c91b7B59cAB4946B063EB894A"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xc1eb7689147c81ac840d4ff0d298489fc7986d52"
+    },
+    {
+      "chain": "opBNB",
+      "address": "0x3E2e61F1c075881F3fB8dd568043d8c221fd5c61"
+    },
+    {
+      "chain": "zkSync Era",
+      "address": "0xD78ABD81a3D57712a3af080dc4185b698Fe9ac5A"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x4a971e87ad1F61f7f3081645f52a99277AE917cF"
+    },
+    {
+      "chain": "Base",
+      "address": "0xebB7873213c8d1d9913D8eA39Aa12d74cB107995"
+    },
+    {
+      "chain": "Unichain",
+      "address": "0x81908BBaad3f6fC74093540Ab2E9B749BB62aA0d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://venus.io/",
+      "https://app.venus.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/VenusProtocol"
+    ],
+    "message_board": [
+      "https://community.venus.io/"
+    ],
+    "chat": [
+      "https://t.me/VenusProtocol",
+      "https://discord.gg/venus-protocol-912811548651708448"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xd3CC9d8f3689B83c91b7B59cAB4946B063EB894A",
+      "https://bscscan.com/token/0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+      "https://opbnbscan.com/token/0x3E2e61F1c075881F3fB8dd568043d8c221fd5c61",
+      "https://explorer.zksync.io/address/0xD78ABD81a3D57712a3af080dc4185b698Fe9ac5A"
+    ],
+    "reddit": [
+      "https://reddit.com/r/venusprotocol"
+    ],
+    "technical_doc": [
+      "https://github.com/VenusProtocol/venus-protocol-documentation/tree/main/whitepapers"
+    ],
+    "source_code": [
+      "https://github.com/VenusProtocol"
+    ],
+    "announcement": [
+      "https://t.me/VenusNewsBroadcast"
+    ]
+  },
+  "added": "2020-10-05T00:00:00.000Z",
+  "supply": {
+    "circulating": 16495029.20466905,
+    "total": 30000000
+  }
+}

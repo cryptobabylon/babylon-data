@@ -1,0 +1,55 @@
+{
+  "id": 39382,
+  "symbol": "TRIA",
+  "name": "Tria",
+  "slug": "tria",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x228bEC415adE4b61D7CaF0adf8C91EAc587BA369"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xb0b92de23baa85fb06208277e925ced53edab482"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://tria.onelink.me/CFhU/hrc5rwhm",
+      "https://tria.so"
+    ],
+    "twitter": [
+      "https://twitter.com/useTria"
+    ],
+    "message_board": [
+      "https://usetria.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/triahq",
+      "https://t.me/usetria"
+    ],
+    "facebook": [
+      "https://www.facebook.com/useTria"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x228bEC415adE4b61D7CaF0adf8C91EAc587BA369",
+      "https://bscscan.com/token/0xb0b92de23baa85fb06208277e925ced53edab482"
+    ],
+    "source_code": [
+      "https://github.com/triahq"
+    ]
+  },
+  "added": "2026-01-17T07:37:07.000Z",
+  "supply": {
+    "circulating": 2854259927,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

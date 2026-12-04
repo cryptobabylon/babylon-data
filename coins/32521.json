@@ -1,0 +1,62 @@
+{
+  "id": 32521,
+  "symbol": "NEIRO",
+  "name": "Neiro",
+  "slug": "neiro",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem",
+      "HyperEVM Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x812ba41e071c7b7fa4ebcfb62df5f45f6fa853ee"
+    },
+    {
+      "chain": "Base",
+      "address": "0x5ca35ebc4f25b042d2cae75914c7e882e631fa9a"
+    },
+    {
+      "chain": "HyperEVM",
+      "address": "0x226702c0ca528c29eb9252b773c4f06492510f4c"
+    },
+    {
+      "chain": "Solana",
+      "address": "FkmodwcM4YULTKLNMo7VHs4HLPvm8iBVLJHTj9YhMr9h"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.neiroeth.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/neiro"
+    ],
+    "chat": [
+      "https://t.me/ETHNEIROCTO"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x812ba41e071c7b7fa4ebcfb62df5f45f6fa853ee",
+      "https://basescan.org/token/0x5ca35ebc4f25b042d2cae75914c7e882e631fa9a",
+      "https://ave.ai/token/0x226702c0ca528c29eb9252b773c4f06492510f4c-hyperevm",
+      "https://solscan.io/token/FkmodwcM4YULTKLNMo7VHs4HLPvm8iBVLJHTj9YhMr9h"
+    ],
+    "reddit": [
+      "https://reddit.com/r/neiro"
+    ]
+  },
+  "added": "2024-08-01T17:05:30.000Z",
+  "supply": {
+    "circulating": 420684319677.2607,
+    "total": 420690000000,
+    "max": 420690000000
+  }
+}

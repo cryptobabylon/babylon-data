@@ -1,0 +1,42 @@
+{
+  "id": 38464,
+  "symbol": "NOM",
+  "name": "Nomina",
+  "slug": "nomina",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6e6F6d696e61decd6605bD4a57836c5DB6923340"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.nomina.io"
+    ],
+    "twitter": [
+      "https://twitter.com/Nomina"
+    ],
+    "chat": [
+      "https://discord.gg/SnYHStyC"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6e6F6d696e61decd6605bD4a57836c5DB6923340",
+      "https://etherscan.io/address/0x6e6F6d696e61decd6605bD4a57836c5DB6923340"
+    ]
+  },
+  "added": "2025-09-21T03:45:28.000Z",
+  "supply": {
+    "circulating": 2900000000,
+    "total": 7500000000,
+    "max": 7500000000
+  }
+}

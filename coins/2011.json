@@ -1,0 +1,69 @@
+{
+  "id": 2011,
+  "symbol": "XTZ",
+  "name": "Tezos",
+  "slug": "tezos",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "Tezos Ecosystem",
+      "Etherlink Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Tezos",
+      "address": "Tez"
+    },
+    {
+      "chain": "Etherlink",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.tezos.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/tezos"
+    ],
+    "message_board": [
+      "https://forum.tezosagora.org/"
+    ],
+    "chat": [
+      "https://t.me/tezosplatform",
+      "https://discord.com/invite/yXaPy6s5Nr"
+    ],
+    "facebook": [
+      "https://www.facebook.com/tezosledger"
+    ],
+    "explorer": [
+      "https://tzstats.com/",
+      "https://tzkt.io/",
+      "https://bscscan.com/token/0x16939ef78684453bfdfb47825f8a5f714f12623a"
+    ],
+    "reddit": [
+      "https://reddit.com/r/tezos"
+    ],
+    "technical_doc": [
+      "https://tezos.com/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://gitlab.com/tezos/tezos"
+    ],
+    "announcement": [
+      "https://discord.com/invite/yXaPy6s5Nr"
+    ]
+  },
+  "added": "2017-10-06T00:00:00.000Z",
+  "supply": {
+    "circulating": 1103002200.16063,
+    "total": 1122944270.039446
+  }
+}

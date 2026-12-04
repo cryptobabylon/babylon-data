@@ -1,0 +1,53 @@
+{
+  "id": 32880,
+  "symbol": "KAIA",
+  "name": "Kaia",
+  "slug": "kaia",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "Klaytn Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "KAIA",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.kaia.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/kaiachain"
+    ],
+    "message_board": [
+      "https://www.medium.com/kaiachain/"
+    ],
+    "chat": [
+      "https://discord.gg/kaiachain",
+      "https://t.me/Kaiachain_EN"
+    ],
+    "explorer": [
+      "https://www.kaiascan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/kaiachain"
+    ],
+    "technical_doc": [
+      "https://docs.kaia.io/kaiatech/kaia-white-paper/"
+    ],
+    "source_code": [
+      "https://github.com/kaiachain/kaia"
+    ]
+  },
+  "added": "2024-10-29T05:17:50.000Z",
+  "supply": {
+    "circulating": 6481043905.751935,
+    "total": 6481043905.751935
+  }
+}

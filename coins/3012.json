@@ -1,0 +1,51 @@
+{
+  "id": 3012,
+  "symbol": "VTHO",
+  "name": "VeThor Token",
+  "slug": "vethor-token",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "VeChain",
+      "address": "0x0000000000000000000000000000456E65726779"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.vechain.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/vechainofficial"
+    ],
+    "message_board": [
+      "https://medium.com/@vechainofficial"
+    ],
+    "chat": [
+      "https://t.me/vechainandfriends"
+    ],
+    "facebook": [
+      "https://www.facebook.com/VeChainOfficial"
+    ],
+    "explorer": [
+      "https://vechainstats.com/account/0x0000000000000000000000000000456E65726779",
+      "https://vechainstats.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Vechain"
+    ],
+    "technical_doc": [
+      "https://docs.vechain.org"
+    ],
+    "source_code": [
+      "https://github.com/vechain/thor"
+    ],
+    "announcement": [
+      "https://x.com/vechainofficial"
+    ]
+  },
+  "added": "2018-07-30T00:00:00.000Z",
+  "supply": {
+    "circulating": 105030700543,
+    "total": 105030700543
+  }
+}

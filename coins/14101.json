@@ -1,0 +1,53 @@
+{
+  "id": 14101,
+  "symbol": "RON",
+  "name": "Ronin",
+  "slug": "ronin",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ronin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ronin",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://roninchain.com"
+    ],
+    "twitter": [
+      "https://twitter.com/Ronin_Network"
+    ],
+    "message_board": [
+      "https://blog.roninchain.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/roninnetwork"
+    ],
+    "explorer": [
+      "https://app.roninchain.com/"
+    ],
+    "technical_doc": [
+      "https://docs.roninchain.com/basics/white-paper"
+    ],
+    "source_code": [
+      "https://github.com/ronin-chain"
+    ],
+    "announcement": [
+      "https://x.com/Ronin_Network"
+    ]
+  },
+  "added": "2021-11-08T17:57:40.000Z",
+  "supply": {
+    "circulating": 772401679.4337813,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

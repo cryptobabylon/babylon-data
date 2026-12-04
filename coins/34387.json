@@ -1,0 +1,77 @@
+{
+  "id": 34387,
+  "symbol": "RLUSD",
+  "name": "Ripple USD",
+  "slug": "ripple-usd",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Unichain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
+    },
+    {
+      "chain": "XRP Ledger",
+      "address": "524C555344000000000000000000000000000000.rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De"
+    },
+    {
+      "chain": "Base",
+      "address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
+    },
+    {
+      "chain": "Unichain",
+      "address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
+    },
+    {
+      "chain": "Ink",
+      "address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ripple.com/solutions/stablecoin/"
+    ],
+    "twitter": [
+      "https://twitter.com/Ripple"
+    ],
+    "message_board": [
+      "https://ripple.com/solutions/stablecoin/"
+    ],
+    "chat": [
+      "https://www.linkedin.com/company/rippleofficial"
+    ],
+    "facebook": [
+      "https://www.facebook.com/rippleofficial"
+    ],
+    "explorer": [
+      "https://xrpscan.com/token/524C555344000000000000000000000000000000.rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+      "https://livenet.xrpl.org/accounts/rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De/transactions",
+      "https://etherscan.io/token/0x8292bb45bf1ee4d140127049757c2e0ff06317ed"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Ripple/"
+    ],
+    "technical_doc": [
+      "https://ripple.com/reports/rlusd-whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/ripple/RLUSD-Implementation/blob/main/doc/rlusd-xrpl-settings.md"
+    ],
+    "announcement": [
+      "https://ripple.com/solutions/stablecoin/"
+    ]
+  },
+  "added": "2024-12-18T07:22:18.000Z",
+  "supply": {
+    "circulating": 2787680838.2706537,
+    "total": 2787680838.2706537
+  }
+}

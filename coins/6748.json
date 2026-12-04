@@ -1,0 +1,50 @@
+{
+  "id": 6748,
+  "symbol": "CFG",
+  "name": "Centrifuge",
+  "slug": "centrifuge",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://centrifuge.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/centrifuge"
+    ],
+    "message_board": [
+      "https://centrifuge.io/blog"
+    ],
+    "chat": [
+      "https://t.me/centrifuge_chat",
+      "https://discord.com/invite/yEzyUq5gxF"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94"
+    ],
+    "technical_doc": [
+      "https://docs.centrifuge.io/"
+    ],
+    "source_code": [
+      "https://github.com/centrifuge/"
+    ],
+    "announcement": [
+      "https://gov.centrifuge.io/"
+    ]
+  },
+  "added": "2020-08-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 577151407,
+    "total": 697164473
+  }
+}

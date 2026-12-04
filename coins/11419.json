@@ -1,0 +1,58 @@
+{
+  "id": 11419,
+  "symbol": "GRAM",
+  "name": "Gram (prev. Toncoin)",
+  "slug": "gram",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "platform": [
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x582d872a1b094fc48f5de31d3b73f2d9be47def1"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x76a797a59ba2c17726896976b7b3747bfd1d220f"
+    },
+    {
+      "chain": "TON",
+      "address": "EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ton.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/ton_blockchain"
+    ],
+    "chat": [
+      "https://t.me/tonblockchain"
+    ],
+    "explorer": [
+      "https://tonscan.org/",
+      "https://tonviewer.com/"
+    ],
+    "technical_doc": [
+      "https://ton.org/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/ton-blockchain"
+    ],
+    "announcement": [
+      "https://t.me/gram"
+    ]
+  },
+  "added": "2021-08-26T13:40:22.000Z",
+  "supply": {
+    "circulating": 2903449259.827447,
+    "total": 5294970939.737002
+  }
+}

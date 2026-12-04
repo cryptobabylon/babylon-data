@@ -1,0 +1,64 @@
+{
+  "id": 36405,
+  "symbol": "SXT",
+  "name": "Space and Time",
+  "slug": "space-and-time",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Data Provenance"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xE6Bfd33F52d82Ccb5b37E16D3dD81f9FFDAbB195"
+    },
+    {
+      "chain": "Base",
+      "address": "0xA2c22252cDc8b7cDdEe1B0b2E242818509fCf7b8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.spaceandtime.io"
+    ],
+    "twitter": [
+      "https://twitter.com/spaceandtime"
+    ],
+    "message_board": [
+      "https://www.spaceandtime.io/blog",
+      "https://medium.com/@SpaceandTimeDB"
+    ],
+    "chat": [
+      "https://discord.gg/spaceandtimedb"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xE6Bfd33F52d82Ccb5b37E16D3dD81f9FFDAbB195",
+      "https://basescan.org/token/0xa2c22252cdc8b7cddee1b0b2e242818509fcf7b8"
+    ],
+    "reddit": [
+      "https://reddit.com/r/spaceandtimeDB"
+    ],
+    "technical_doc": [
+      "https://spaceandtime.io/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/spaceandtimelabs"
+    ],
+    "announcement": [
+      "https://www.spaceandtime.io/blog/introducing-the-space-and-time-sxt-token"
+    ]
+  },
+  "added": "2025-05-02T07:29:58.000Z",
+  "supply": {
+    "circulating": 2177411654.4418616,
+    "total": 5000000000,
+    "max": 5000000000
+  }
+}

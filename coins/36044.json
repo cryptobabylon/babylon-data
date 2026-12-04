@@ -1,0 +1,62 @@
+{
+  "id": 36044,
+  "symbol": "NXPC",
+  "name": "NEXPACE",
+  "slug": "maplestory-universe",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Avalanche Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x5E0E90E268BC247Cc850c789A0DB0d5c7621fb59"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xf2b51cc1850fed939658317a22d73d3482767591"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://msu.io",
+      "https://nexpace.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/MaplestoryU"
+    ],
+    "message_board": [
+      "https://medium.com/@MaplestoryU"
+    ],
+    "chat": [
+      "https://discord.com/invite/maplestoryuniverse",
+      "https://medium.com/maplestory-universe"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xf2b51cc1850fed939658317a22d73d3482767591",
+      "https://msu-explorer.xangle.io/",
+      "https://snowscan.xyz/token/0x5E0E90E268BC247Cc850c789A0DB0d5c7621fb59"
+    ],
+    "technical_doc": [
+      "https://docs.nexpace.io/"
+    ],
+    "source_code": [
+      "https://github.com/NEXPACE-Limited"
+    ],
+    "announcement": [
+      "https://medium.com/maplestory-universe/live-world-leap-registration-is-now-open-7fa3cc872017"
+    ]
+  },
+  "added": "2025-03-17T06:30:59.000Z",
+  "supply": {
+    "circulating": 226387872.6456343,
+    "total": 885783773.6456343,
+    "max": 1000000000
+  }
+}

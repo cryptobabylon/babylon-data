@@ -1,0 +1,65 @@
+{
+  "id": 11294,
+  "symbol": "RARE",
+  "name": "SuperRare",
+  "slug": "superrare",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xba5BDe662c17e2aDFF1075610382B9B691296350"
+    },
+    {
+      "chain": "Base",
+      "address": "0x691077c8e8de54ea84efd454630439f99bd8c92f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://rare.xyz/",
+      "https://superrare.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/SuperRare"
+    ],
+    "message_board": [
+      "https://forum.rare.xyz/"
+    ],
+    "chat": [
+      "https://t.me/SuperRare"
+    ],
+    "facebook": [
+      "https://www.facebook.com/p/SuperRare-100083050404703/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xba5BDe662c17e2aDFF1075610382B9B691296350"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SuperRare"
+    ],
+    "technical_doc": [
+      "https://docs.rare.xyz"
+    ],
+    "source_code": [
+      "https://github.com/orgs/Transient-Labs"
+    ],
+    "announcement": [
+      "https://docs.superrare.com/whitepapers/master/the-rare-token/token-distribution"
+    ]
+  },
+  "added": "2021-08-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 825417789.8297726,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

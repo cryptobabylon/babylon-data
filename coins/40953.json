@@ -1,0 +1,45 @@
+{
+  "id": 40953,
+  "symbol": "XDP",
+  "name": "Doppler Finance",
+  "slug": "doppler-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x07b3D902783c3C12b077508c3B5c00113d1291D0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://doppler.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/doppler_fi"
+    ],
+    "message_board": [
+      "https://blog.doppler.finance/"
+    ],
+    "chat": [
+      "https://discord.com/invite/hvDrh3WXhr",
+      "https://t.me/doppler_finance"
+    ],
+    "technical_doc": [
+      "https://docs.doppler.finance/"
+    ],
+    "announcement": [
+      "https://t.me/doppler_finance"
+    ]
+  },
+  "added": "2026-08-03T00:06:02.000Z",
+  "supply": {
+    "circulating": 1317700000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

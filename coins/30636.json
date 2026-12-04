@@ -1,0 +1,55 @@
+{
+  "id": 30636,
+  "symbol": "ZBCN",
+  "name": "Zebec Network",
+  "slug": "zebec-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Payments",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zebec.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Zebec_HQ"
+    ],
+    "message_board": [
+      "https://medium.com/zebec-protocol/zbcn-tokenomics-ace794246616"
+    ],
+    "chat": [
+      "https://discord.com/invite/fJM9cHuvvB",
+      "https://t.me/zebececosystem"
+    ],
+    "explorer": [
+      "https://solscan.io/token/ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
+    ],
+    "technical_doc": [
+      "https://docs.zebec.io/zebec-network-white-paper"
+    ],
+    "source_code": [
+      "https://github.com/Zebec-protocol/"
+    ],
+    "announcement": [
+      "https://medium.com/zebec-protocol/zbcn-tokenomics-ace794246616"
+    ]
+  },
+  "added": "2024-04-15T04:07:21.000Z",
+  "supply": {
+    "circulating": 99998765914.18634,
+    "total": 99998765914.18634,
+    "max": 100000000000
+  }
+}

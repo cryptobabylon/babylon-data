@@ -1,0 +1,110 @@
+{
+  "id": 6758,
+  "symbol": "SUSHI",
+  "name": "SushiSwap",
+  "slug": "sushiswap",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Arbitrum Ecosystem",
+      "Celo Ecosystem",
+      "Harmony Ecosystem",
+      "Injective Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6b3595068778dd592e39a122f4f5a5cf09c90fe2"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x947950BcC74888a40Ffa2593C5798F11Fc9124C4"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0xae75A438b2E0cB8Bb01Ec1E1e376De11D44477CC"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x0b3f868e0be5597d5db7feb59e1cadbb0fdda50a"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x39cf1bd5f15fb22ec3d9ff86b0727afc203427cc"
+    },
+    {
+      "chain": "Celo",
+      "address": "0xd15ec721c2a896512ad29c671997dd68f9593226"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x3eaEb77b03dBc0F6321AE1b72b2E9aDb0F60112B"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0xbec775cb42abfa4288de81f387a9b1a3c4bc552a"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xd4d42f0b6def4ce0383636770ef773390d85c61a"
+    },
+    {
+      "chain": "Base",
+      "address": "0x7D49a065D17d6d4a55dc13649901fdBB98B2AFBA"
+    },
+    {
+      "chain": "Katana",
+      "address": "0x17bff452dae47e07cea877ff0e1aba17eb62b0ab"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x0bb40d7fbae7f0c69bc5910c601987dce697d85f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://sushi.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/sushiswap"
+    ],
+    "message_board": [
+      "https://www.sushi.com/blog"
+    ],
+    "chat": [
+      "https://sushi.com/discord"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6b3595068778dd592e39a122f4f5a5cf09c90fe2",
+      "https://bscscan.com/token/0x947950BcC74888a40Ffa2593C5798F11Fc9124C4",
+      "https://blockscout.com/xdai/mainnet/tokens/0x2995D1317DcD4f0aB89f4AE60F3f020A4F17C7CE/token-transfers"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SushiSwap"
+    ],
+    "technical_doc": [
+      "https://docs.sushi.com/pdf/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/sushiswap/sushiswap"
+    ],
+    "announcement": [
+      "https://www.sushi.com/blog"
+    ]
+  },
+  "added": "2020-08-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 286835151.28760004,
+    "total": 291514753.90092283
+  }
+}

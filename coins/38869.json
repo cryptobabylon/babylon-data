@@ -1,0 +1,60 @@
+{
+  "id": 38869,
+  "symbol": "US",
+  "name": "Talus",
+  "slug": "talus-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0xee962a61432231c2ede6946515beb02290cb516ad087bb06a731e922b2a5f57a::us::US"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x51f1AFC16E154d1601e61EcA21d8Af4897f1e840"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://talus.foundation",
+      "https://talus.network"
+    ],
+    "twitter": [
+      "https://twitter.com/Talus_Labs"
+    ],
+    "message_board": [
+      "https://blog.talus.network"
+    ],
+    "chat": [
+      "https://discord.gg/talusnetwork"
+    ],
+    "explorer": [
+      "https://suiscan.xyz/mainnet/coin/0xee962a61432231c2ede6946515beb02290cb516ad087bb06a731e922b2a5f57a::us::US/traders",
+      "https://bscscan.com/address/0x51f1afc16e154d1601e61eca21d8af4897f1e840"
+    ],
+    "technical_doc": [
+      "https://talus.network/litepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Talus-Network"
+    ],
+    "announcement": [
+      "https://x.com/Talus_Labs/status/1995909421940056135"
+    ]
+  },
+  "added": "2025-11-03T07:42:28.000Z",
+  "supply": {
+    "circulating": 2874677451,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

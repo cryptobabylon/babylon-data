@@ -1,0 +1,53 @@
+{
+  "id": 7431,
+  "symbol": "AKT",
+  "name": "Akash Network",
+  "slug": "akash-network",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Solana Ecosystem",
+      "Injective Ecosystem",
+      "Osmosis Ecosystem"
+    ],
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "Web3",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/1480B8FD20AD5FCAE81EA87584D269547DD4D436843C1D20F15E00EB64743EF4"
+    },
+    {
+      "chain": "Solana",
+      "address": "5d3fjPDdkYbtYcAMR9PC2TANaEyhzuyP8JxTEwqjVgBZ"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://akash.network"
+    ],
+    "twitter": [
+      "https://twitter.com/akashnet"
+    ],
+    "chat": [
+      "https://t.me/akashnw"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/osmosis/assets/ibc/1480B8FD20AD5FCAE81EA87584D269547DD4D436843C1D20F15E00EB64743EF4",
+      "https://stats.akash.network/",
+      "https://solscan.io/token/5d3fjPDdkYbtYcAMR9PC2TANaEyhzuyP8JxTEwqjVgBZ"
+    ]
+  },
+  "added": "2020-10-16T00:00:00.000Z",
+  "supply": {
+    "circulating": 300495410.982565,
+    "total": 300495410.982565,
+    "max": 388539008
+  }
+}

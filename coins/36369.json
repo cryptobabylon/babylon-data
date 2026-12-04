@@ -1,0 +1,56 @@
+{
+  "id": 36369,
+  "symbol": "HAEDAL",
+  "name": "Haedal Protocol",
+  "slug": "haedal-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x3a304c7feba2d819ea57c3542d68439ca2c386ba02159c740f7b406e592c62ea::haedal::HAEDAL"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3D9bE0aC1001cd81c32464276D863d2FFdCa4967"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.haedal.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/HaedalProtocol"
+    ],
+    "message_board": [
+      "https://medium.com/@haedal"
+    ],
+    "chat": [
+      "https://discord.com/invite/haedalprotocol"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x3d9be0ac1001cd81c32464276d863d2ffdca4967",
+      "https://suivision.xyz/coin/0x3a304c7feba2d819ea57c3542d68439ca2c386ba02159c740f7b406e592c62ea::haedal::HAEDAL"
+    ],
+    "technical_doc": [
+      "https://haedal-protocol.gitbook.io/haedal-protocol-docs"
+    ],
+    "source_code": [
+      "https://github.com/haedallsd"
+    ],
+    "announcement": [
+      "https://x.com/binance/status/1916392695758508423"
+    ]
+  },
+  "added": "2025-04-29T10:59:51.000Z",
+  "supply": {
+    "circulating": 575000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

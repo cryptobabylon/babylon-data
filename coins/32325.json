@@ -1,0 +1,57 @@
+{
+  "id": 32325,
+  "symbol": "PUFFER",
+  "name": "Puffer",
+  "slug": "puffer",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "EigenLayer Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4d1C297d39C5c1277964D0E3f8Aa901493664530"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x87d00066cf131ff54B72B134a217D5401E5392b6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.puffer.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/puffer_finance"
+    ],
+    "message_board": [
+      "https://medium.com/@puffer.fi"
+    ],
+    "chat": [
+      "https://t.me/puffer_fi",
+      "https://discord.com/invite/pufferfi"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4d1C297d39C5c1277964D0E3f8Aa901493664530"
+    ],
+    "technical_doc": [
+      "https://docs.puffer.fi/"
+    ],
+    "source_code": [
+      "https://github.com/PufferFinance"
+    ],
+    "announcement": [
+      "https://x.com/puffer_finance"
+    ]
+  },
+  "added": "2024-08-05T03:39:24.000Z",
+  "supply": {
+    "circulating": 597671738,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

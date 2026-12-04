@@ -1,0 +1,77 @@
+{
+  "id": 34987,
+  "symbol": "FLOCK",
+  "name": "FLock.io",
+  "slug": "flock-io",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "HyperEVM Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691"
+    },
+    {
+      "chain": "Solana",
+      "address": "FmysnoAQ7ifx3La6C7D9cM5tcpoTxEnakbnZPhrC2pJi"
+    },
+    {
+      "chain": "HyperEVM",
+      "address": "0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://flock.io"
+    ],
+    "twitter": [
+      "https://twitter.com/flock_io"
+    ],
+    "message_board": [
+      "https://www.flock.io/blog"
+    ],
+    "chat": [
+      "https://t.me/flock_io_community"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691"
+    ],
+    "technical_doc": [
+      "https://www.flock.io/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/FLock-io"
+    ],
+    "announcement": [
+      "https://x.com/flock_io/status/1872556479712268552"
+    ]
+  },
+  "added": "2025-01-01T16:00:00.000Z",
+  "supply": {
+    "circulating": 530507251.3551681,
+    "total": 531198608.2902005,
+    "max": 1000000000
+  }
+}

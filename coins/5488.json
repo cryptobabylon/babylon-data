@@ -1,0 +1,46 @@
+{
+  "id": 5488,
+  "symbol": "JST",
+  "name": "JUST",
+  "slug": "just",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "TRON Ecosystem",
+      "Tron20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Tron20",
+      "address": "TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://just.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/defi_just"
+    ],
+    "message_board": [
+      "https://medium.com/@TronFoundation/the-testnet-of-the-tron-based-stablecoins-lending-platform-successfully-completed-platform-662e0649209f"
+    ],
+    "chat": [
+      "https://t.me/just_defi"
+    ],
+    "explorer": [
+      "https://tronscan.org/#/token20/TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9",
+      "https://www.oklink.com/trx/token/TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9"
+    ],
+    "technical_doc": [
+      "https://www.just.network/docs/white_paper_en.pdf"
+    ]
+  },
+  "added": "2020-05-07T00:00:00.000Z",
+  "supply": {
+    "circulating": 8018019892.341737,
+    "total": 8018019892.341737,
+    "max": 9900000000
+  }
+}

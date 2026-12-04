@@ -1,0 +1,56 @@
+{
+  "id": 35710,
+  "symbol": "SHELL",
+  "name": "MyShell",
+  "slug": "myshell",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf2c88757f8d03634671208935974B60a2a28Bdb3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xf2c88757f8d03634671208935974B60a2a28Bdb3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://myshell.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/myshell_ai"
+    ],
+    "message_board": [
+      "https://medium.com/@MyShell.ai"
+    ],
+    "chat": [
+      "https://discord.gg/myshell"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf2c88757f8d03634671208935974B60a2a28Bdb3",
+      "https://bscscan.com/token/0xf2c88757f8d03634671208935974B60a2a28Bdb3"
+    ],
+    "technical_doc": [
+      "https://docs.myshell.ai"
+    ],
+    "source_code": [
+      "https://github.com/myshell-ai"
+    ]
+  },
+  "added": "2025-02-12T03:34:17.000Z",
+  "supply": {
+    "circulating": 473999999.99915,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 11841,
+  "symbol": "ARB",
+  "name": "Arbitrum",
+  "slug": "arbitrum",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x912CE59144191C1204E64559FE8253a0e49E6548"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xB50721BCf8d664c30412Cfbc6cf7a15145234ad1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://arbitrum.io/",
+      "https://arbitrum.foundation"
+    ],
+    "twitter": [
+      "https://twitter.com/arbitrum"
+    ],
+    "message_board": [
+      "https://blog.arbitrum.io/"
+    ],
+    "chat": [
+      "https://discord.com/invite/arbitrum"
+    ],
+    "explorer": [
+      "https://arbiscan.io/token/0x912CE59144191C1204E64559FE8253a0e49E6548",
+      "https://app.nansen.ai/token-god-mode?chain=arbitrum&tab=transactions&tokenAddress=0x912CE59144191C1204E64559FE8253a0e49E6548",
+      "https://etherscan.io/token/0xB50721BCf8d664c30412Cfbc6cf7a15145234ad1",
+      "https://nova-explorer.arbitrum.io/token/0xf823C3cD3CeBE0a1fA952ba88Dc9EEf8e0Bf46AD/token-transfers",
+      "https://www.oklink.com/arbitrum/token/0x912ce59144191c1204e64559fe8253a0e49e6548"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Arbitrum/"
+    ],
+    "technical_doc": [
+      "https://docs.arbitrum.io/"
+    ],
+    "source_code": [
+      "https://github.com/OffchainLabs/nitro"
+    ],
+    "announcement": [
+      "https://blog.arbitrum.io/"
+    ]
+  },
+  "added": "2023-03-23T12:50:11.000Z",
+  "supply": {
+    "circulating": 6997670388,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

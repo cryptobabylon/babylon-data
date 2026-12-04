@@ -1,0 +1,75 @@
+{
+  "id": 23756,
+  "symbol": "CGPT",
+  "name": "ChainGPT",
+  "slug": "chaingpt",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "Communications & Social Media",
+      "AI & Big Data",
+      "Content Creation",
+      "Research"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9840652DC04fb9db2C43853633f0F62BE6f00f98"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x25931894a86d47441213199621f1f2994e1c39aa"
+    },
+    {
+      "chain": "Solana",
+      "address": "CCDfDXZxzZtkZLuhY48gyKdXc5KywqpR8xEVHHh8ck1G"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.chaingpt.org",
+      "https://app.chaingpt.org"
+    ],
+    "twitter": [
+      "https://twitter.com/Chain_GPT"
+    ],
+    "message_board": [
+      "https://medium.com/@chaingpt",
+      "https://www.chaingpt.org/blog"
+    ],
+    "chat": [
+      "https://t.me/chaingpt",
+      "https://discord.com/invite/chaingpt",
+      "https://www.instagram.com/chaingptai/",
+      "https://www.linkedin.com/company/chaingpt"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x25931894a86d47441213199621f1f2994e1c39aa",
+      "https://app.nansen.ai/token-god-mode?chain=ethereum&tab=transactions&tokenAddress=0x25931894a86d47441213199621f1f2994e1c39aa",
+      "https://solscan.io/token/CCDfDXZxzZtkZLuhY48gyKdXc5KywqpR8xEVHHh8ck1G",
+      "https://bscscan.com/token/0x9840652DC04fb9db2C43853633f0F62BE6f00f98"
+    ],
+    "technical_doc": [
+      "https://docs.chaingpt.org"
+    ],
+    "source_code": [
+      "https://github.com/ChainGPT-org/"
+    ],
+    "announcement": [
+      "https://t.me/chaingptnews"
+    ]
+  },
+  "added": "2023-04-10T12:12:43.000Z",
+  "supply": {
+    "circulating": 932915115.2047181,
+    "total": 997765061.7824565,
+    "max": 1000000000
+  }
+}

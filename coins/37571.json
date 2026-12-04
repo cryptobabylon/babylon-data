@@ -1,0 +1,62 @@
+{
+  "id": 37571,
+  "symbol": "TOWNS",
+  "name": "Towns",
+  "slug": "towns",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x000000Fa00b200406de700041CFc6b19BbFB4d13"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x00000000bcA93b25a6694ca3d2109d545988b13B"
+    },
+    {
+      "chain": "Base",
+      "address": "0x00000000A22C618fd6b4D7E9A335C4B96B189a38"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.towns.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/townsapp"
+    ],
+    "chat": [
+      "https://app.towns.com/"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x00000000a22c618fd6b4d7e9a335c4b96b189a38",
+      "https://etherscan.io/token/0x000000Fa00b200406de700041CFc6b19BbFB4d13",
+      "https://bscscan.com/token/0x00000000bcA93b25a6694ca3d2109d545988b13B",
+      "https://explorer.towns.com/"
+    ],
+    "technical_doc": [
+      "https://docs.towns.com/white-paper/towns-technical-overview"
+    ],
+    "source_code": [
+      "https://github.com/towns-protocol/towns"
+    ],
+    "announcement": [
+      "https://x.com/TownsProtocol/status/1912174278604411383"
+    ]
+  },
+  "added": "2025-07-31T11:50:57.000Z",
+  "supply": {
+    "circulating": 4691334322,
+    "total": 10721721947
+  }
+}

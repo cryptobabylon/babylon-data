@@ -1,0 +1,105 @@
+{
+  "id": 12147,
+  "symbol": "SYN",
+  "name": "Synapse",
+  "slug": "synapse-2",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Olympus Pro Ecosystem",
+      "Arbitrum Ecosystem",
+      "Harmony Ecosystem",
+      "Moonriver Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "Boba Network Ecosystem",
+      "Aurora Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0f2D719407FdBeFF09D87557AbB7232601FD9F29"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa4080f1778e69467e905b8d6f72f6e441f9e9484"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0xe55e19fb4f2d85af758950957714292dac1e25b2"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xf8f9efc0db77d8881500bb06ff5d6abc3070e695"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x1f1e7c893855525b303f99bdf5c3c05be09ca251"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x5A5fFf6F753d7C11A56A52FE47a177a87e431655"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0xf2ec007a5af19603df418806ce502b80dd115fbb"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x080f6aed32fc474dd5717105dba5ea57268f46eb"
+    },
+    {
+      "chain": "Moonriver",
+      "address": "0xd80d8688b02B3FD3afb81cDb124F188BB5aD0445"
+    },
+    {
+      "chain": "Boba Network",
+      "address": "0xb554A55358fF0382Fb21F0a478C3546d1106Be8c"
+    },
+    {
+      "chain": "Aurora",
+      "address": "0xd80d8688b02B3FD3afb81cDb124F188BB5aD0445"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://synapseprotocol.com"
+    ],
+    "twitter": [
+      "https://twitter.com/SynapseProtocol"
+    ],
+    "message_board": [
+      "https://medium.com/@synapseprotocol"
+    ],
+    "chat": [
+      "https://t.me/synapseprotocol",
+      "https://discord.com/invite/synapseprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x0f2D719407FdBeFF09D87557AbB7232601FD9F29",
+      "https://bscscan.com/token/0xa4080f1778e69467e905b8d6f72f6e441f9e9484",
+      "https://snowtrace.io/token/0x1f1e7c893855525b303f99bdf5c3c05be09ca251",
+      "https://polygonscan.com/token/0xf8f9efc0db77d8881500bb06ff5d6abc3070e695"
+    ],
+    "technical_doc": [
+      "https://docs.synapseprotocol.com/"
+    ],
+    "source_code": [
+      "https://github.com/synapsecns"
+    ],
+    "announcement": [
+      "https://medium.com/cortex-protocol/introducing-cx-104027f75e21"
+    ]
+  },
+  "added": "2021-09-26T08:56:12.000Z",
+  "supply": {
+    "circulating": 241869395.08260757,
+    "total": 249067945.8859162,
+    "max": 250000000
+  }
+}

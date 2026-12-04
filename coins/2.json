@@ -1,0 +1,66 @@
+{
+  "id": 2,
+  "symbol": "LTC",
+  "name": "Litecoin",
+  "slug": "litecoin",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "Scrypt"
+    ],
+    "industry": [
+      "Medium of Exchange"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "HECO",
+      "address": "0xecb56cf772b5c9a6907fb7d32387da2fcbfb63b4"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4338665cbb7b2485a8855a139b75d5e34ab0db94"
+    },
+    {
+      "chain": "Hoo Smart Chain",
+      "address": "0x13e93721dc992b3e14333dbdb48c0e7ec55431c3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://litecoin.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/litecoin"
+    ],
+    "message_board": [
+      "https://litecointalk.io/",
+      "https://litecoin-foundation.org/"
+    ],
+    "chat": [
+      "https://telegram.me/litecoin"
+    ],
+    "explorer": [
+      "https://blockchair.com/litecoin",
+      "https://chainz.cryptoid.info/ltc/",
+      "http://explorer.litecoin.net/chain/Litecoin",
+      "https://www.okx.com/web3/explorer/ltc"
+    ],
+    "reddit": [
+      "https://reddit.com/r/litecoin"
+    ],
+    "source_code": [
+      "https://github.com/litecoin-project/litecoin"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=47417.0"
+    ]
+  },
+  "added": "2013-04-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 77895587.15731207,
+    "total": 84000000,
+    "max": 84000000
+  }
+}

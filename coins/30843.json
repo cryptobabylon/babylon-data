@@ -1,0 +1,60 @@
+{
+  "id": 30843,
+  "symbol": "REZ",
+  "name": "Renzo",
+  "slug": "renzo",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem",
+      "EigenLayer Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3b50805453023a91a8bf641e279401a0b23fa6f9"
+    },
+    {
+      "chain": "Solana",
+      "address": "3DK98MXPz8TRuim7rfQnebSLpA7VSoc79Bgiee1m4Zw5"
+    },
+    {
+      "chain": "Base",
+      "address": "0xf757c9804cf2ee8d8ed64e0a8936293fe43a7252"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.renzofinance.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/RenzoFinance"
+    ],
+    "message_board": [
+      "https://blog.renzofinance.com/"
+    ],
+    "chat": [
+      "https://t.me/RenzoProtocolChat"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x3b50805453023a91a8bf641e279401a0b23fa6f9",
+      "https://solscan.io/token/3DK98MXPz8TRuim7rfQnebSLpA7VSoc79Bgiee1m4Zw5",
+      "https://basescan.org/token/0xf757c9804cf2ee8d8ed64e0a8936293fe43a7252"
+    ],
+    "technical_doc": [
+      "https://docs.renzofinance.com/"
+    ],
+    "announcement": [
+      "https://x.com/RenzoFinance"
+    ]
+  },
+  "added": "2024-04-23T11:11:39.000Z",
+  "supply": {
+    "circulating": 9308834529.67636,
+    "total": 9814629224.12962,
+    "max": 9814629224.13
+  }
+}

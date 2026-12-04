@@ -1,0 +1,49 @@
+{
+  "id": 29270,
+  "symbol": "AERO",
+  "name": "Aero",
+  "slug": "aerodrome-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aero.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/aeroxyz"
+    ],
+    "message_board": [
+      "https://aero.xyz/articles/"
+    ],
+    "chat": [
+      "https://discord.gg/aeroxyz"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+    ],
+    "technical_doc": [
+      "https://app.aero.xyz/docs/"
+    ],
+    "source_code": [
+      "https://github.com/dromos-labs"
+    ],
+    "announcement": [
+      "https://x.com/aeroxyz"
+    ]
+  },
+  "added": "2024-02-02T07:15:19.000Z",
+  "supply": {
+    "circulating": 830229468.6858615,
+    "total": 2161163949.3728585
+  }
+}

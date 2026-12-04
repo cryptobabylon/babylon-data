@@ -1,0 +1,69 @@
+{
+  "id": 18037,
+  "symbol": "MAV",
+  "name": "Maverick Protocol",
+  "slug": "maverick-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "zkSync Era Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7448c7456a97769F6cD04F1E83A4a23cCdC46aBD"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd691d9a68c887bdf34da8c36f63487333acfd103"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x7448c7456a97769F6cD04F1E83A4a23cCdC46aBD"
+    },
+    {
+      "chain": "zkSync Era",
+      "address": "0x787c09494Ec8Bcb24DcAf8659E7d5D69979eE508"
+    },
+    {
+      "chain": "Base",
+      "address": "0x64b88c73A5DfA78D1713fE1b4c69a22d7E0faAa7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.mav.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/mavprotocol"
+    ],
+    "message_board": [
+      "https://medium.com/maverick-protocol"
+    ],
+    "chat": [
+      "https://discord.com/invite/dVvnmtwdRJ",
+      "https://t.me/maverickprotocolofficial",
+      "https://t.me/maverickprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7448c7456a97769F6cD04F1E83A4a23cCdC46aBD",
+      "https://bscscan.com/address/0xd691d9a68c887bdf34da8c36f63487333acfd103",
+      "https://explorer.zksync.io/address/0x787c09494ec8bcb24dcaf8659e7d5d69979ee508",
+      "https://basescan.org/address/0x64b88c73a5dfa78d1713fe1b4c69a22d7e0faaa7"
+    ],
+    "technical_doc": [
+      "https://bit.ly/MavWhitepaper"
+    ]
+  },
+  "added": "2022-02-10T08:23:09.000Z",
+  "supply": {
+    "circulating": 1247075977.1811638,
+    "total": 2000000000,
+    "max": 2000000000
+  }
+}

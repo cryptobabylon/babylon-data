@@ -1,0 +1,57 @@
+{
+  "id": 21846,
+  "symbol": "ID",
+  "name": "SPACE ID",
+  "slug": "space-id",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x2dfF88A56767223A5529eA5960Da7A3F5f766406"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2dfF88A56767223A5529eA5960Da7A3F5f766406"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://space.id"
+    ],
+    "twitter": [
+      "https://twitter.com/SpaceIDProtocol"
+    ],
+    "message_board": [
+      "https://blog.space.id"
+    ],
+    "chat": [
+      "https://discord.com/invite/spaceid"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x2dfF88A56767223A5529eA5960Da7A3F5f766406",
+      "https://bscscan.com/token/0x2dff88a56767223a5529ea5960da7a3f5f766406",
+      "https://etherscan.io/token/0x08ced32a7f3eec915ba84415e9c07a7286977956"
+    ],
+    "technical_doc": [
+      "https://docs.space.id"
+    ],
+    "source_code": [
+      "https://github.com/Space-ID"
+    ],
+    "announcement": [
+      "https://x.com/SpaceIDProtocol"
+    ]
+  },
+  "added": "2022-09-16T05:55:56.000Z",
+  "supply": {
+    "circulating": 1557133439.849969,
+    "total": 1994841761.516639,
+    "max": 2000000000
+  }
+}

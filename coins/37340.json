@@ -1,0 +1,61 @@
+{
+  "id": 37340,
+  "symbol": "C",
+  "name": "Chainbase",
+  "slug": "chainbase",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc32cc70741c3A8433dCbcB5adE071c299B55FfC8"
+    },
+    {
+      "chain": "Base",
+      "address": "0xba12bc7b210e61e5d3110b997a63ea216e0e18f7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://chainbase.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/ChainbaseHQ"
+    ],
+    "message_board": [
+      "https://blog.chainbase.com/",
+      "https://blog.naver.com/chainbase"
+    ],
+    "chat": [
+      "https://discord.com/invite/chainbase",
+      "https://t.me/ChainbaseNetwork"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xc32cc70741c3a8433dcbcb5ade071c299b55ffc8",
+      "https://basescan.org/address/0xba12bc7b210e61e5d3110b997a63ea216e0e18f7"
+    ],
+    "technical_doc": [
+      "https://github.com/chainbase-labs/chainbase-docs/blob/main/pdf/Chainbase_litepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/chainbase-labs"
+    ],
+    "announcement": [
+      "https://blog.chainbase.com/chainbase-foundation-is-live"
+    ]
+  },
+  "added": "2025-07-14T05:37:45.000Z",
+  "supply": {
+    "circulating": 471619046.04761904,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

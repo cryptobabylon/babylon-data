@@ -1,0 +1,83 @@
+{
+  "id": 2777,
+  "symbol": "IOTX",
+  "name": "IoTeX",
+  "slug": "iotex",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "IoT",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "IoTeX Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6fb3e0a217407efff7ca062d46c26e5d60a14d69"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9678e42cebeb63f23197d726b29b1cb20d0064e5"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xf6372cdb9c1d3674e83842e3800f2a62ac9f3c66"
+    },
+    {
+      "chain": "Base",
+      "address": "0xbcbaf311cec8a4eac0430193a528d9ff27ae38c1"
+    },
+    {
+      "chain": "IoTex",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.iotex.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/iotex_io"
+    ],
+    "message_board": [
+      "https://iotex.io/blog"
+    ],
+    "chat": [
+      "https://t.me/IoTeXGroup"
+    ],
+    "facebook": [
+      "https://www.facebook.com/iotex.io"
+    ],
+    "explorer": [
+      "https://iotexscan.io/",
+      "https://www.oklink.com/eth/token/0x6fb3e0a217407efff7ca062d46c26e5d60a14d69",
+      "https://basescan.org/token/0xbcbaf311cec8a4eac0430193a528d9ff27ae38c1"
+    ],
+    "reddit": [
+      "https://reddit.com/r/IoTeX"
+    ],
+    "technical_doc": [
+      "https://iotex.io/2.0"
+    ],
+    "source_code": [
+      "https://github.com/iotexproject/iotex-core"
+    ],
+    "announcement": [
+      "https://iotex.io/blog"
+    ]
+  },
+  "added": "2018-05-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 9441368497.553144,
+    "total": 9441368502.273277,
+    "max": 10000000000
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 16086,
+  "symbol": "BTT",
+  "name": "BitTorrent [New]",
+  "slug": "bittorrent-new",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "Filesharing",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "TRON Ecosystem",
+      "Tron20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Tron20",
+      "address": "TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xc669928185dbce49d2230cc9b0979be6dc797957"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x352Cb5E19b12FC216548a2677bD0fce83BaE434B"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bittorrent.com/btt/brand-voice/"
+    ],
+    "twitter": [
+      "https://twitter.com/BitTorrent"
+    ],
+    "message_board": [
+      "http://blog.bittorrent.com/",
+      "https://forum.bittorrent.com/"
+    ],
+    "chat": [
+      "https://t.me/BTTBitTorrent"
+    ],
+    "explorer": [
+      "https://tronscan.org/#/token20/TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+      "https://www.oklink.com/eth/token/0xc669928185dbce49d2230cc9b0979be6dc797957",
+      "https://bscscan.com/token/0x352Cb5E19b12FC216548a2677bD0fce83BaE434B",
+      "https://bttcscan.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/BittorrentToken"
+    ],
+    "technical_doc": [
+      "https://www.bittorrent.com/btt/btt-docs/BitTorrent_(BTT)_White_Paper_Oct_2026_EN.pdf"
+    ],
+    "source_code": [
+      "https://github.com/bittorrent"
+    ],
+    "announcement": [
+      "https://medium.com/bittorrent/bittorrent-foundation-unveils-more-details-regarding-bittorrent-btt-airdrops-for-tron-trx-8bbd194f8a87"
+    ]
+  },
+  "added": "2019-01-31T00:00:00.000Z",
+  "supply": {
+    "circulating": 965416274329945.1,
+    "total": 965416274329945.1,
+    "max": 990000000000000
+  }
+}

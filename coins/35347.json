@@ -1,0 +1,37 @@
+{
+  "id": 35347,
+  "symbol": "MELANIA",
+  "name": "Official Melania Meme",
+  "slug": "melania-meme",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://melaniameme.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/MELANIATRUMP"
+    ],
+    "explorer": [
+      "https://solscan.io/token/FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P"
+    ]
+  },
+  "added": "2025-01-19T23:21:51.000Z",
+  "supply": {
+    "circulating": 999995023.078224,
+    "total": 999995023.078228
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 37070,
+  "symbol": "ICNT",
+  "name": "Impossible Cloud Network",
+  "slug": "impossible-cloud-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "Distributed Computing",
+      "Filesharing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xe5e0b73380181273abCfD88695F52C4D0C825661"
+    },
+    {
+      "chain": "Base",
+      "address": "0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.icn.global/"
+    ],
+    "twitter": [
+      "https://twitter.com/icn_protocol"
+    ],
+    "message_board": [
+      "https://icnprotocol.substack.com/",
+      "https://www.icn.global/blogs-articles"
+    ],
+    "chat": [
+      "https://t.me/ICN_Protocol"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0xE0Cd4cAcDdcBF4f36e845407CE53E87717b6601d",
+      "https://etherscan.io/token/0xe5e0b73380181273abCfD88695F52C4D0C825661"
+    ],
+    "technical_doc": [
+      "https://console.impossiblecloud.com/static/icn/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://docs.icn.global/"
+    ],
+    "announcement": [
+      "https://www.icn.global/"
+    ]
+  },
+  "added": "2025-07-02T03:41:23.000Z",
+  "supply": {
+    "circulating": 253006129,
+    "total": 700000000,
+    "max": 700000000
+  }
+}

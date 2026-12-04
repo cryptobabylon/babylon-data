@@ -1,0 +1,69 @@
+{
+  "id": 10804,
+  "symbol": "FLOKI",
+  "name": "FLOKI",
+  "slug": "floki-inu",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Paal Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfb5b838b6cfeedc2873ab27866079ac55363d37e"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://floki.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Floki"
+    ],
+    "message_board": [
+      "https://blog.floki.com/"
+    ],
+    "chat": [
+      "https://t.me/FlokiInuToken",
+      "https://discord.gg/floki"
+    ],
+    "facebook": [
+      "https://www.facebook.com/theflokiinu/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+      "https://bscscan.com/token/0xfb5b838b6cfeedc2873ab27866079ac55363d37e",
+      "https://www.oklink.com/eth/token/0xcf0c122c6b73ff809c693db761e7baebe62b6a2e"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Floki"
+    ],
+    "technical_doc": [
+      "https://docs.floki.com/"
+    ],
+    "source_code": [
+      "https://github.com/floki-inu"
+    ],
+    "announcement": [
+      "https://x.com/Floki"
+    ]
+  },
+  "added": "2021-07-09T00:00:00.000Z",
+  "supply": {
+    "circulating": 9455152366475.77,
+    "total": 9642070509638.332,
+    "max": 10000000000000
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 38427,
+  "symbol": "ZBT",
+  "name": "ZEROBASE",
+  "slug": "zerobase",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "IoT",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xfAB99fCF605fD8f4593EDb70A43bA56542777777"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfAB99fCF605fD8f4593EDb70A43bA56542777777"
+    },
+    {
+      "chain": "Base",
+      "address": "0xfAB99fCF605fD8f4593EDb70A43bA56542777777"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zerobase.pro"
+    ],
+    "twitter": [
+      "https://twitter.com/zerobasezk"
+    ],
+    "chat": [
+      "https://discord.com/invite/zerobasezk",
+      "https://t.me/zerobasezk"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xfAB99fCF605fD8f4593EDb70A43bA56542777777",
+      "https://bscscan.com/address/0xfab99fcf605fd8f4593edb70a43ba56542777777",
+      "https://etherscan.io/address/0xfAB99fCF605fD8f4593EDb70A43bA56542777777"
+    ],
+    "technical_doc": [
+      "https://zerobase.pro/docs/intro/"
+    ],
+    "source_code": [
+      "https://github.com/ZeroBase-Pro"
+    ]
+  },
+  "added": "2025-09-17T11:42:40.000Z",
+  "supply": {
+    "circulating": 322916660,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

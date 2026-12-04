@@ -1,0 +1,64 @@
+{
+  "id": 2634,
+  "symbol": "XDC",
+  "name": "XDC Network",
+  "slug": "xdc-network",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "XDC Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "XDC Network",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.xinfin.org/",
+      "https://www.xdc.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/XDCNetwork"
+    ],
+    "message_board": [
+      "https://medium.com/xinfin/"
+    ],
+    "chat": [
+      "https://t.me/XDC_Network_Updates",
+      "https://t.me/xinfintech"
+    ],
+    "facebook": [
+      "https://www.facebook.com/XDCNetworkBlockchain"
+    ],
+    "explorer": [
+      "https://xdcscan.com",
+      "https://xdcscan.io"
+    ],
+    "reddit": [
+      "https://reddit.com/r/xinfin"
+    ],
+    "technical_doc": [
+      "https://xinfin.org/docs/whitepaper-tech.pdf"
+    ],
+    "source_code": [
+      "https://github.com/xinfinorg"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=1989818.0"
+    ]
+  },
+  "added": "2018-04-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 22565861388.285,
+    "total": 38110572516.3
+  }
+}

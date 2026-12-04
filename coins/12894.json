@@ -1,0 +1,60 @@
+{
+  "id": 12894,
+  "symbol": "SQD",
+  "name": "Subsquid",
+  "slug": "subsquid",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x1337420dED5ADb9980CFc35f8f2B054ea86f8aB1"
+    },
+    {
+      "chain": "Base",
+      "address": "0xd4554bea546efa83c1e6b389ecac40ea999b3e78"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xe50e3d1a46070444f44df911359033f2937fcc13"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sqd.ai",
+      "https://www.sqd.dev"
+    ],
+    "twitter": [
+      "https://twitter.com/hellosqd"
+    ],
+    "message_board": [
+      "https://blog.sqd.dev/"
+    ],
+    "chat": [
+      "http://t.me/subsquid"
+    ],
+    "explorer": [
+      "https://arbiscan.io/token/0x1337420dED5ADb9980CFc35f8f2B054ea86f8aB1",
+      "https://basescan.org/token/0xd4554bea546efa83c1e6b389ecac40ea999b3e78",
+      "https://bscscan.com/token/0xe50e3d1a46070444f44df911359033f2937fcc13"
+    ],
+    "technical_doc": [
+      "https://docs.sqd.dev/subsquid-network/whitepaper/"
+    ],
+    "source_code": [
+      "https://github.com/subsquid"
+    ]
+  },
+  "added": "2021-10-19T18:52:29.000Z",
+  "supply": {
+    "circulating": 1214547029.0936494,
+    "total": 1336997293.8069928,
+    "max": 1337000000
+  }
+}

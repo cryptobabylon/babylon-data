@@ -1,0 +1,62 @@
+{
+  "id": 38337,
+  "symbol": "0G",
+  "name": "0G",
+  "slug": "zero-gravity",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "Data Provenance",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4B948d64dE1F71fCd12fB586f4c776421a35b3eE"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2C2d4d99F95643C8EC2EbD1d73a6Fd0273068B1e"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.0gfoundation.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/0g_foundation"
+    ],
+    "message_board": [
+      "https://0g.ai/blog",
+      "https://0g.ai/research"
+    ],
+    "chat": [
+      "https://discord.com/invite/0glabs",
+      "https://t.me/web3_0glabs"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4B948d64dE1F71fCd12fB586f4c776421a35b3eE",
+      "https://bscscan.com/token/0x2C2d4d99F95643C8EC2EbD1d73a6Fd0273068B1e",
+      "https://chainscan.0g.ai/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/0GLabs"
+    ],
+    "technical_doc": [
+      "https://cdn.jsdelivr.net/gh/0glabs/0g-doc/static/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/0glabs"
+    ],
+    "announcement": [
+      "https://0g.ai/blog/how-0g-unlocks-token-release-schedule-and-vesting-explained"
+    ]
+  },
+  "added": "2025-09-10T06:05:00.000Z",
+  "supply": {
+    "circulating": 600073664.01,
+    "total": 1090000000
+  }
+}

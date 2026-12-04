@@ -1,0 +1,64 @@
+{
+  "id": 31525,
+  "symbol": "TAIKO",
+  "name": "Taiko",
+  "slug": "taiko",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Taiko Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x10dea67478c5f8c5e2d90e5e9b26dbe60c54d800"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x30c60b20c25b2810ca524810467a0c342294fc61"
+    },
+    {
+      "chain": "Taiko",
+      "address": "0xA9d23408b9bA935c230493c40C73824Df71A0975"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://taiko.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/taikoxyz"
+    ],
+    "message_board": [
+      "https://taiko.mirror.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/taikoxyz"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x10dea67478c5f8c5e2d90e5e9b26dbe60c54d800",
+      "https://taikoscan.io/token/0xa9d23408b9ba935c230493c40c73824df71a0975",
+      "https://blockscoutapi.mainnet.taiko.xyz/token/0xA9d23408b9bA935c230493c40C73824Df71A0975/token-transfers"
+    ],
+    "reddit": [
+      "https://reddit.com/r/taiko_xyz"
+    ],
+    "technical_doc": [
+      "https://docs.taiko.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/taikoxyz"
+    ],
+    "announcement": [
+      "https://taiko.mirror.xyz/"
+    ]
+  },
+  "added": "2024-06-04T04:40:45.000Z",
+  "supply": {
+    "circulating": 254902149.98400143,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

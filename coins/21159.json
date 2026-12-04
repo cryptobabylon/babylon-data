@@ -1,0 +1,51 @@
+{
+  "id": 21159,
+  "symbol": "ONDO",
+  "name": "Ondo",
+  "slug": "ondo-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ondo.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/OndoFoundation"
+    ],
+    "message_board": [
+      "https://blog.ondo.foundation/"
+    ],
+    "chat": [
+      "https://t.me/+eKZJ60fBbd1hNzQx"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xfAbA6f8e4a5E8Ab82F62fe7C39859FA577269BE3",
+      "https://www.okx.com/web3/explorer/eth/token/0xfAbA6f8e4a5E8Ab82F62fe7C39859FA577269BE3"
+    ],
+    "technical_doc": [
+      "https://docs.ondo.foundation/ondo-token"
+    ],
+    "source_code": [
+      "https://github.com/ondoprotocol"
+    ],
+    "announcement": [
+      "https://t.me/ondofinance"
+    ]
+  },
+  "added": "2024-01-18T12:06:25.000Z",
+  "supply": {
+    "circulating": 4869330647,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}
