@@ -1,0 +1,54 @@
+{
+  "id": 36775,
+  "symbol": "IDOL",
+  "name": "MEET48",
+  "slug": "meet48",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "Entertainment",
+      "Music"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3B4de3c7855C03bB9F50ea252cD2c9FA1125Ab07"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.meet48.com"
+    ],
+    "twitter": [
+      "https://twitter.com/meet_48"
+    ],
+    "chat": [
+      "https://t.me/MEET_48",
+      "https://discord.com/invite/W2vXnPqYBx"
+    ],
+    "facebook": [
+      "https://www.facebook.com/=profile.php?id=61569185214719"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x3B4de3c7855C03bB9F50ea252cD2c9FA1125Ab07",
+      "https://bscscan.com/token/0x3B4de3c7855C03bB9F50ea252cD2c9FA1125Ab07#balances"
+    ],
+    "technical_doc": [
+      "https://github.com/MEET48"
+    ],
+    "source_code": [
+      "https://github.com/MEET48"
+    ]
+  },
+  "added": "2025-06-11T07:41:35.000Z",
+  "supply": {
+    "circulating": 1046400000,
+    "total": 4800000000,
+    "max": 4800000000
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": 34456,
+  "symbol": "READY",
+  "name": "Ready Cards",
+  "slug": "ready",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ready.cards/"
+    ],
+    "twitter": [
+      "https://twitter.com/readycards"
+    ],
+    "message_board": [
+      "https://medium.com/@BRAVOREADYGAMES"
+    ],
+    "chat": [
+      "https://t.me/BRAVOREADY",
+      "https://discord.com/invite/readycards"
+    ],
+    "explorer": [
+      "https://solscan.io/token/HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd"
+    ],
+    "announcement": [
+      "https://x.com/readycards"
+    ]
+  },
+  "added": "2024-12-06T20:12:20.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

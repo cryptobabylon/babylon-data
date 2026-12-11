@@ -1,0 +1,80 @@
+{
+  "id": 6538,
+  "symbol": "CRV",
+  "name": "Curve DAO Token",
+  "slug": "curve-dao-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem",
+      "Gnosis Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xD533a949740bb3306d119CC777fa900bA034cd52"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0x712b3d230f3c1c19db860d80619288b1f0bdd0bd"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x172370d5Cd63279eFa6d502DAB29171933a610AF"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x0994206dfE8De6Ec6920FF4D779B0d950605Fb53"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x11cDb42B0EB46D95f990BeDD4695A6e3fA034978"
+    },
+    {
+      "chain": "Base",
+      "address": "0x8Ee73c484A26e0A5df2Ee2a4960B789967dd0415"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.curve.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/curvefinance"
+    ],
+    "message_board": [
+      "https://news.curve.fi/"
+    ],
+    "chat": [
+      "https://t.me/curvefi",
+      "https://discord.gg/rgrfS7W"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xD533a949740bb3306d119CC777fa900bA034cd52",
+      "https://arbiscan.io/token/0x11cDb42B0EB46D95f990BeDD4695A6e3fA034978",
+      "https://optimistic.etherscan.io/token/0x0994206dfE8De6Ec6920FF4D779B0d950605Fb53",
+      "https://gnosisscan.io/token/0x712b3d230f3c1c19db860d80619288b1f0bdd0bd"
+    ],
+    "reddit": [
+      "https://reddit.com/r/CurveDAO"
+    ],
+    "technical_doc": [
+      "https://docs.curve.fi/"
+    ],
+    "source_code": [
+      "https://github.com/curvefi/curve-contract"
+    ]
+  },
+  "added": "2020-08-14T00:00:00.000Z",
+  "supply": {
+    "circulating": 1592496257.6974883,
+    "total": 2441523181.131938,
+    "max": 3030303030.299
+  }
+}

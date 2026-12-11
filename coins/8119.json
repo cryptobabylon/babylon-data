@@ -1,0 +1,52 @@
+{
+  "id": 8119,
+  "symbol": "SFP",
+  "name": "SafePal",
+  "slug": "safepal",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Injective Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd41fdb03ba84762dd66a0af1a6c8540ff1ba5dfb"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x12e2b8033420270db2f3b328e32370cb5b2ca134"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.safepal.com"
+    ],
+    "twitter": [
+      "https://twitter.com/isafepal"
+    ],
+    "chat": [
+      "https://discord.gg/BuKynZqRNj"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xd41fdb03ba84762dd66a0af1a6c8540ff1ba5dfb",
+      "https://www.oklink.com/bsc/token/0xD41FDb03Ba84762dD66a0af1a6C8540FF1ba5dfb",
+      "https://etherscan.io/token/0x12e2b8033420270db2f3b328e32370cb5b2ca134"
+    ],
+    "technical_doc": [
+      "https://www.safepal.com/pub/SFP_Whitepaper.pdf?a=5"
+    ],
+    "source_code": [
+      "https://github.com/SafePalWallet"
+    ]
+  },
+  "added": "2020-12-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 500000000,
+    "total": 500000000,
+    "max": 500000000
+  }
+}

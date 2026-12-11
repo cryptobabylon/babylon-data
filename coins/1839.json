@@ -1,0 +1,60 @@
+{
+  "id": 1839,
+  "symbol": "BNB",
+  "name": "BNB",
+  "slug": "bnb",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Marketplace",
+      "Payments"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Etherlink Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xb8c77482e45f1f44de1745f52c74426c631bdd52"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "opBNB",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bnbchain.org/en"
+    ],
+    "twitter": [
+      "https://twitter.com/bnbchain"
+    ],
+    "chat": [
+      "https://t.me/BNBchaincommunity",
+      "https://t.me/bnbchain"
+    ],
+    "explorer": [
+      "https://bscscan.com",
+      "https://bsctrace.com/",
+      "https://www.okx.com/web3/explorer/bsc"
+    ],
+    "reddit": [
+      "https://reddit.com/r/bnbchainofficial"
+    ],
+    "source_code": [
+      "https://github.com/bnb-chain"
+    ]
+  },
+  "added": "2017-07-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 131508715.43,
+    "total": 131508715.43,
+    "max": 131508715.43
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": 27657,
+  "symbol": "LINEA",
+  "name": "Linea",
+  "slug": "linea",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Linea Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Linea",
+      "address": "0x1789e0043623282d5dcc7f213d703c6d8bafbb04"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://linea.build/association"
+    ],
+    "twitter": [
+      "https://twitter.com/LineaAssoc"
+    ],
+    "message_board": [
+      "https://community.linea.build/"
+    ],
+    "chat": [
+      "https://discord.com/invite/linea"
+    ],
+    "explorer": [
+      "https://lineascan.build/token/0x1789e0043623282D5DCc7F213d703C6D8BAfBB04"
+    ],
+    "technical_doc": [
+      "https://linea.build/blog/linea-tokenomics"
+    ],
+    "source_code": [
+      "https://github.com/Consensys/linea-monorepo"
+    ],
+    "announcement": [
+      "https://linea.build/blog"
+    ]
+  },
+  "added": "2023-07-21T11:04:15.000Z",
+  "supply": {
+    "circulating": 22235336797.687534,
+    "total": 69302051774.31403,
+    "max": 72009990000
+  }
+}

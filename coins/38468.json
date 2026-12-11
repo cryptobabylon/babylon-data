@@ -1,0 +1,47 @@
+{
+  "id": 38468,
+  "symbol": "HANA",
+  "name": "Hana Network",
+  "slug": "hana-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6261963ebe9ff014aad10ecc3b0238d4d04e8353"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.hana.network"
+    ],
+    "twitter": [
+      "https://twitter.com/HanaNetwork"
+    ],
+    "message_board": [
+      "https://medium.com/hananetwork"
+    ],
+    "chat": [
+      "https://discord.gg/hananetwork"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x6261963ebe9ff014aad10ecc3b0238d4d04e8353"
+    ],
+    "source_code": [
+      "https://github.com/Hana-Network"
+    ]
+  },
+  "added": "2025-09-22T03:54:23.000Z",
+  "supply": {
+    "circulating": 877398646.134344,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

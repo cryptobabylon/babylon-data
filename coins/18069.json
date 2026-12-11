@@ -1,0 +1,56 @@
+{
+  "id": 18069,
+  "symbol": "GMT",
+  "name": "GMT",
+  "slug": "green-metaverse-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "Solana Ecosystem",
+      "Polygon Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Polygon",
+      "address": "0x714DB550b574b3E927af3D93E26127D15721D4C2"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xe3c408bd53c31c085a1746af401a4042954ff740"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3019BF2a2eF8040C242C9a4c5c4BD4C81678b2A1"
+    },
+    {
+      "chain": "Solana",
+      "address": "7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.stepn.com/",
+      "https://www.mooar.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/fslweb3"
+    ],
+    "explorer": [
+      "https://solscan.io/token/7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+      "https://explorer.solana.com/address/7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+      "https://bscscan.com/token/0x3019BF2a2eF8040C242C9a4c5c4BD4C81678b2A1",
+      "https://etherscan.io/token/0xe3c408bd53c31c085a1746af401a4042954ff740"
+    ]
+  },
+  "added": "2022-03-09T12:47:15.000Z",
+  "supply": {
+    "circulating": 3111400155.102167,
+    "total": 5073850155.102167
+  }
+}

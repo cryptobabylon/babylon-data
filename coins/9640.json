@@ -1,0 +1,63 @@
+{
+  "id": 9640,
+  "symbol": "METIS",
+  "name": "Metis",
+  "slug": "metisdao",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "MetisDAO Ecosystem",
+      "Metis Andromeda Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x9E32b13ce7f2E80A01932B42553652E053D6ed8e"
+    },
+    {
+      "chain": "Metis Andromeda",
+      "address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.metis.io"
+    ],
+    "twitter": [
+      "https://twitter.com/Metisl2"
+    ],
+    "message_board": [
+      "https://www.metis.io/blog"
+    ],
+    "chat": [
+      "https://t.me/Metisl2"
+    ],
+    "facebook": [
+      "https://www.facebook.com/metisl2"
+    ],
+    "explorer": [
+      "https://andromeda-explorer.metis.io/token/0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000/token-transfers",
+      "https://etherscan.io/token/0x9E32b13ce7f2E80A01932B42553652E053D6ed8e"
+    ],
+    "reddit": [
+      "https://reddit.com/r/METIS_IO"
+    ],
+    "technical_doc": [
+      "https://docs.metis.io/"
+    ],
+    "source_code": [
+      "https://github.com/MetisProtocol"
+    ],
+    "announcement": [
+      "https://t.me/metis_announcement"
+    ]
+  },
+  "added": "2021-05-08T00:00:00.000Z",
+  "supply": {
+    "circulating": 8250919.478,
+    "total": 10000000,
+    "max": 10000000
+  }
+}

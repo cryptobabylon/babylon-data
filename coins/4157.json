@@ -1,0 +1,60 @@
+{
+  "id": 4157,
+  "symbol": "RUNE",
+  "name": "THORChain",
+  "slug": "thorchain",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Injective Ecosystem",
+      "THORChain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "THORChain",
+      "address": "THOR.RUNE"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://thorchain.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/THORChain"
+    ],
+    "message_board": [
+      "https://blog.thorchain.org"
+    ],
+    "chat": [
+      "https://t.me/thorchain_org",
+      "https://discord.com/invite/thorchaindevs"
+    ],
+    "facebook": [
+      "https://www.facebook.com/THORChain"
+    ],
+    "explorer": [
+      "https://thorchain.net",
+      "https://runescan.io"
+    ],
+    "reddit": [
+      "https://reddit.com/r/THORChain/"
+    ],
+    "technical_doc": [
+      "https://docs.thorchain.org/"
+    ],
+    "source_code": [
+      "https://gitlab.com/thorchain/"
+    ],
+    "announcement": [
+      "https://blog.thorchain.org"
+    ]
+  },
+  "added": "2019-07-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 328653026,
+    "total": 353752255,
+    "max": 354196525
+  }
+}

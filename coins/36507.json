@@ -1,0 +1,47 @@
+{
+  "id": 36507,
+  "symbol": "PUMP",
+  "name": "Pump.fun",
+  "slug": "pump-fun",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://pump.fun/"
+    ],
+    "twitter": [
+      "https://twitter.com/pumpfun"
+    ],
+    "message_board": [
+      "https://x.com/pumpfun"
+    ],
+    "explorer": [
+      "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    ],
+    "technical_doc": [
+      "https://github.com/pump-fun/pump-public-docs"
+    ],
+    "source_code": [
+      "https://github.com/pump-fun/pump-public-docs"
+    ],
+    "announcement": [
+      "https://x.com/pumpfun"
+    ]
+  },
+  "added": "2025-05-14T18:51:49.000Z",
+  "supply": {
+    "circulating": 453263325944.4724,
+    "total": 817525148431.9102,
+    "max": 1000000000000
+  }
+}

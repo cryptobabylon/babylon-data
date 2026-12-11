@@ -1,0 +1,60 @@
+{
+  "id": 39387,
+  "symbol": "ELSA",
+  "name": "HeyElsa",
+  "slug": "heyelsa",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Base Ecosystem",
+      "Mantle Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Mantle",
+      "address": "0x29cC30f9D113B356Ce408667aa6433589CeCBDcA"
+    },
+    {
+      "chain": "Base",
+      "address": "0x29cc30f9d113b356ce408667aa6433589cecbdca"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.heyelsa.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/HeyElsaAI"
+    ],
+    "message_board": [
+      "https://blog.heyelsa.ai/"
+    ],
+    "chat": [
+      "https://t.me/heyelsaai",
+      "https://discord.com/invite/PaRrNjWBPD"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "https://mantlescan.xyz/token/0x29cC30f9D113B356Ce408667aa6433589CeCBDcA"
+    ],
+    "technical_doc": [
+      "https://docs.heyelsa.ai/elsa-white-paper/heyelsa-mica-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/HeyElsa"
+    ],
+    "announcement": [
+      "https://t.me/heyelsa_announcements"
+    ]
+  },
+  "added": "2026-01-18T21:15:03.000Z",
+  "supply": {
+    "circulating": 255646654,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

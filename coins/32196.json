@@ -1,0 +1,37 @@
+{
+  "id": 32196,
+  "symbol": "HYPE",
+  "name": "Hyperliquid",
+  "slug": "hyperliquid",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Hyperliquid",
+      "address": "0x0d01dc56dcaaca66ad901c959b4011ec"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://hyperliquid.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/HyperliquidX"
+    ],
+    "chat": [
+      "https://t.me/hyperliquid_announcements",
+      "https://discord.com/invite/hyperliquid"
+    ],
+    "explorer": [
+      "https://app.hyperliquid.xyz/explorer/token/0x0d01dc56dcaaca66ad901c959b4011ec"
+    ],
+    "technical_doc": [
+      "https://hyperliquid.gitbook.io/hyperliquid-docs"
+    ]
+  },
+  "added": "2024-07-15T10:14:50.000Z",
+  "supply": {
+    "circulating": 250393674.0573298,
+    "total": 948344892.708718,
+    "max": 948344892.708718
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": 36671,
+  "symbol": "SAHARA",
+  "name": "Sahara AI",
+  "slug": "sahara-ai",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Data Provenance"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xFDFfB411C4A70AA7C95D5C981a6Fb4Da867e1111"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xFDFfB411C4A70AA7C95D5C981a6Fb4Da867e1111"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://saharaai.com"
+    ],
+    "twitter": [
+      "https://twitter.com/SaharaAI"
+    ],
+    "message_board": [
+      "https://saharaai.com/blog/what-is-sahara-ai",
+      "https://saharaai.com/blog/navigating-the-sahara-ai-ecosystem"
+    ],
+    "chat": [
+      "https://discord.gg/sahara-ai",
+      "https://t.me/saharaaiofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xFDFfB411C4A70AA7C95D5C981a6Fb4Da867e1111",
+      "https://bscscan.com/address/0xfdffb411c4a70aa7c95d5c981a6fb4da867e1111"
+    ],
+    "technical_doc": [
+      "https://saharaai.com/learn/litepaper"
+    ]
+  },
+  "added": "2025-06-26T12:00:00.000Z",
+  "supply": {
+    "circulating": 4488645833,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 36462,
+  "symbol": "A",
+  "name": "Vaulta",
+  "slug": "vaulta",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "EOS Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Vaulta",
+      "address": "core.vaulta"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.vaulta.com"
+    ],
+    "twitter": [
+      "https://twitter.com/vaulta_"
+    ],
+    "message_board": [
+      "https://www.vaulta.com/resources"
+    ],
+    "chat": [
+      "https://t.me/vaulta/"
+    ],
+    "facebook": [
+      "https://www.facebook.com/VaultaFoundation"
+    ],
+    "explorer": [
+      "https://unicove.com/en/vaulta/account/core.vaulta"
+    ],
+    "reddit": [
+      "https://reddit.com/r/vaulta"
+    ],
+    "source_code": [
+      "https://github.com/VaultaFoundation/vaulta-system-contract"
+    ],
+    "announcement": [
+      "https://www.vaulta.com/resources/opening-the-gateway-to-web3-banking"
+    ]
+  },
+  "added": "2025-05-28T09:48:03.000Z",
+  "supply": {
+    "circulating": 1685367592.5399,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

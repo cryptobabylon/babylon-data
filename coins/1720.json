@@ -1,0 +1,53 @@
+{
+  "id": 1720,
+  "symbol": "IOTA",
+  "name": "IOTA",
+  "slug": "iota",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DAG"
+    ],
+    "platform": [
+      "IOTA EVM Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "IOTA EVM",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.iota.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/iota"
+    ],
+    "chat": [
+      "https://discord.iota.org/",
+      "https://t.me/IOTA_Official_Community"
+    ],
+    "explorer": [
+      "http://explorer.iota.org/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Iota"
+    ],
+    "technical_doc": [
+      "https://docs.iota.org"
+    ],
+    "source_code": [
+      "https://github.com/iotaledger"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=1216479.0"
+    ]
+  },
+  "added": "2017-06-13T00:00:00.000Z",
+  "supply": {
+    "circulating": 4788749220,
+    "total": 4600000000
+  }
+}

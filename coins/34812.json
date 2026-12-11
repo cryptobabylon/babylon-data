@@ -1,0 +1,60 @@
+{
+  "id": 34812,
+  "symbol": "BIO",
+  "name": "Bio Protocol",
+  "slug": "bio",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ],
+    "industry": [
+      "DeSci"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xcb1592591996765ec0efc1f92599a19767ee5ffa"
+    },
+    {
+      "chain": "Solana",
+      "address": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ"
+    },
+    {
+      "chain": "Base",
+      "address": "0x226a2fa2556c48245e57cd1cba4c6c9e67077dd2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bio.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/bioprotocol"
+    ],
+    "message_board": [
+      "https://www.bio.xyz/blog"
+    ],
+    "chat": [
+      "https://t.me/bio_protocol",
+      "https://discord.gg/BajTrUP8aA"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xcb1592591996765ec0efc1f92599a19767ee5ffa",
+      "https://solscan.io/token/bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ"
+    ],
+    "technical_doc": [
+      "https://docs.bio.xyz/bio/the-bioconomy/bio-protocol"
+    ]
+  },
+  "added": "2024-12-23T08:13:52.000Z",
+  "supply": {
+    "circulating": 2554370107.87,
+    "total": 3309217062.352631,
+    "max": 3320000000
+  }
+}

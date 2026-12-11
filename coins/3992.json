@@ -1,0 +1,62 @@
+{
+  "id": 3992,
+  "symbol": "COTI",
+  "name": "COTI",
+  "slug": "coti",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xDDB3422497E61e13543BeA06989C0789117555c5"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xadbaf88b39d37dc68775ed1541f1bf83a5a45feb"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://coti.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/COTInetwork"
+    ],
+    "message_board": [
+      "https://medium.com/cotinetwork"
+    ],
+    "chat": [
+      "https://t.me/COTInetwork",
+      "https://discord.me/coti"
+    ],
+    "facebook": [
+      "https://www.facebook.com/@COTInetwork/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xDDB3422497E61e13543BeA06989C0789117555c5",
+      "https://mainnet.cotiscan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/cotinetwork"
+    ],
+    "technical_doc": [
+      "https://coti.io/files/coti_v2_whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/coti-io"
+    ],
+    "announcement": [
+      "https://docs.coti.io/coti-documentation"
+    ]
+  },
+  "added": "2019-06-04T00:00:00.000Z",
+  "supply": {
+    "circulating": 3025720033.318374,
+    "total": 1557344971.0598574,
+    "max": 4910000000
+  }
+}

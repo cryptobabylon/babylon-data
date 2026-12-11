@@ -1,0 +1,46 @@
+{
+  "id": 24478,
+  "symbol": "PEPE",
+  "name": "Pepe",
+  "slug": "pepe",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Etherlink Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933"
+    },
+    {
+      "chain": "Solana",
+      "address": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.pepe.vip/"
+    ],
+    "twitter": [
+      "https://twitter.com/pepecoineth"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6982508145454ce325ddbe47a25d4ec3d2311933",
+      "https://solscan.io/token/PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "https://www.oklink.com/eth/token/0x6982508145454ce325ddbe47a25d4ec3d2311933"
+    ]
+  },
+  "added": "2023-04-17T06:18:08.000Z",
+  "supply": {
+    "circulating": 413772334931510.06,
+    "total": 413772334931510.06,
+    "max": 413772334931510.06
+  }
+}

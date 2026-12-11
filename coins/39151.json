@@ -1,0 +1,53 @@
+{
+  "id": 39151,
+  "symbol": "PYBOBO",
+  "name": "Capybobo",
+  "slug": "capybobo",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem",
+      "Toncoin Ecosystem",
+      "Klaytn Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE"
+    },
+    {
+      "chain": "KAIA",
+      "address": "0x2b94e669139b1b546a0c28c3b78fd7a35d5a5f94"
+    },
+    {
+      "chain": "TON",
+      "address": "EQD3-DscdjEM95zRmW936vGVr6O7uFJ1W6a8--7-Vg3rtfGy"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://capybobo.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Capybobo_io"
+    ],
+    "chat": [
+      "https://t.me/CapyboboChat"
+    ],
+    "explorer": [
+      "https://solscan.io/token/D6xWgRCSHoMEB5fqPwk3p6Stxirn5ytm2WwboSTTx4oE",
+      "https://tonviewer.com/EQD3-DscdjEM95zRmW936vGVr6O7uFJ1W6a8--7-Vg3rtfGy",
+      "https://www.kaiascan.io/token/0x2b94e669139b1b546a0c28c3b78fd7a35d5a5f94"
+    ],
+    "technical_doc": [
+      "https://doc.capybobo.io/"
+    ]
+  },
+  "added": "2025-12-19T07:16:03.000Z",
+  "supply": {
+    "circulating": 47688888889,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

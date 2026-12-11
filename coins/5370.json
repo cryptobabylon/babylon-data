@@ -1,0 +1,57 @@
+{
+  "id": 5370,
+  "symbol": "HIVE",
+  "name": "Hive",
+  "slug": "hive-blockchain",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DPoS"
+    ],
+    "industry": [
+      "Media",
+      "Communications & Social Media",
+      "Content Creation",
+      "Web3"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://hive.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/hiveblocks"
+    ],
+    "message_board": [
+      "https://peakd.com/@hiveio",
+      "https://hive.blog/@hiveio"
+    ],
+    "chat": [
+      "https://t.me/hiveblockchain"
+    ],
+    "facebook": [
+      "https://www.facebook.com/hiveblocks/"
+    ],
+    "explorer": [
+      "https://explore.openhive.network",
+      "https://hivescan.info/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/hivenetwork"
+    ],
+    "technical_doc": [
+      "https://hive.io/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/openhive-network/hive"
+    ],
+    "announcement": [
+      "https://medium.com/@hiveblocks/press-release-the-new-hive-blockchain-is-launching-heres-everything-you-need-to-know-b95b05d30c7c"
+    ]
+  },
+  "added": "2020-03-26T00:00:00.000Z",
+  "supply": {
+    "circulating": 608241035.071,
+    "total": 608241035.071
+  }
+}

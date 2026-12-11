@@ -1,0 +1,62 @@
+{
+  "id": 14783,
+  "symbol": "MAGIC",
+  "name": "Treasure",
+  "slug": "magic-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0xf1572d1da5c3cce14ee5a1c9327d17e9ff0e3f43"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xb0c7a3ba49c7a6eaba6cd4a96c55a1391070ac9a"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x539bdE0d7Dbd336b79148AA742883198BBF60342"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.treasure.lol",
+      "https://treasuredao.substack.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Treasure_DAO"
+    ],
+    "message_board": [
+      "https://medium.com/@Treasure_DAO"
+    ],
+    "chat": [
+      "https://discord.gg/treasuredao"
+    ],
+    "explorer": [
+      "https://arbiscan.io/token/0x539bdE0d7Dbd336b79148AA742883198BBF60342",
+      "https://etherscan.io/token/0xb0c7a3ba49c7a6eaba6cd4a96c55a1391070ac9a",
+      "https://basescan.org/token/0xf1572d1da5c3cce14ee5a1c9327d17e9ff0e3f43"
+    ],
+    "technical_doc": [
+      "https://docs.treasure.lol/"
+    ],
+    "source_code": [
+      "https://github.com/TreasureProject/"
+    ]
+  },
+  "added": "2021-11-18T11:20:24.000Z",
+  "supply": {
+    "circulating": 343772431.15309787,
+    "total": 347687042.97175324
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 34116,
+  "symbol": "AVA",
+  "name": "AVA",
+  "slug": "ava-sol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://holoworld.com"
+    ],
+    "twitter": [
+      "https://twitter.com/AVA_holo"
+    ],
+    "chat": [
+      "https://t.co/fmrOHwk1Co"
+    ],
+    "explorer": [
+      "https://solscan.io/token/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+      "https://solscan.io/account/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump"
+    ]
+  },
+  "added": "2024-11-20T13:48:04.000Z",
+  "supply": {
+    "circulating": 999189281.799707,
+    "total": 999189281.799707,
+    "max": 999995926.72
+  }
+}

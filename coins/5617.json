@@ -1,0 +1,58 @@
+{
+  "id": 5617,
+  "symbol": "UMA",
+  "name": "UMA",
+  "slug": "uma",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Injective Ecosystem"
+    ],
+    "industry": [
+      "Synthetics"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x04Fa0d235C4abf4BcF4787aF4CF447DE572eF828"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x3Bd2B1c7ED8D396dbb98DED3aEbb41350a5b2339"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://umaproject.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/UMAprotocol"
+    ],
+    "message_board": [
+      "https://medium.com/uma-project"
+    ],
+    "chat": [
+      "https://join.slack.com/t/umaprotocol/shared_invite/enQtNTk4MjQ4ODY0MDA1LTM4ODg0NGZhYWZkNjkzMDE4MjU0ZGFlYWQzZTFiZWFlZjI2NDE4OGI2NWY3OTdhYjYyZjg0MjAzMTgwODVhZTE"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x04Fa0d235C4abf4BcF4787aF4CF447DE572eF828",
+      "https://ethplorer.io/address/0x04Fa0d235C4abf4BcF4787aF4CF447DE572eF828",
+      "https://avascan.info/blockchain/c/token/0x3Bd2B1c7ED8D396dbb98DED3aEbb41350a5b2339"
+    ],
+    "technical_doc": [
+      "https://github.com/UMAprotocol/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/UMAprotocol"
+    ]
+  },
+  "added": "2020-05-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 92295966.88511679,
+    "total": 132143591.86615509
+  }
+}

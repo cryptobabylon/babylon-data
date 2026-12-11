@@ -1,0 +1,56 @@
+{
+  "id": 13855,
+  "symbol": "ENS",
+  "name": "Ethereum Name Service",
+  "slug": "ethereum-name-service",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72"
+    },
+    {
+      "chain": "Solana",
+      "address": "CLQsDGoGibdNPnVCFp8BAsN2unvyvb41Jd5USYwAnzAg"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ens.domains/"
+    ],
+    "twitter": [
+      "https://twitter.com/ensdomains"
+    ],
+    "message_board": [
+      "https://ens.mirror.xyz/"
+    ],
+    "chat": [
+      "https://chat.ens.domains/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "https://solscan.io/token/CLQsDGoGibdNPnVCFp8BAsN2unvyvb41Jd5USYwAnzAg",
+      "https://www.oklink.com/eth/token/0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72"
+    ],
+    "technical_doc": [
+      "https://docs.ens.domains/"
+    ],
+    "source_code": [
+      "https://github.com/ensdomains"
+    ]
+  },
+  "added": "2021-11-09T01:31:29.000Z",
+  "supply": {
+    "circulating": 42262870.51219018,
+    "total": 100000000
+  }
+}

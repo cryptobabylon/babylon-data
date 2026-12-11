@@ -1,0 +1,58 @@
+{
+  "id": 3155,
+  "symbol": "QNT",
+  "name": "Quant",
+  "slug": "quant",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4a220e6096b25eadb88358cb44068a3248254675"
+    },
+    {
+      "chain": "Solana",
+      "address": "qntUzPUsJ51abNP7VYNxkmsQ4RnvEZAhavUxsCxpxH4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://quant.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/quantnetwork"
+    ],
+    "message_board": [
+      "https://medium.com/@quant_network"
+    ],
+    "chat": [
+      "https://t.me/QuantOverledger",
+      "https://t.me/quantnetworkannouncements"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4a220e6096b25eadb88358cb44068a3248254675",
+      "https://solscan.io/token/qntUzPUsJ51abNP7VYNxkmsQ4RnvEZAhavUxsCxpxH4",
+      "https://www.okx.com/web3/explorer/eth/token/0x4a220e6096b25eadb88358cb44068a3248254675"
+    ],
+    "reddit": [
+      "https://reddit.com/r/QuantNetwork"
+    ],
+    "source_code": [
+      "https://github.com/quantnetwork/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=3200795.0"
+    ]
+  },
+  "added": "2018-08-10T00:00:00.000Z",
+  "supply": {
+    "circulating": 12072738,
+    "total": 14881364,
+    "max": 14881364
+  }
+}

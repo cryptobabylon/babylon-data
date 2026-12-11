@@ -1,0 +1,75 @@
+{
+  "id": 7501,
+  "symbol": "WOO",
+  "name": "WOO",
+  "slug": "wootrade",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "Injective Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4691937a7508860f876c9c0a2a617e7d9e945d4b"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4691937a7508860f876c9c0a2a617e7d9e945d4b"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x1B815d120B3eF02039Ee11dC2d33DE7aA4a8C603"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xabc9547b534519ff73921b1fba6e672b5f58d083"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xcafcd85d8ca7ad1e1c6f82f651fa15e33aefd07b"
+    },
+    {
+      "chain": "Base",
+      "address": "0xf3df0a31ec5ea438150987805e841f960b9471b6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://woofi.com"
+    ],
+    "twitter": [
+      "https://twitter.com/_WOOFi"
+    ],
+    "chat": [
+      "https://t.me/woo_english"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+      "https://bscscan.com/token/0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+      "https://arbiscan.io/token/0xcafcd85d8ca7ad1e1c6f82f651fa15e33aefd07b"
+    ],
+    "technical_doc": [
+      "https://learn.woofi.com"
+    ],
+    "source_code": [
+      "https://github.com/woonetwork/protocols"
+    ],
+    "announcement": [
+      "https://t.me/woo_english"
+    ]
+  },
+  "added": "2020-10-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 1888776122.7068105,
+    "total": 1888776122.7068105,
+    "max": 1888782088.2947378
+  }
+}

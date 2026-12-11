@@ -1,0 +1,55 @@
+{
+  "id": 37562,
+  "symbol": "AIO",
+  "name": "OLAXBT",
+  "slug": "olaxbt",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Sharing Economy",
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x81a7DA4074b8e0eD51beA40f9dCbDF4d9d4832b4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://olaxbt.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/olaxbt"
+    ],
+    "message_board": [
+      "https://t.me/c/2596796528/2"
+    ],
+    "chat": [
+      "https://t.me/olaxbt_community"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x81a7DA4074b8e0eD51beA40f9dCbDF4d9d4832b4"
+    ],
+    "technical_doc": [
+      "https://olaxbt-docs.gitbook.io/olaxbt-doc"
+    ],
+    "source_code": [
+      "https://github.com/olaxbt/"
+    ],
+    "announcement": [
+      "https://x.com/olaxbt_terminal"
+    ]
+  },
+  "added": "2025-07-31T06:45:30.000Z",
+  "supply": {
+    "circulating": 230250000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

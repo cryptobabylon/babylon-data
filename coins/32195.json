@@ -1,0 +1,38 @@
+{
+  "id": 32195,
+  "symbol": "HMSTR",
+  "name": "Hamster Kombat",
+  "slug": "hamster-kombat",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Toncoin Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://hamsterkombat.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/hamster_kombat"
+    ],
+    "chat": [
+      "https://t.me/hamster_kombat"
+    ],
+    "technical_doc": [
+      "https://hamsterkombatgame.io/docs/HK_WP_03.pdf"
+    ],
+    "announcement": [
+      "https://www.youtube.com/@HamsterKombat_Official"
+    ]
+  },
+  "added": "2024-07-15T10:14:24.000Z",
+  "supply": {
+    "circulating": 64375000000,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

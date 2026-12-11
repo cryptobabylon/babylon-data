@@ -1,0 +1,52 @@
+{
+  "id": 21707,
+  "symbol": "RED",
+  "name": "RedStone",
+  "slug": "redstone",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc43c6bfeda065fe2c4c11765bf838789bd0bb5de"
+    },
+    {
+      "chain": "Solana",
+      "address": "RED7iNewvwjeu9rdcugDqkPUm4fhGT7Dt9sYosFr6e7"
+    },
+    {
+      "chain": "Base",
+      "address": "0x4eB92702bA4cfbF80561BAd64D89C706Ac824960"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://redstone.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/redstone_defi"
+    ],
+    "chat": [
+      "https://discord.com/invite/PVxBZKFr46"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc43c6bfeda065fe2c4c11765bf838789bd0bb5de",
+      "https://solscan.io/token/RED7iNewvwjeu9rdcugDqkPUm4fhGT7Dt9sYosFr6e7"
+    ],
+    "source_code": [
+      "https://github.com/redstone-finance"
+    ]
+  },
+  "added": "2022-09-05T10:28:27.000Z",
+  "supply": {
+    "circulating": 603578519,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

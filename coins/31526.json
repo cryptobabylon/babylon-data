@@ -1,0 +1,50 @@
+{
+  "id": 31526,
+  "symbol": "MOCA",
+  "name": "Moca Network",
+  "slug": "mocaverse",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Identity"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf944e35f95e819e752f3ccb5faf40957d311e8c5"
+    },
+    {
+      "chain": "Base",
+      "address": "0x2B11834Ed1FeAEd4b4b3a86A6F571315E25A884D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://moca.network/",
+      "https://www.mocaverse.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/Moca_Network"
+    ],
+    "chat": [
+      "https://discord.com/invite/MocaverseNFT",
+      "https://medium.com/mocaverse"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf944e35f95e819e752f3ccb5faf40957d311e8c5",
+      "https://basescan.org/token/0x2B11834Ed1FeAEd4b4b3a86A6F571315E25A884D"
+    ]
+  },
+  "added": "2024-07-04T07:14:36.000Z",
+  "supply": {
+    "circulating": 4851613799.4725,
+    "total": 8888888888,
+    "max": 8888888888
+  }
+}

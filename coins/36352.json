@@ -1,0 +1,52 @@
+{
+  "id": 36352,
+  "symbol": "B2",
+  "name": "BSquared Network",
+  "slug": "bsquared-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x783c3f003f172c6Ac5AC700218a357d2D66Ee2a2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bsquared.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/BsquaredNetwork"
+    ],
+    "message_board": [
+      "https://blog.bsquared.network/"
+    ],
+    "chat": [
+      "https://t.me/bsquared_chat",
+      "https://discord.com/invite/b2network"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x783c3f003f172c6Ac5AC700218a357d2D66Ee2a2"
+    ],
+    "technical_doc": [
+      "https://docs.bsquared.network/"
+    ],
+    "source_code": [
+      "https://github.com/b2network/"
+    ],
+    "announcement": [
+      "https://blog.bsquared.network/"
+    ]
+  },
+  "added": "2025-04-28T08:14:06.000Z",
+  "supply": {
+    "circulating": 67353370,
+    "total": 207444584.9777,
+    "max": 210000000
+  }
+}

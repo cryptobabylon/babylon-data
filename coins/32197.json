@@ -1,0 +1,48 @@
+{
+  "id": 32197,
+  "symbol": "ME",
+  "name": "Magic Eden",
+  "slug": "magiceden",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://mefoundation.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/mefndn"
+    ],
+    "chat": [
+      "https://discord.com/invite/magiceden"
+    ],
+    "explorer": [
+      "https://solscan.io/token/MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u"
+    ],
+    "technical_doc": [
+      "https://blog.mefoundation.com/blog/me-tokenomics/"
+    ],
+    "source_code": [
+      "https://github.com/me-foundation"
+    ]
+  },
+  "added": "2024-07-15T10:03:01.000Z",
+  "supply": {
+    "circulating": 684616591.40307,
+    "total": 999989651.657303,
+    "max": 1000000000
+  }
+}

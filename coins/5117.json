@@ -1,0 +1,63 @@
+{
+  "id": 5117,
+  "symbol": "OGN",
+  "name": "Origin Protocol",
+  "slug": "origin-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8207c1ffc5b6804f6024322ccf34f29c3541ae26"
+    },
+    {
+      "chain": "Base",
+      "address": "0x7002458B1DF59EccB57387bC79fFc7C29E22e6f7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.originprotocol.com",
+      "https://www.story.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/originprotocol"
+    ],
+    "message_board": [
+      "https://www.story.xyz/blog",
+      "https://originprotocol.com/blog"
+    ],
+    "chat": [
+      "https://www.originprotocol.com/discord",
+      "https://t.me/originprotocol"
+    ],
+    "facebook": [
+      "https://www.facebook.com/originprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x8207c1ffc5b6804f6024322ccf34f29c3541ae26",
+      "https://ethplorer.io/address/0x8207c1ffc5b6804f6024322ccf34f29c3541ae26",
+      "https://basescan.org/token/0x7002458B1DF59EccB57387bC79fFc7C29E22e6f7"
+    ],
+    "reddit": [
+      "https://reddit.com/r/originprotocol"
+    ],
+    "technical_doc": [
+      "https://www.originprotocol.com/litepaper"
+    ],
+    "source_code": [
+      "https://github.com/originprotocol"
+    ]
+  },
+  "added": "2020-01-09T00:00:00.000Z",
+  "supply": {
+    "circulating": 749854501,
+    "total": 1409664846,
+    "max": 1409664846
+  }
+}

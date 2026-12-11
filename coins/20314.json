@@ -1,0 +1,51 @@
+{
+  "id": 20314,
+  "symbol": "LUNA",
+  "name": "Terra",
+  "slug": "terra-luna-v2",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Osmosis Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/785AFEC6B3741100D15E7AF01374E3C4C36F24888E96479B1C33F5C71F364EF9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://terra.money/"
+    ],
+    "twitter": [
+      "https://twitter.com/terra_money"
+    ],
+    "message_board": [
+      "https://medium.com/terra-money"
+    ],
+    "chat": [
+      "https://t.me/TerraNetworkLobby",
+      "https://terra.sc/discord"
+    ],
+    "explorer": [
+      "https://terrasco.pe/",
+      "https://finder.terra.money/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/terraluna"
+    ],
+    "technical_doc": [
+      "https://docs.terra.money/"
+    ],
+    "source_code": [
+      "https://github.com/terra-money/core"
+    ]
+  },
+  "added": "2022-05-26T12:47:26.000Z",
+  "supply": {
+    "circulating": 709984438.91686,
+    "total": 1186707049
+  }
+}

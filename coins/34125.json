@@ -1,0 +1,41 @@
+{
+  "id": 34125,
+  "symbol": "CHILLGUY",
+  "name": "Just a chill guy",
+  "slug": "just-a-chill-guy",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.chillguy.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/chillguycto"
+    ],
+    "chat": [
+      "https://t.me/chillguycto"
+    ],
+    "explorer": [
+      "https://solscan.io/token/Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump"
+    ]
+  },
+  "added": "2024-11-20T20:41:25.000Z",
+  "supply": {
+    "circulating": 999934747.696937,
+    "total": 999934747.696937,
+    "max": 1000000000
+  }
+}

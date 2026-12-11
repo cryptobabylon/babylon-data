@@ -1,0 +1,38 @@
+{
+  "id": 40809,
+  "symbol": "CASHCAT",
+  "name": "Cash Cat",
+  "slug": "cash-cat",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cashcattoken.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/cashcat_token"
+    ],
+    "chat": [
+      "https://t.me/cashcat_robinhood"
+    ],
+    "explorer": [
+      "https://robinhoodchain.blockscout.com/token/0x020bfc650a365f8bb26819deaabf3e21291018b4"
+    ]
+  },
+  "added": "2026-07-08T06:25:12.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

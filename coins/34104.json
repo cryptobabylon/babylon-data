@@ -1,0 +1,71 @@
+{
+  "id": 34104,
+  "symbol": "MORPHO",
+  "name": "Morpho",
+  "slug": "morpho",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x58D97B57BB95320F9a05dC918Aef65434969c2B2"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x40BD670A58238e6E230c430BBb5cE6ec0d40df48"
+    },
+    {
+      "chain": "Base",
+      "address": "0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842"
+    },
+    {
+      "chain": "Solana",
+      "address": "Morpho2VPeTr2E1Jx6monxCzF7mqwUnjz74RdwLXYyP"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://morpho.org/",
+      "https://app.morpho.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Morpho"
+    ],
+    "message_board": [
+      "https://morpho.org/blog/"
+    ],
+    "chat": [
+      "https://forum.morpho.org/",
+      "https://help.morpho.org/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x58D97B57BB95320F9a05dC918Aef65434969c2B2",
+      "https://basescan.org/token/0xBAa5CC21fd487B8Fcc2F632f3F4E8D37262a0842",
+      "https://arbiscan.io/address/0x40bd670a58238e6e230c430bbb5ce6ec0d40df48",
+      "https://katanascan.com/address/0x1e5eFCA3D0dB2c6d5C67a4491845c43253eB9e4e",
+      "https://solscan.io/token/Morpho2VPeTr2E1Jx6monxCzF7mqwUnjz74RdwLXYyP"
+    ],
+    "technical_doc": [
+      "https://docs.morpho.org/"
+    ],
+    "source_code": [
+      "https://github.com/morpho-org"
+    ],
+    "announcement": [
+      "https://x.com/Morpho"
+    ]
+  },
+  "added": "2024-11-21T10:30:00.000Z",
+  "supply": {
+    "circulating": 673463646.0497967,
+    "total": 999999999.8010328,
+    "max": 1000000000
+  }
+}

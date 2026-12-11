@@ -1,0 +1,58 @@
+{
+  "id": 20396,
+  "symbol": "KAS",
+  "name": "Kaspa",
+  "slug": "kaspa",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DAG",
+      "PoW"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.kaspa.org",
+      "https://www.kasmedia.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/kaspaunchained"
+    ],
+    "message_board": [
+      "https://medium.com/kaspa-currency"
+    ],
+    "chat": [
+      "https://discord.gg/kS3SK5F36R",
+      "https://t.me/kaspaenglish",
+      "https://t.me/kaspamain",
+      "https://www.instagram.com/kaspa_currency/"
+    ],
+    "facebook": [
+      "https://www.facebook.com/KaspaCurrency"
+    ],
+    "explorer": [
+      "https://explorer.kaspa.org/",
+      "https://kaspa.stream/",
+      "https://kgi.kaspad.net",
+      "https://kascan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/kaspa"
+    ],
+    "technical_doc": [
+      "https://eprint.iacr.org/2018/104.pdf"
+    ],
+    "source_code": [
+      "https://github.com/kaspanet/rusty-kaspa"
+    ],
+    "announcement": [
+      "https://medium.com/kaspa-currency"
+    ]
+  },
+  "added": "2022-06-01T00:03:58.000Z",
+  "supply": {
+    "circulating": 27854999654.319817,
+    "total": 27854999654.319817,
+    "max": 28704026601
+  }
+}

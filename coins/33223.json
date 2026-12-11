@@ -1,0 +1,48 @@
+{
+  "id": 33223,
+  "symbol": "LAB",
+  "name": "LAB",
+  "slug": "lab",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7ec43Cf65F1663F820427C62A5780b8f2E25593A"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://lab.pro/"
+    ],
+    "twitter": [
+      "https://twitter.com/LABtrade_"
+    ],
+    "message_board": [
+      "https://lab.pro/"
+    ],
+    "chat": [
+      "https://t.me/lab_trade",
+      "https://t.me/lab_global_chat"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x7ec43cf65f1663f820427c62a5780b8f2e25593a"
+    ],
+    "technical_doc": [
+      "https://docs.lab.pro/"
+    ],
+    "announcement": [
+      "https://x.com/LABtrade_/status/1975575704726085663"
+    ]
+  },
+  "added": "2024-09-29T18:12:04.000Z",
+  "supply": {
+    "circulating": 752362753.6652141,
+    "total": 989999803,
+    "max": 1000000000
+  }
+}

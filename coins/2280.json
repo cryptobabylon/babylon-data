@@ -1,0 +1,63 @@
+{
+  "id": 2280,
+  "symbol": "FIL",
+  "name": "Filecoin",
+  "slug": "filecoin",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "Filesharing",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Filecoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153"
+    },
+    {
+      "chain": "HECO",
+      "address": "0xae3a768f9ab104c69a7cd6041fe16ffa235d1810"
+    },
+    {
+      "chain": "Hoo Smart Chain",
+      "address": "0x0bf85d3b0c9ebcc282fde0591882d12e57e700b3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://filecoin.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Filecoin"
+    ],
+    "message_board": [
+      "https://filecoin.io/blog"
+    ],
+    "explorer": [
+      "https://filfox.io/en?utm_source=cmc",
+      "https://bscscan.com/token/0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153",
+      "https://www.okx.com/web3/explorer/bsc/token/0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153"
+    ],
+    "technical_doc": [
+      "https://docs.filecoin.io/"
+    ],
+    "source_code": [
+      "https://github.com/filecoin-project/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2080871.0"
+    ]
+  },
+  "added": "2017-12-13T00:00:00.000Z",
+  "supply": {
+    "circulating": 856288450,
+    "total": 1956798120
+  }
+}

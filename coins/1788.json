@@ -1,0 +1,48 @@
+{
+  "id": 1788,
+  "symbol": "MTL",
+  "name": "Metal DAO",
+  "slug": "metal",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Payments"
+    ],
+    "platform": [
+      "Metal Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Metal",
+      "address": "0xBCFc435d8F276585f6431Fc1b9EE9A850B5C00A9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://MetalL2.com"
+    ],
+    "twitter": [
+      "https://twitter.com/Metal_L2"
+    ],
+    "message_board": [
+      "https://metall2.com/news"
+    ],
+    "chat": [
+      "https://t.me/MetalPayCommunity",
+      "https://discord.gg/B2QDmgf"
+    ],
+    "explorer": [
+      "https://explorer.metall2.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/MetalPay"
+    ]
+  },
+  "added": "2017-07-09T00:00:00.000Z",
+  "supply": {
+    "circulating": 94700269,
+    "total": 94700269
+  }
+}

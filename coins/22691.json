@@ -1,0 +1,62 @@
+{
+  "id": 22691,
+  "symbol": "STRK",
+  "name": "Starknet",
+  "slug": "starknet-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Starknet Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xCa14007Eff0dB1f8135f4C25B34De49AB0d42766"
+    },
+    {
+      "chain": "Starknet",
+      "address": "0x4718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
+    },
+    {
+      "chain": "Solana",
+      "address": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://starknet.io/",
+      "https://starkware.co/starknet/"
+    ],
+    "twitter": [
+      "https://twitter.com/Starknet"
+    ],
+    "message_board": [
+      "https://medium.com/starkware/starknet/home"
+    ],
+    "chat": [
+      "https://discord.com/invite/QypNMzkHbc",
+      "https://community.starknet.io/"
+    ],
+    "explorer": [
+      "https://starkscan.co/token/0x4718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d",
+      "https://etherscan.io/token/0xca14007eff0db1f8135f4c25b34de49ab0d42766",
+      "https://www.oklink.com/starknet"
+    ],
+    "technical_doc": [
+      "https://starknet.io/docs/"
+    ],
+    "source_code": [
+      "https://github.com/orgs/starkware-libs/repositories"
+    ],
+    "announcement": [
+      "https://medium.com/starkware/starknet-token-is-deployed-on-ethereum-f27f0000b00c"
+    ]
+  },
+  "added": "2024-02-20T12:19:19.000Z",
+  "supply": {
+    "circulating": 7905846753.936412,
+    "total": 10198900000
+  }
+}

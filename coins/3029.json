@@ -1,0 +1,111 @@
+{
+  "id": 3029,
+  "symbol": "FLUX",
+  "name": "Flux",
+  "slug": "zel",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW"
+    ],
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "Filesharing",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Algorand Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "BNB Chain Ecosystem",
+      "Kadena Ecosystem",
+      "Base Ecosystem",
+      "Tron20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x720cd16b011b987da3518fbf38c3071d4f0d1495"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xaff9084f2374585879e8b434c399e29e80cce635"
+    },
+    {
+      "chain": "Solana",
+      "address": "FLUX1wa2GmbtSB6ZGi2pTNbVCw3zEeKnaPCkPtFXxqXe"
+    },
+    {
+      "chain": "Algorand",
+      "address": "1029804829"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xA2bb7A68c46b53f6BbF6cC91C865Ae247A82E99B"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xc4B06F17ECcB2215a5DBf042C672101Fc20daF55"
+    },
+    {
+      "chain": "Tron20",
+      "address": "TWr6yzukRwZ53HDe3bzcC8RCTbiKa4Zzb6"
+    },
+    {
+      "chain": "Kadena Chain",
+      "address": "runonflux.flux"
+    },
+    {
+      "chain": "Base",
+      "address": "0xb008BDCF9CdFf9da684a190941dC3dCa8C2Cdd44"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://runonflux.com/",
+      "https://cloud.runonflux.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/RunOnFlux"
+    ],
+    "message_board": [
+      "https://fluxofficial.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/runonflux",
+      "https://discord.com/invite/runonflux"
+    ],
+    "facebook": [
+      "https://www.facebook.com/runonflux"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x720cd16b011b987da3518fbf38c3071d4f0d1495",
+      "https://solscan.io/token/FLUX1wa2GmbtSB6ZGi2pTNbVCw3zEeKnaPCkPtFXxqXe",
+      "https://explorer.runonflux.io/",
+      "https://bscscan.com/token/0xaff9084f2374585879e8b434c399e29e80cce635"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Flux_Official/"
+    ],
+    "technical_doc": [
+      "https://fluxwhitepaper.app.runonflux.io/"
+    ],
+    "source_code": [
+      "https://github.com/runonflux"
+    ],
+    "announcement": [
+      "https://twitter.com/RunOnFlux"
+    ]
+  },
+  "added": "2018-08-02T00:00:00.000Z",
+  "supply": {
+    "circulating": 426024682.8991484,
+    "total": 426024682.8991484,
+    "max": 560000000
+  }
+}

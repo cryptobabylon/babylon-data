@@ -1,0 +1,55 @@
+{
+  "id": 37743,
+  "symbol": "STAR",
+  "name": "Starpower",
+  "slug": "starpower",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Energy",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8fce7206e3043dd360f115afa956ee31b90b787c"
+    },
+    {
+      "chain": "Solana",
+      "address": "STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.starpower.world/"
+    ],
+    "twitter": [
+      "https://twitter.com/starpowerworld"
+    ],
+    "message_board": [
+      "https://medium.com/@starpowerworld"
+    ],
+    "chat": [
+      "https://discord.com/invite/starpowernetwork"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "https://solscan.io/token/STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs"
+    ],
+    "technical_doc": [
+      "https://starpower.gitbook.io/starpower-lite-paper"
+    ]
+  },
+  "added": "2025-08-13T06:18:32.000Z",
+  "supply": {
+    "circulating": 191038913.77228162,
+    "total": 553338913.7722816,
+    "max": 1000000000
+  }
+}

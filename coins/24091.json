@@ -1,0 +1,56 @@
+{
+  "id": 24091,
+  "symbol": "ZK",
+  "name": "ZKsync",
+  "slug": "zksync",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "zkSync Era Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "zkSync Era",
+      "address": "0x5A7d6b2F92C77FAD6CCaBd7EE0624E64907Eaf3E"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zksync.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/zksync"
+    ],
+    "message_board": [
+      "https://zksync.mirror.xyz/"
+    ],
+    "chat": [
+      "https://t.me/zksync",
+      "https://join.zksync.dev/"
+    ],
+    "explorer": [
+      "https://explorer.zksync.io/",
+      "https://era.zksync.network/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/zkSync"
+    ],
+    "technical_doc": [
+      "https://docs.zksync.io/"
+    ],
+    "source_code": [
+      "https://github.com/zkSync-Community-Hub"
+    ],
+    "announcement": [
+      "https://zksync.mirror.xyz/"
+    ]
+  },
+  "added": "2024-06-16T23:10:00.000Z",
+  "supply": {
+    "circulating": 11576145949.99247,
+    "total": 15678688047.056494,
+    "max": 21000000000
+  }
+}

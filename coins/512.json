@@ -1,0 +1,55 @@
+{
+  "id": 512,
+  "symbol": "XLM",
+  "name": "Stellar",
+  "slug": "stellar",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Enterprise Solutions"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.stellar.org"
+    ],
+    "twitter": [
+      "https://twitter.com/StellarOrg"
+    ],
+    "message_board": [
+      "https://stellarcommunity.org/",
+      "https://galactictalk.org/"
+    ],
+    "chat": [
+      "https://discord.com/invite/zVYdY3ktTn"
+    ],
+    "facebook": [
+      "https://www.facebook.com/stellarorg"
+    ],
+    "explorer": [
+      "https://dashboard.stellar.org/",
+      "https://stellar.expert/explorer/public/",
+      "https://steexp.com/",
+      "https://blockchair.com/stellar"
+    ],
+    "reddit": [
+      "https://reddit.com/r/stellar"
+    ],
+    "technical_doc": [
+      "https://www.stellar.org/papers/stellar-consensus-protocol.pdf"
+    ],
+    "source_code": [
+      "https://github.com/stellar/stellar-core"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=1428573.0"
+    ]
+  },
+  "added": "2014-08-05T00:00:00.000Z",
+  "supply": {
+    "circulating": 35597209430.74253,
+    "total": 50001786837.29697,
+    "max": 50001806812
+  }
+}

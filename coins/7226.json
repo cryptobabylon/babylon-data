@@ -1,0 +1,84 @@
+{
+  "id": 7226,
+  "symbol": "INJ",
+  "name": "Injective",
+  "slug": "injective",
+  "category": "token",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "AI & Big Data",
+      "Web3"
+    ],
+    "platform": [
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "Injective Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xe28b3b32b6c345a34ff64674606124dd5aceca30"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa2b726b1145a4773f68593cf171187d8ebe4d495"
+    },
+    {
+      "chain": "Solana",
+      "address": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/64BA6E31FE887D66C6F8F31C7B1A80C7CA179239677B4088BB55F5EA07DBE273"
+    },
+    {
+      "chain": "Injective",
+      "address": "inj"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://injective.com"
+    ],
+    "twitter": [
+      "https://twitter.com/injective"
+    ],
+    "message_board": [
+      "https://injective.com/blog"
+    ],
+    "chat": [
+      "https://discord.gg/injective",
+      "https://t.me/joininjective"
+    ],
+    "facebook": [
+      "https://www.facebook.com/injectiveprotocol/"
+    ],
+    "explorer": [
+      "https://explorer.injective.network",
+      "https://solscan.io/token/1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+      "https://etherscan.io/token/0xe28b3b32b6c345a34ff64674606124dd5aceca30",
+      "https://www.okx.com/web3/explorer/eth/token/0xe28b3b32b6c345a34ff64674606124dd5aceca30"
+    ],
+    "reddit": [
+      "https://reddit.com/r/injective/"
+    ],
+    "technical_doc": [
+      "https://injective.com/Injective-A-Finance-Native-Layer-1-Blockchain.pdf"
+    ],
+    "source_code": [
+      "https://github.com/InjectiveLabs"
+    ],
+    "announcement": [
+      "https://injective.com/blog"
+    ]
+  },
+  "added": "2020-09-29T00:00:00.000Z",
+  "supply": {
+    "circulating": 99970954.5,
+    "total": 100000000,
+    "max": 100000000
+  }
+}

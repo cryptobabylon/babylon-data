@@ -1,0 +1,61 @@
+{
+  "id": 36180,
+  "symbol": "KERNEL",
+  "name": "KernelDAO",
+  "slug": "kerneldao",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3f80b1c54ae920be41a77f8b902259d48cf24ccf"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9eCaf80c1303CCA8791aFBc0AD405c8a35e8d9f1"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x6E401189c8A68D05562c9Bab7f674f910821EAcF"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://kerneldao.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/kelpDAO"
+    ],
+    "message_board": [
+      "https://blogs.kerneldao.com/"
+    ],
+    "chat": [
+      "https://t.me/KelpDAOxyz/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x3f80b1c54ae920be41a77f8b902259d48cf24ccf",
+      "https://etherscan.io/address/0x3f80b1c54ae920be41a77f8b902259d48cf24ccf"
+    ],
+    "technical_doc": [
+      "https://kerneldao.gitbook.io/litepaper"
+    ],
+    "source_code": [
+      "https://github.com/Kelp-DAO/kernel-smart-contracts-public"
+    ],
+    "announcement": [
+      "https://blogs.kerneldao.com/blog/important-updates-as-we-approach-tge"
+    ]
+  },
+  "added": "2025-04-01T13:15:11.000Z",
+  "supply": {
+    "circulating": 290663020,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

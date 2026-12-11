@@ -1,0 +1,53 @@
+{
+  "id": 37534,
+  "symbol": "PLAY",
+  "name": "PlaysOut",
+  "slug": "playsout",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x853a7c99227499dba9db8c3a02aa691afdebf841"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.playsout.com"
+    ],
+    "twitter": [
+      "https://twitter.com/itplaysout"
+    ],
+    "message_board": [
+      "https://medium.com/@PlaysOut"
+    ],
+    "chat": [
+      "https://t.me/PlaysOut_Official"
+    ],
+    "explorer": [
+      "https://basescan.org/address/0x853a7c99227499dba9db8c3a02aa691afdebf841"
+    ],
+    "technical_doc": [
+      "https://github.com/playsout"
+    ],
+    "source_code": [
+      "https://github.com/PlaysOut-tech"
+    ],
+    "announcement": [
+      "https://x.com/itplaysout"
+    ]
+  },
+  "added": "2025-07-28T21:30:08.000Z",
+  "supply": {
+    "circulating": 1171944276.6385195,
+    "total": 3999999998.58725,
+    "max": 5000000000
+  }
+}

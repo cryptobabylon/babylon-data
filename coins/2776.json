@@ -1,0 +1,79 @@
+{
+  "id": 2776,
+  "symbol": "AVA",
+  "name": "AVA (Travala)",
+  "slug": "ava",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Hospitality",
+      "Marketplace",
+      "Medium of Exchange",
+      "Payments"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Fantom Ecosystem",
+      "BNB Chain Ecosystem",
+      "XDC Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa6C0c097741D55ECd9a3A7DeF3A8253fD022ceB9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd9483EA7214FCfd89B4Fb8f513B544920E315A52"
+    },
+    {
+      "chain": "Solana",
+      "address": "G8LfyGVsjsLzetJ5RWZVAhMo4H9cb58ET1Z6gEZJQdPM"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.avafoundation.org",
+      "https://www.travala.com"
+    ],
+    "twitter": [
+      "https://twitter.com/AVAFoundation"
+    ],
+    "message_board": [
+      "https://www.avafoundation.org/blog/",
+      "https://www.travala.com/blog/"
+    ],
+    "chat": [
+      "https://t.me/AVAFoundation",
+      "https://t.me/travala"
+    ],
+    "facebook": [
+      "https://www.facebook.com/travala"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xa6C0c097741D55ECd9a3A7DeF3A8253fD022ceB9",
+      "https://solscan.io/token/G8LfyGVsjsLzetJ5RWZVAhMo4H9cb58ET1Z6gEZJQdPM",
+      "https://bscscan.com/token/0xd9483EA7214FCfd89B4Fb8f513B544920E315A52"
+    ],
+    "reddit": [
+      "https://reddit.com/r/travala"
+    ],
+    "technical_doc": [
+      "https://www.avafoundation.org/ava-2-0-whitepaper/"
+    ],
+    "source_code": [
+      "https://github.com/AVA-Foundation"
+    ],
+    "announcement": [
+      "https://t.me/AVAFoundationAnn"
+    ]
+  },
+  "added": "2018-05-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 70233070.967638,
+    "total": 75456937,
+    "max": 100000000
+  }
+}

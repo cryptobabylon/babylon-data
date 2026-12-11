@@ -1,0 +1,75 @@
+{
+  "id": 4679,
+  "symbol": "BAND",
+  "name": "Band",
+  "slug": "band-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Ethereum Ecosystem",
+      "Binance Chain",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Near Protocol Ecosystem",
+      "Injective Ecosystem",
+      "Gnosis Chain Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xba11d00c5f74255f56a5e366f4f77f5a186d7f55"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xad6caeb32cd2c308980a548bd0bc5aa4306c6c18"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0xe154A435408211AC89757B76C4FbE4Dc9ED2Ef27"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x46E7628E8b4350b2716ab470eE0bA1fa9e76c6C5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bandprotocol.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/bandprotocol"
+    ],
+    "message_board": [
+      "https://medium.com/bandprotocol"
+    ],
+    "chat": [
+      "https://t.me/bandprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xba11d00c5f74255f56a5e366f4f77f5a186d7f55",
+      "https://www.oklink.com/eth/token/0xba11d00c5f74255f56a5e366f4f77f5a186d7f55",
+      "https://bscscan.com/token/0xad6caeb32cd2c308980a548bd0bc5aa4306c6c18",
+      "https://blockscout.com/xdai/mainnet/tokens/0xe154A435408211AC89757B76C4FbE4Dc9ED2Ef27/token-transfers"
+    ],
+    "reddit": [
+      "https://reddit.com/r/bandprotocol"
+    ],
+    "technical_doc": [
+      "https://bandprotocol.com/whitepaper-3.0.1.pdf"
+    ],
+    "source_code": [
+      "https://github.com/bandprotocol"
+    ]
+  },
+  "added": "2019-09-18T00:00:00.000Z",
+  "supply": {
+    "circulating": 187261368.322904,
+    "total": 187261368.322904
+  }
+}

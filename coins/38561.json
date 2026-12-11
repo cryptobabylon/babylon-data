@@ -1,0 +1,42 @@
+{
+  "id": 38561,
+  "symbol": "LYN",
+  "name": "Everlyn AI",
+  "slug": "everlyn",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Video"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x302DFaF2CDbE51a18d97186A7384e87CF599877D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.everlyn.ai"
+    ],
+    "twitter": [
+      "https://twitter.com/Everlyn_ai"
+    ],
+    "chat": [
+      "https://discord.com/invite/DTeDvmeMyT"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x302DFaF2CDbE51a18d97186A7384e87CF599877D"
+    ]
+  },
+  "added": "2025-10-02T20:38:38.000Z",
+  "supply": {
+    "circulating": 255638570,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

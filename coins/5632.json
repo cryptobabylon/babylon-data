@@ -1,0 +1,50 @@
+{
+  "id": 5632,
+  "symbol": "AR",
+  "name": "Arweave",
+  "slug": "arweave",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "Filesharing",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.arweave.org"
+    ],
+    "twitter": [
+      "https://twitter.com/ArweaveEco"
+    ],
+    "message_board": [
+      "https://medium.com/@arweave"
+    ],
+    "chat": [
+      "https://discord.gg/BXk8tq7"
+    ],
+    "explorer": [
+      "https://viewblock.io/arweave"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Arweave"
+    ],
+    "technical_doc": [
+      "https://ar-io.net/azo-0qw6bb9u5doGdMR-atcIRV_ylJCV4K4Kwv85GO4"
+    ],
+    "source_code": [
+      "https://github.com/ArweaveTeam/arweave"
+    ]
+  },
+  "added": "2020-05-27T00:00:00.000Z",
+  "supply": {
+    "circulating": 65652466,
+    "total": 65652466,
+    "max": 66000000
+  }
+}

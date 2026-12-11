@@ -1,0 +1,38 @@
+{
+  "id": 23121,
+  "symbol": "BLUR",
+  "name": "Blur",
+  "slug": "blur-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x5283d291dbcf85356a21ba090e6db59121208b44"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://blur.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/blur_io"
+    ],
+    "chat": [
+      "https://discord.com/invite/blurdao"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x5283d291dbcf85356a21ba090e6db59121208b44",
+      "https://www.oklink.com/eth/token/0x5283d291dbcf85356a21ba090e6db59121208b44"
+    ]
+  },
+  "added": "2023-02-14T17:00:00.000Z",
+  "supply": {
+    "circulating": 2952110795.3767123,
+    "total": 3000000000
+  }
+}

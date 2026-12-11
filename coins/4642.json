@@ -1,0 +1,66 @@
+{
+  "id": 4642,
+  "symbol": "HBAR",
+  "name": "Hedera",
+  "slug": "hedera",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DAG"
+    ],
+    "industry": [
+      "Marketplace",
+      "Enterprise Solutions",
+      "Payments"
+    ],
+    "platform": [
+      "Hedera Hashgraph Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Hedera Hashgraph",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.hedera.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/hedera"
+    ],
+    "message_board": [
+      "https://hedera.com/blog",
+      "https://medium.com/hashgraph"
+    ],
+    "chat": [
+      "https://t.me/hederahashgraph",
+      "https://hedera.com/discord"
+    ],
+    "explorer": [
+      "https://app.dragonglass.me/hedera/home",
+      "https://app.metrika.co/hedera/dashboard/network-overview?tr=1d",
+      "https://ledger.hashlog.io/",
+      "https://hashscan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/hedera"
+    ],
+    "technical_doc": [
+      "https://www.hedera.com/papers"
+    ],
+    "source_code": [
+      "https://github.com/hashgraph"
+    ],
+    "announcement": [
+      "https://hedera.com/news"
+    ]
+  },
+  "added": "2019-09-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 44327624116.06862,
+    "total": 50000000000,
+    "max": 50000000000
+  }
+}

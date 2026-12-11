@@ -1,0 +1,59 @@
+{
+  "id": 41912,
+  "symbol": "DGAI",
+  "name": "DGrid AI",
+  "slug": "dgrid-ai",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x10D4183389e99233db3cc981c43443Ebd28Ebd5e"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x12C2dE43878FB1A06C1Ead481f11E0C693a719c7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dgrid.ai/",
+      "https://docs.dgrid.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/dgrid_ai"
+    ],
+    "message_board": [
+      "https://blog.dgrid.ai/",
+      "https://medium.com/@dgrid_ai"
+    ],
+    "chat": [
+      "https://t.me/dgrid_ai",
+      "https://t.me/dgrid_ai_ann"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x10D4183389e99233db3cc981c43443Ebd28Ebd5e",
+      "https://arbiscan.io/token/0x12C2dE43878FB1A06C1Ead481f11E0C693a719c7"
+    ],
+    "technical_doc": [
+      "https://static.dgrid.ai/dgrid_litepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/dgridai"
+    ],
+    "announcement": [
+      "https://blog.dgrid.ai/posts/2026-08-18/"
+    ]
+  },
+  "added": "2026-08-24T12:57:01.000Z",
+  "supply": {
+    "circulating": 149999999.999,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

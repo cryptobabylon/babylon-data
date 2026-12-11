@@ -1,0 +1,41 @@
+{
+  "id": 28782,
+  "symbol": "POPCAT",
+  "name": "Popcat (SOL)",
+  "slug": "popcat-sol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.popcatsolana.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/POPCATSOLANA"
+    ],
+    "chat": [
+      "https://t.me/popcatsolana"
+    ],
+    "explorer": [
+      "https://solscan.io/token/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr"
+    ]
+  },
+  "added": "2023-12-20T18:16:41.000Z",
+  "supply": {
+    "circulating": 979930408.5830914,
+    "total": 979930408.5830914,
+    "max": 979973220.96
+  }
+}

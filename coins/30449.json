@@ -1,0 +1,43 @@
+{
+  "id": 30449,
+  "symbol": "TNSR",
+  "name": "Tensor",
+  "slug": "tensor",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.tensor.foundation"
+    ],
+    "twitter": [
+      "https://twitter.com/tensorfdn"
+    ],
+    "chat": [
+      "https://discord.gg/tensor"
+    ],
+    "explorer": [
+      "https://solscan.io/token/TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6"
+    ],
+    "technical_doc": [
+      "https://docs.tensor.foundation/"
+    ],
+    "source_code": [
+      "https://github.com/tensor-foundation"
+    ]
+  },
+  "added": "2024-04-08T11:24:28.000Z",
+  "supply": {
+    "circulating": 526878901.05270714,
+    "total": 783790695.7902855
+  }
+}

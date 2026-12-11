@@ -1,0 +1,41 @@
+{
+  "id": 34792,
+  "symbol": "GRIFFAIN",
+  "name": "GRIFFAIN",
+  "slug": "griffain",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://griffain.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/griffaindotcom"
+    ],
+    "explorer": [
+      "https://solscan.io/token/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP"
+    ],
+    "technical_doc": [
+      "https://griffain.com/docs"
+    ]
+  },
+  "added": "2024-12-20T09:18:51.000Z",
+  "supply": {
+    "circulating": 999881120,
+    "total": 999881120,
+    "max": 999881120
+  }
+}

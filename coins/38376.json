@@ -1,0 +1,60 @@
+{
+  "id": 38376,
+  "symbol": "EVAA",
+  "name": "EVAA Protocol",
+  "slug": "evaa-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xaa036928c9c0Df07d525B55ea8EE690Bb5a628C1"
+    },
+    {
+      "chain": "TON",
+      "address": "EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://evaa.finance/",
+      "https://evaa.tg/"
+    ],
+    "twitter": [
+      "https://twitter.com/evaaprotocol"
+    ],
+    "message_board": [
+      "https://t.me/evaafi",
+      "https://evaaprotocol.substack.com/"
+    ],
+    "chat": [
+      "https://t.me/EvaaProtocolHub",
+      "https://t.me/evaachat"
+    ],
+    "explorer": [
+      "https://tonviewer.com/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp",
+      "https://bscscan.com/token/0xaa036928c9c0Df07d525B55ea8EE690Bb5a628C1",
+      "https://tonscan.org/jetton/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp#events"
+    ],
+    "technical_doc": [
+      "https://evaa.gitbook.io/intro"
+    ],
+    "source_code": [
+      "https://github.com/evaafi"
+    ],
+    "announcement": [
+      "https://blog.ton.org/ton-innovators-evaa-protocol"
+    ]
+  },
+  "added": "2025-09-12T06:36:37.000Z",
+  "supply": {
+    "circulating": 17854337.9,
+    "total": 50000000,
+    "max": 50000000
+  }
+}

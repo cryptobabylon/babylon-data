@@ -1,0 +1,55 @@
+{
+  "id": 30494,
+  "symbol": "EIGEN",
+  "name": "EigenCloud",
+  "slug": "eigencloud",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83"
+    },
+    {
+      "chain": "Base",
+      "address": "0x2081ab0d9ec9e4303234ab26d86b20b3367946ee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.eigenlayer.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/eigenlayer"
+    ],
+    "message_board": [
+      "https://www.blog.eigenlayer.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/eigenlayer"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83",
+      "https://etherscan.io/address/0xec53bf9167f50cdeb3ae105f56099aaab9061f83"
+    ],
+    "technical_doc": [
+      "https://docs.eigenlayer.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/Layr-Labs/eigenlayer-contracts"
+    ],
+    "announcement": [
+      "https://forum.eigenlayer.xyz/"
+    ]
+  },
+  "added": "2024-07-04T15:49:12.000Z",
+  "supply": {
+    "circulating": 1067214499.612045,
+    "total": 1872775524.746674
+  }
+}

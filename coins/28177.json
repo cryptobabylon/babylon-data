@@ -1,0 +1,55 @@
+{
+  "id": 28177,
+  "symbol": "PYTH",
+  "name": "Pyth Network",
+  "slug": "pyth-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://pyth.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/PythNetwork"
+    ],
+    "message_board": [
+      "https://pyth.network/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/PythNetwork",
+      "https://t.me/Pyth_Network"
+    ],
+    "explorer": [
+      "https://solscan.io/token/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "https://explorer.solana.com/address/HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+    ],
+    "reddit": [
+      "https://reddit.com/r/PythNetwork"
+    ],
+    "technical_doc": [
+      "https://pyth.network/whitepaper_v2.pdf"
+    ],
+    "source_code": [
+      "https://github.com/pyth-network"
+    ],
+    "announcement": [
+      "https://t.me/PythAnnouncements"
+    ]
+  },
+  "added": "2023-11-20T09:42:13.000Z",
+  "supply": {
+    "circulating": 7874957727.414449,
+    "total": 9999981857.422035,
+    "max": 10000000000
+  }
+}

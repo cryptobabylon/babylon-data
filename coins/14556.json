@@ -1,0 +1,55 @@
+{
+  "id": 14556,
+  "symbol": "BOBA",
+  "name": "Boba Network",
+  "slug": "boba-network",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Boba Network Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x42bbfa2e77757c645eeaad1655e0911a7553efbc"
+    },
+    {
+      "chain": "Boba Network",
+      "address": "0xa18bF3994C0Cc6E3b63ac420308E5383f53120D7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://boba.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/bobanetwork"
+    ],
+    "message_board": [
+      "https://docs.boba.network/"
+    ],
+    "chat": [
+      "https://t.me/bobanetwork",
+      "https://discord.com/invite/YFweUKCb8a"
+    ],
+    "explorer": [
+      "https://bobascan.com",
+      "https://etherscan.io/token/0x42bbfa2e77757c645eeaad1655e0911a7553efbc",
+      "https://blockexplorer.boba.network/"
+    ],
+    "technical_doc": [
+      "https://docs.boba.network/"
+    ],
+    "source_code": [
+      "https://github.com/bobanetwork"
+    ]
+  },
+  "added": "2021-11-16T03:46:11.000Z",
+  "supply": {
+    "circulating": 493580902,
+    "total": 500000000,
+    "max": 500000000
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": 21585,
+  "symbol": "SAFE",
+  "name": "Safe",
+  "slug": "safe1",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x5afe3855358e112b5647b952709e6165e1c1eeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://safe.global/"
+    ],
+    "twitter": [
+      "https://twitter.com/safe"
+    ],
+    "message_board": [
+      "https://safe.mirror.xyz/",
+      "https://forum.gnosis-safe.io/"
+    ],
+    "chat": [
+      "https://discord.com/invite/AjG7AQD9Qn",
+      "https://forum.safe.global/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x5aFE3855358E112B5647B952709E6165e1c1eEEe",
+      "https://etherscan.io/accounts/label/gnosis-safe"
+    ],
+    "technical_doc": [
+      "https://docs.gnosis-safe.io/"
+    ],
+    "source_code": [
+      "https://github.com/safe-global/safe-token"
+    ]
+  },
+  "added": "2024-04-22T21:43:00.000Z",
+  "supply": {
+    "circulating": 798335432,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

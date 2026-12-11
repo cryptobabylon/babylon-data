@@ -1,0 +1,59 @@
+{
+  "id": 3945,
+  "symbol": "ONE",
+  "name": "Harmony",
+  "slug": "harmony",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "Harmony Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Harmony",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xff74317e948695297acb79cb2de06111f5cc16b3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.harmony.one/",
+      "https://t.me/harmony_announcements"
+    ],
+    "twitter": [
+      "https://twitter.com/harmonyprotocol"
+    ],
+    "message_board": [
+      "https://medium.com/harmony-one"
+    ],
+    "chat": [
+      "https://t.me/harmony_one",
+      "https://harmony.one/discord"
+    ],
+    "explorer": [
+      "https://explorer.harmony.one/#/",
+      "https://etherscan.io/token/0xff74317e948695297acb79cb2de06111f5cc16b3"
+    ],
+    "reddit": [
+      "https://reddit.com/r/harmony_one/"
+    ],
+    "technical_doc": [
+      "https://harmony.one/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/harmony-one"
+    ]
+  },
+  "added": "2019-06-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 16944186902.879242,
+    "total": 26271000000
+  }
+}

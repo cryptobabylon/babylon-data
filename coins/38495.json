@@ -1,0 +1,60 @@
+{
+  "id": 38495,
+  "symbol": "MIRA",
+  "name": "Mira",
+  "slug": "mira-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7839Fbfd09DaE4d0F15BfB36b8f16f7898FBE684"
+    },
+    {
+      "chain": "Base",
+      "address": "0x7AaFD31a321d3627b30A8e2171264B56852187fe"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://mira.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/miranetwork"
+    ],
+    "message_board": [
+      "https://mira.network/writing"
+    ],
+    "chat": [
+      "https://discord.com/invite/mira-network"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x7839Fbfd09DaE4d0F15BfB36b8f16f7898FBE684",
+      "https://explorer.mira.network/",
+      "https://basescan.org/token/0x7AaFD31a321d3627b30A8e2171264B56852187fe"
+    ],
+    "technical_doc": [
+      "https://mira.network/research/mira-whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/aroha-labs"
+    ],
+    "announcement": [
+      "https://x.com/binance/status/1971157525748969513"
+    ]
+  },
+  "added": "2025-09-23T22:44:54.000Z",
+  "supply": {
+    "circulating": 381687803.67,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

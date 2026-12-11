@@ -1,0 +1,59 @@
+{
+  "id": 36861,
+  "symbol": "NEWT",
+  "name": "Newton Protocol",
+  "slug": "newton-protocol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xD0eC028a3D21533Fdd200838F39c85B03679285D"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xb8a677e6d805c8d743e6f14c8bc9c19305b5defc"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://newton.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/newton_xyz"
+    ],
+    "message_board": [
+      "https://blog.newton.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/magicnewton"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xD0eC028a3D21533Fdd200838F39c85B03679285D",
+      "https://bscscan.com/address/0xb8a677e6d805c8d743e6f14c8bc9c19305b5defc"
+    ],
+    "technical_doc": [
+      "https://newton.xyz/whitepaper"
+    ],
+    "source_code": [
+      "https://www.github.com"
+    ],
+    "announcement": [
+      "https://x.com/newton_xyz"
+    ]
+  },
+  "added": "2025-06-19T01:54:19.000Z",
+  "supply": {
+    "circulating": 353159142.5661904,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

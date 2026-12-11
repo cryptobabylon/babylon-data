@@ -1,0 +1,61 @@
+{
+  "id": 38175,
+  "symbol": "TAKE",
+  "name": "OVERTAKE",
+  "slug": "overtake",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace",
+      "Gaming",
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xE747E54783Ba3F77a8E5251a3cBA19EBe9C0E197"
+    },
+    {
+      "chain": "Sui Network",
+      "address": "0x76a49ebaf991fa2d4cb6a352af14425d453fe2ba6802b5ed2361b227150b6689::take::TAKE"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://overtake.world/"
+    ],
+    "twitter": [
+      "https://twitter.com/overtake_world"
+    ],
+    "message_board": [
+      "https://overtake-world.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/eNN34CHqyX"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xE747E54783Ba3F77a8E5251a3cBA19EBe9C0E197",
+      "https://suiscan.xyz/mainnet/coin/0x76a49ebaf991fa2d4cb6a352af14425d453fe2ba6802b5ed2361b227150b6689::take::TAKE/txs"
+    ],
+    "technical_doc": [
+      "https://overtake.gitbook.io/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/ottm-labs/take-token-repo"
+    ],
+    "announcement": [
+      "https://x.com/overtake_world"
+    ]
+  },
+  "added": "2025-08-24T12:53:21.000Z",
+  "supply": {
+    "circulating": 411559028,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

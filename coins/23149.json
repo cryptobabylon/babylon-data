@@ -1,0 +1,66 @@
+{
+  "id": 23149,
+  "symbol": "SEI",
+  "name": "Sei",
+  "slug": "sei",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Sei Ecosystem"
+    ],
+    "algorithm": [
+      "Parallelized EVM"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/71F11BC0AF8E526B80E44172EBA9D3F0A8E03950BB882325435691EBC9450B1D"
+    },
+    {
+      "chain": "Sei Network",
+      "address": "usei"
+    },
+    {
+      "chain": "Sei v2",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sei.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/SeiNetwork"
+    ],
+    "message_board": [
+      "https://medium.com/@seinetwork",
+      "https://blog.sei.io/"
+    ],
+    "chat": [
+      "https://t.me/seinetwork",
+      "https://discord.com/invite/sei"
+    ],
+    "explorer": [
+      "https://seiscan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Sei_Network"
+    ],
+    "technical_doc": [
+      "https://github.com/sei-protocol/sei-chain/blob/main/whitepaper/Sei_Giga.pdf"
+    ],
+    "source_code": [
+      "https://github.com/sei-protocol"
+    ],
+    "announcement": [
+      "https://blog.sei.io/announcements/"
+    ]
+  },
+  "added": "2023-08-14T07:35:00.000Z",
+  "supply": {
+    "circulating": 7819583333,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

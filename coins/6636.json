@@ -1,0 +1,96 @@
+{
+  "id": 6636,
+  "symbol": "DOT",
+  "name": "Polkadot",
+  "slug": "polkadot-new",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Polkadot Ecosystem",
+      "HECO Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Osmosis Ecosystem",
+      "Base Ecosystem",
+      "Gnosis Chain Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402"
+    },
+    {
+      "chain": "HECO",
+      "address": "0xa2c49cee16a5e5bdefde931107dc1fae9f7773e3"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/3FF92D26B407FD61AE95D975712A7C319CDE28DE4D80BDC9978D935932B991D7"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8"
+    },
+    {
+      "chain": "Base",
+      "address": "0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://polkadot.com",
+      "https://wiki.polkadot.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/Polkadot"
+    ],
+    "message_board": [
+      "https://forum.polkadot.network/",
+      "https://medium.com/polkadot-network"
+    ],
+    "chat": [
+      "https://polkadot-discord.w3f.tools/",
+      "https://t.me/PolkadotOfficial",
+      "https://support.polkadot.network/"
+    ],
+    "explorer": [
+      "https://polkadot.subscan.io/",
+      "https://polkadot.statescan.io/",
+      "https://3xpl.com/polkadot",
+      "https://blockchair.com/polkadot"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Polkadot"
+    ],
+    "technical_doc": [
+      "https://polkadot.com/papers/Polkadot-whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/paritytech/polkadot-sdk"
+    ]
+  },
+  "added": "2020-08-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 1716266396.0829136,
+    "total": 1716266396.0829136,
+    "max": 2100000000
+  }
+}

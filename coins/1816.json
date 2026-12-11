@@ -1,0 +1,53 @@
+{
+  "id": 1816,
+  "symbol": "CVC",
+  "name": "Civic",
+  "slug": "civic",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "Identity",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x41e5560054824ea6b0732e656e3ad64e20e94e45"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.civic.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/civickey"
+    ],
+    "chat": [
+      "https://discord.gg/MWmhXauJw8"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x41e5560054824ea6b0732e656e3ad64e20e94e45",
+      "https://etherscan.io/token/civic"
+    ],
+    "reddit": [
+      "https://reddit.com/r/civicplatform"
+    ],
+    "technical_doc": [
+      "https://www.allcryptowhitepapers.com/civic-whitepaper/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=1942882.0"
+    ]
+  },
+  "added": "2017-07-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000
+  }
+}

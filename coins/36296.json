@@ -1,0 +1,54 @@
+{
+  "id": 36296,
+  "symbol": "BANK",
+  "name": "Lorenzo Protocol",
+  "slug": "lorenzo-protocol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Asset Management"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3AeE7602b612de36088F3ffEd8c8f10E86EbF2bF"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.lorenzo-protocol.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/LorenzoProtocol"
+    ],
+    "message_board": [
+      "https://medium.com/@lorenzoprotocol"
+    ],
+    "chat": [
+      "https://discord.com/invite/lorenzoprotocol"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x3AeE7602b612de36088F3ffEd8c8f10E86EbF2bF"
+    ],
+    "technical_doc": [
+      "https://docs.lorenzo-protocol.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/Lorenzo-Protocol/TGE-Token-Bank-Contract"
+    ],
+    "announcement": [
+      "https://x.com/LorenzoProtocol"
+    ]
+  },
+  "added": "2025-04-18T02:14:26.000Z",
+  "supply": {
+    "circulating": 775979167.000438,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

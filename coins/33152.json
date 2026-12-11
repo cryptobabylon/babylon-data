@@ -1,0 +1,69 @@
+{
+  "id": 33152,
+  "symbol": "WCT",
+  "name": "WalletConnect Token",
+  "slug": "walletconnect-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xeF4461891DfB3AC8572cCf7C794664A8DD927945"
+    },
+    {
+      "chain": "Solana",
+      "address": "WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xeF4461891DfB3AC8572cCf7C794664A8DD927945"
+    },
+    {
+      "chain": "Base",
+      "address": "0xeF4461891DfB3AC8572cCf7C794664A8DD927945"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://walletconnect.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/WalletConnect"
+    ],
+    "message_board": [
+      "https://walletconnect.network/blog"
+    ],
+    "chat": [
+      "https://t.me/walletconnect",
+      "https://linkedin.com/company/walletconnect-network",
+      "https://www.youtube.com/@walletconnectofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xeF4461891DfB3AC8572cCf7C794664A8DD927945",
+      "https://solscan.io/token/WCTk5xWdn5SYg56twGj32sUF3W4WFQ48ogezLBuYTBY",
+      "https://basescan.org/token/0xef4461891dfb3ac8572ccf7c794664a8dd927945"
+    ],
+    "technical_doc": [
+      "https://whitepaper.walletconnect.network/"
+    ],
+    "source_code": [
+      "https://github.com/WalletConnect"
+    ],
+    "announcement": [
+      "https://governance.walletconnect.network/"
+    ]
+  },
+  "added": "2024-09-24T15:24:51.000Z",
+  "supply": {
+    "circulating": 505706996,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

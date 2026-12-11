@@ -1,0 +1,69 @@
+{
+  "id": 14588,
+  "symbol": "PEAQ",
+  "name": "peaq",
+  "slug": "peaq",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1eef208926667594e5136e89d0e9dd6907959197"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8b9Ee39195eA99d6ddD68030F44131116bc218F6"
+    },
+    {
+      "chain": "Solana",
+      "address": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b"
+    },
+    {
+      "chain": "Base",
+      "address": "0x9B56B112BbD6343a8961a093315A9A60b8cB1F36"
+    },
+    {
+      "chain": "peaq",
+      "address": "0x0000000000000000000000000000000000000809"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.peaq.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/peaq"
+    ],
+    "message_board": [
+      "https://www.peaq.xyz/community/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/peaqnetwork",
+      "https://t.me/peaqnetwork",
+      "https://t.me/peaqcommunity"
+    ],
+    "explorer": [
+      "https://peaq.subscan.io/",
+      "https://bscscan.com/token/0x8b9Ee39195eA99d6ddD68030F44131116bc218F6"
+    ],
+    "technical_doc": [
+      "https://www.peaq.xyz/purple-paper"
+    ],
+    "source_code": [
+      "https://github.com/peaqnetwork/"
+    ],
+    "announcement": [
+      "https://www.peaq.xyz/community/blog"
+    ]
+  },
+  "added": "2024-11-12T09:00:00.000Z",
+  "supply": {
+    "circulating": 2647244303.139851,
+    "total": 4473161582.043067,
+    "max": 5667620228.64
+  }
+}

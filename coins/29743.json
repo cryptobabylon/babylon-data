@@ -1,0 +1,53 @@
+{
+  "id": 29743,
+  "symbol": "BRETT",
+  "name": "Brett (Based)",
+  "slug": "based-brett",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x532f27101965dd16442e59d40670faf5ebb142e4"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa7440029eca41deabd8775ef1d6086b37d4df8d6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.basedbrett.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/BasedBrett"
+    ],
+    "chat": [
+      "https://t.me/basedbrett"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x532f27101965dd16442e59d40670faf5ebb142e4",
+      "https://bscscan.com/token/0xa7440029eca41deabd8775ef1d6086b37d4df8d6"
+    ],
+    "technical_doc": [
+      "https://www.basedbrett.com/#about"
+    ],
+    "announcement": [
+      "https://t.me/basedbrett"
+    ]
+  },
+  "added": "2024-03-11T07:58:23.000Z",
+  "supply": {
+    "circulating": 9909536464.348883,
+    "total": 9909536464.348883,
+    "max": 9999997544.723145
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 39682,
+  "symbol": "PROS",
+  "name": "Pharos",
+  "slug": "pharos",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x8B7DdE054BE9D180c1Be7FaE0874697374A49832"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.pharos.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/pharos_network"
+    ],
+    "message_board": [
+      "https://www.pharos.xyz/resources"
+    ],
+    "chat": [
+      "https://t.me/PharosNetworkOfficial"
+    ],
+    "explorer": [
+      "https://www.pharosscan.xyz/"
+    ],
+    "technical_doc": [
+      "https://docs.pharos.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/PharosNetwork"
+    ],
+    "announcement": [
+      "https://www.pharos.xyz/resources"
+    ]
+  },
+  "added": "2026-04-23T20:59:03.000Z",
+  "supply": {
+    "circulating": 135600000,
+    "total": 1000000000
+  }
+}

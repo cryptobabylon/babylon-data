@@ -1,0 +1,66 @@
+{
+  "id": 8766,
+  "symbol": "ALICE",
+  "name": "MyNeighborAlice",
+  "slug": "myneighboralice",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Entertainment"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Chromia Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xAC51066d7bEC65Dc4589368da368b212745d63E8"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xac51066d7bec65dc4589368da368b212745d63e8"
+    },
+    {
+      "chain": "Solana",
+      "address": "9ARQsBfAn65q522cEqSJuse3cLhA31jgWDBGQHeiq7Mg"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.myneighboralice.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/MyNeighborAlice"
+    ],
+    "message_board": [
+      "https://myneighboralice.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/MyNeighborAlice",
+      "https://discord.com/invite/myneighboralice"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xAC51066d7bEC65Dc4589368da368b212745d63E8",
+      "https://solscan.io/token/9ARQsBfAn65q522cEqSJuse3cLhA31jgWDBGQHeiq7Mg",
+      "https://ethplorer.io/address/0xAC51066d7bEC65Dc4589368da368b212745d63E8",
+      "https://bscscan.com/token/0xac51066d7bec65dc4589368da368b212745d63e8"
+    ],
+    "reddit": [
+      "https://reddit.com/r/MyNeighborAlice"
+    ],
+    "technical_doc": [
+      "https://whitepaper.myneighboralice.com/"
+    ]
+  },
+  "added": "2021-03-10T00:00:00.000Z",
+  "supply": {
+    "circulating": 99944644.633885,
+    "total": 99944644.633885,
+    "max": 99944644.633885
+  }
+}

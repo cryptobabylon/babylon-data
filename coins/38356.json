@@ -1,0 +1,44 @@
+{
+  "id": 38356,
+  "symbol": "FOGO",
+  "name": "Fogo",
+  "slug": "fogo",
+  "category": "coin",
+  "urls": {
+    "website": [
+      "https://www.fogo.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/FogoChain"
+    ],
+    "message_board": [
+      "https://www.fogo.io/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/FogoChain"
+    ],
+    "facebook": [
+      "https://www.facebook.com/FogoChain"
+    ],
+    "explorer": [
+      "https://explorer.fogo.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/FogoChain"
+    ],
+    "technical_doc": [
+      "https://www.fogo.io/#whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/fogo-foundation"
+    ],
+    "announcement": [
+      "https://www.theblock.co/post/336886/fogo-chain-funding-token-valuation-cobie-echo"
+    ]
+  },
+  "added": "2026-01-15T12:14:00.000Z",
+  "supply": {
+    "circulating": 5519978036.624244,
+    "total": 9872394705.295477
+  }
+}

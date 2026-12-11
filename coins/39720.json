@@ -1,0 +1,48 @@
+{
+  "id": 39720,
+  "symbol": "EDGE",
+  "name": "edgeX",
+  "slug": "edgex",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xB0076DE78Dc50581770BBa1D211dDc0aD4F2a241"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x70f2eadf1ca1969ff42b0c78e9da519e8937cbaf"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.edgex.exchange/en-US"
+    ],
+    "twitter": [
+      "https://twitter.com/edgeX_exchange"
+    ],
+    "chat": [
+      "https://discord.com/invite/edgex",
+      "https://t.me/edgeX_exchange"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xB0076DE78Dc50581770BBa1D211dDc0aD4F2a241",
+      "http://bscscan.com/token/0x70f2eadf1ca1969ff42b0c78e9da519e8937cbaf"
+    ],
+    "technical_doc": [
+      "https://static.edgex.exchange/whitepaper.pdf"
+    ]
+  },
+  "added": "2026-03-19T13:39:28.000Z",
+  "supply": {
+    "circulating": 350000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

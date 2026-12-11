@@ -1,0 +1,40 @@
+{
+  "id": 28541,
+  "symbol": "JTO",
+  "name": "Jito",
+  "slug": "jito",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.jito.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/jito"
+    ],
+    "message_board": [
+      "https://www.jito.network/blog/announcing-jto-the-jito-governance-token/"
+    ],
+    "chat": [
+      "https://t.me/+csIgnEQMCHhiYjVh"
+    ],
+    "explorer": [
+      "https://solscan.io/token/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+    ]
+  },
+  "added": "2023-12-07T16:04:41.000Z",
+  "supply": {
+    "circulating": 552304350.9,
+    "total": 985840276.5859053
+  }
+}

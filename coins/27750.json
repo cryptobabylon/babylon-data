@@ -1,0 +1,56 @@
+{
+  "id": 27750,
+  "symbol": "TOSHI",
+  "name": "Toshi",
+  "slug": "toshithecat",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6a2608Dabe09bc1128EEC7275B92DFB939D5Db3f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.toshithecat.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Toshi"
+    ],
+    "message_board": [
+      "https://medium.com/@ToshiBase"
+    ],
+    "chat": [
+      "https://t.me/toshibase"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x6a2608Dabe09bc1128EEC7275B92DFB939D5Db3f",
+      "https://basescan.org/token/0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4"
+    ],
+    "reddit": [
+      "https://reddit.com/r/toshicoin/"
+    ],
+    "announcement": [
+      "https://x.com/Toshi"
+    ]
+  },
+  "added": "2023-08-04T09:39:48.000Z",
+  "supply": {
+    "circulating": 420655644868.1734,
+    "total": 420689980957.16724,
+    "max": 420690000000
+  }
+}

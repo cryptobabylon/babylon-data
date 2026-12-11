@@ -1,0 +1,47 @@
+{
+  "id": 38127,
+  "symbol": "AKE",
+  "name": "AKEDO",
+  "slug": "akedo",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Content Creation",
+      "Gaming",
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2c3a8Ee94dDD97244a93Bc48298f97d2C412F7Db"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://learn.akedo.fun"
+    ],
+    "twitter": [
+      "https://twitter.com/akedofun"
+    ],
+    "chat": [
+      "https://t.me/akedoglobal"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x2c3a8Ee94dDD97244a93Bc48298f97d2C412F7Db"
+    ],
+    "technical_doc": [
+      "https://akedo-1.gitbook.io/akedo-whitepaper"
+    ]
+  },
+  "added": "2025-08-19T07:34:00.000Z",
+  "supply": {
+    "circulating": 22796250000,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

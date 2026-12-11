@@ -1,0 +1,41 @@
+{
+  "id": 28752,
+  "symbol": "WIF",
+  "name": "dogwifhat",
+  "slug": "dogwifhat",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dogwifhat.us/"
+    ],
+    "twitter": [
+      "https://twitter.com/dogwifcoin"
+    ],
+    "chat": [
+      "https://t.me/dogwifcoin"
+    ],
+    "explorer": [
+      "https://solscan.io/token/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+    ]
+  },
+  "added": "2023-12-19T09:08:50.000Z",
+  "supply": {
+    "circulating": 998836223.436312,
+    "total": 998836223.436312,
+    "max": 998840592.989347
+  }
+}

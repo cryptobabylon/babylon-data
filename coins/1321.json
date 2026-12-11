@@ -1,0 +1,67 @@
+{
+  "id": 1321,
+  "symbol": "ETC",
+  "name": "Ethereum Classic",
+  "slug": "ethereum-classic",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "Ethash"
+    ],
+    "platform": [
+      "Ethereum Classic Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3d6545b08693dae087e957cb1180ee38b9e3c25e"
+    },
+    {
+      "chain": "Ethereum Classic",
+      "address": "0x1953cab0E5bFa6D4a9BaD6E05fD46C1CC6527a5a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ethereumclassic.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/eth_classic"
+    ],
+    "message_board": [
+      "https://ethereumclassic.org/news"
+    ],
+    "chat": [
+      "https://twitter.com/etc_network",
+      "https://ethereumclassic.org/discord",
+      "https://telegram.me/ethclassic",
+      "https://t.me/ETCnetwork"
+    ],
+    "explorer": [
+      "https://etc.blockscout.com",
+      "https://etc.tokenview.io/",
+      "https://blockchair.com/ethereum-classic",
+      "https://www.okx.com/web3/explorer/etc"
+    ],
+    "reddit": [
+      "https://reddit.com/r/EthereumClassic"
+    ],
+    "technical_doc": [
+      "https://ethereumclassic.org/knowledge/foundation"
+    ],
+    "source_code": [
+      "https://github.com/ethereumclassic/ethereumclassic.github.io"
+    ],
+    "announcement": [
+      "https://ethereumclassic.org/blog/2016-08-13-declaration-of-independence"
+    ]
+  },
+  "added": "2016-07-24T00:00:00.000Z",
+  "supply": {
+    "circulating": 159298224.75949153,
+    "total": 210700000,
+    "max": 210700000
+  }
+}

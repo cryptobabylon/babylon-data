@@ -1,0 +1,63 @@
+{
+  "id": 11857,
+  "symbol": "GMX",
+  "name": "GMX",
+  "slug": "gmx",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a"
+    },
+    {
+      "chain": "Solana",
+      "address": "9wX6Qz1Y5YQe71dfnFYFfZYXZhKqjYKQwdqfrRkmYUSX"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x62edc0692BD897D2295872a9FFCac5425011c661"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gmx.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/GMX_IO"
+    ],
+    "message_board": [
+      "https://gmxio.substack.com/"
+    ],
+    "chat": [
+      "https://t.me/+ddSaSkmqzANkNThl",
+      "https://discord.com/invite/H5PeQru3Aa"
+    ],
+    "explorer": [
+      "https://snowscan.xyz/token/0x62edc0692BD897D2295872a9FFCac5425011c661",
+      "https://arbiscan.io/token/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+      "https://snowtrace.io/token/0x62edc0692BD897D2295872a9FFCac5425011c661"
+    ],
+    "technical_doc": [
+      "https://docs.gmx.io/"
+    ],
+    "source_code": [
+      "https://github.com/gmx-io/"
+    ],
+    "announcement": [
+      "https://t.me/GMX_Announcements"
+    ]
+  },
+  "added": "2021-09-13T12:11:50.000Z",
+  "supply": {
+    "circulating": 10753454.32468522,
+    "total": 10753454.32468522,
+    "max": 13250000
+  }
+}

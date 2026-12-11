@@ -1,0 +1,47 @@
+{
+  "id": 38353,
+  "symbol": "MET",
+  "name": "Meteora",
+  "slug": "meteora",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.meteora.ag/"
+    ],
+    "twitter": [
+      "https://twitter.com/MeteoraAG"
+    ],
+    "message_board": [
+      "https://proposals.meteora.ag/"
+    ],
+    "chat": [
+      "https://discord.com/meteora"
+    ],
+    "technical_doc": [
+      "https://docs.meteora.ag/"
+    ],
+    "source_code": [
+      "https://github.com/MeteoraAg"
+    ],
+    "announcement": [
+      "https://x.com/MeteoraAG"
+    ]
+  },
+  "added": "2025-09-10T23:40:19.000Z",
+  "supply": {
+    "circulating": 571717886.928246,
+    "total": 997722799.402959,
+    "max": 1000000000
+  }
+}

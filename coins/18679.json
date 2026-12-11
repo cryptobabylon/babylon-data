@@ -1,0 +1,60 @@
+{
+  "id": 18679,
+  "symbol": "XCN",
+  "name": "Onyxcoin",
+  "slug": "onyxcoin",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xA2cd3D43c775978A96BdBf12d733D5A1ED94fb18"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7324c7C0d95CEBC73eEa7E85CbAac0dBdf88a05b"
+    },
+    {
+      "chain": "Base",
+      "address": "0x9c632e6aaa3ea73f91554f8a3cb2ed2f29605e0c"
+    },
+    {
+      "chain": "Onyx",
+      "address": "0x1a0Da75ADf091a69E7285e596bB27218D77E17a9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://onyx.org"
+    ],
+    "twitter": [
+      "https://twitter.com/Onyx"
+    ],
+    "message_board": [
+      "https://blog.onyx.org/"
+    ],
+    "chat": [
+      "https://t.me/Onyx"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xA2cd3D43c775978A96BdBf12d733D5A1ED94fb18",
+      "https://bscscan.com/token/0x7324c7c0d95cebc73eea7e85cbaac0dbdf88a05b",
+      "https://basescan.org/token/0x9c632e6aaa3ea73f91554f8a3cb2ed2f29605e0c",
+      "https://explorer.onyx.org"
+    ],
+    "technical_doc": [
+      "https://onyx.org/Whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Onyx-Protocol"
+    ],
+    "announcement": [
+      "https://t.me/OnyxAnnouncements"
+    ]
+  },
+  "added": "2022-03-09T16:10:43.000Z",
+  "supply": {
+    "circulating": 40601184917.49423,
+    "total": 53402422627.32442,
+    "max": 68892071756.90897
+  }
+}

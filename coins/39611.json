@@ -1,0 +1,53 @@
+{
+  "id": 39611,
+  "symbol": "MANTRA",
+  "name": "MANTRA",
+  "slug": "mantra-new",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Mantra Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Mantra",
+      "address": "aMANTRA"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.mantrachain.io"
+    ],
+    "twitter": [
+      "https://twitter.com/MANTRA_Chain"
+    ],
+    "message_board": [
+      "https://mantrachain.io/resources/announcements/mantra-chain-coin-upgrade-timeline-and-key-details",
+      "https://mantrachain.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/MANTRA_Chain"
+    ],
+    "explorer": [
+      "https://blockscout.mantrascan.io",
+      "https://mantrascan.io/mainnet"
+    ],
+    "technical_doc": [
+      "https://docs.mantrachain.io/"
+    ],
+    "source_code": [
+      "https://github.com/mantra-chain"
+    ],
+    "announcement": [
+      "https://t.me/mantrachainnews"
+    ]
+  },
+  "added": "2020-08-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 6962157369.770599,
+    "total": 8476578384.023645,
+    "max": 10000000000
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 22974,
+  "symbol": "TAO",
+  "name": "Bittensor",
+  "slug": "bittensor",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Bittensor",
+      "address": "0"
+    },
+    {
+      "chain": "Solana",
+      "address": "taoC6xyv2v8tDLcev4uaGUgV4vdQsWJrGft2kcBRrBY"
+    },
+    {
+      "chain": "Base",
+      "address": "0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bittensor.com",
+      "https://docs.bittensor.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/opentensor"
+    ],
+    "message_board": [
+      "https://bittensor.medium.com/"
+    ],
+    "chat": [
+      "https://discord.gg/bittensor",
+      "https://t.me/bittensor"
+    ],
+    "explorer": [
+      "https://taostats.io/",
+      "https://explorer.bittensor.ai/",
+      "https://bittensor.ai/chain",
+      "https://basescan.org/token/0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67",
+      "https://solscan.io/token/taoC6xyv2v8tDLcev4uaGUgV4vdQsWJrGft2kcBRrBY"
+    ],
+    "technical_doc": [
+      "https://drive.google.com/file/d/1VnsobL6lIAAqcA1_Tbm8AYIQscfJV4KU/view?usp=sharing"
+    ],
+    "source_code": [
+      "https://github.com/opentensor/BitTensor"
+    ]
+  },
+  "added": "2023-03-06T05:20:00.000Z",
+  "supply": {
+    "circulating": 11733179.3840441,
+    "total": 21000000,
+    "max": 21000000
+  }
+}

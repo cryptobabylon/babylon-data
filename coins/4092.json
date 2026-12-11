@@ -1,0 +1,70 @@
+{
+  "id": 4092,
+  "symbol": "DUSK",
+  "name": "Dusk",
+  "slug": "dusk",
+  "category": "token",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Marketplace",
+      "Enterprise Solutions"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x940a2db1b7008b6c776d4faaca729d6d4a4aa551"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xb2bd0749dbe21f623d9baba856d3b0f0e1bfec9c"
+    },
+    {
+      "chain": "BNB Beacon Chain (BEP2)",
+      "address": "DUSK-45E"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.dusk.network"
+    ],
+    "twitter": [
+      "https://twitter.com/DuskFoundation"
+    ],
+    "message_board": [
+      "https://dusk.network/pages/all-posts"
+    ],
+    "chat": [
+      "https://t.me/DuskNetwork",
+      "https://discord.gg/dusk-official"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x940a2db1b7008b6c776d4faaca729d6d4a4aa551",
+      "https://explorer.binance.org/asset/DUSK-45E",
+      "https://bscscan.com/token/0xb2bd0749dbe21f623d9baba856d3b0f0e1bfec9c",
+      "https://apps.dusk.network/explorer/",
+      "https://duskscan.net/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/dusknetwork"
+    ],
+    "technical_doc": [
+      "https://dusk-cms.ams3.digitaloceanspaces.com/Dusk_Whitepaper_2024_4db72f92a1.pdf"
+    ],
+    "source_code": [
+      "https://github.com/dusk-network"
+    ],
+    "announcement": [
+      "http://dusk.network/news"
+    ]
+  },
+  "added": "2019-07-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 619074046.7212075,
+    "total": 619074026.8645358,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1732,
+  "symbol": "NMR",
+  "name": "Numeraire",
+  "slug": "numeraire",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Asset Management",
+      "AI & Big Data",
+      "Payments",
+      "Research"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://numer.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/numerai"
+    ],
+    "message_board": [
+      "https://forum.numer.ai/"
+    ],
+    "chat": [
+      "https://t.me/NMR_Official"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x1776e1F26f98b1A5dF9cD347953a26dd3Cb46671",
+      "https://ethplorer.io/address/0x1776e1f26f98b1a5df9cd347953a26dd3cb46671"
+    ],
+    "reddit": [
+      "https://reddit.com/r/numerai"
+    ],
+    "technical_doc": [
+      "https://numer.ai/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/numerai"
+    ]
+  },
+  "added": "2017-06-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 7700886.5972871,
+    "total": 10596175.09959295,
+    "max": 11000000
+  }
+}

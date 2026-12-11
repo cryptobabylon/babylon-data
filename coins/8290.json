@@ -1,0 +1,63 @@
+{
+  "id": 8290,
+  "symbol": "SUPER",
+  "name": "SuperVerse",
+  "slug": "superverse",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Injective Ecosystem",
+      "Base Ecosystem",
+      "Soneium Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xa1428174f516f527fafdd146b883bb4428682737"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x09fa58228bb791ea355c90da1e4783452b9bd8c3"
+    },
+    {
+      "chain": "Base",
+      "address": "0x391359ab0CCef572DcaC78F74E47D7C06Db0b982"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://superverse.co/"
+    ],
+    "twitter": [
+      "https://twitter.com/SuperVerse"
+    ],
+    "chat": [
+      "https://t.me/SuperVerseDAO",
+      "https://t.me/SuperVerseANN"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55",
+      "https://explorer-mainnet.maticvigil.com/tokens/0xa1428174f516f527fafdd146b883bb4428682737/token-holders"
+    ],
+    "technical_doc": [
+      "https://docs.superverse.co/"
+    ]
+  },
+  "added": "2021-01-20T00:00:00.000Z",
+  "supply": {
+    "circulating": 656162626.4169173,
+    "total": 999998077.4169173,
+    "max": 999998077.417
+  }
+}

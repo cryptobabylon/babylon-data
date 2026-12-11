@@ -1,0 +1,60 @@
+{
+  "id": 29835,
+  "symbol": "IO",
+  "name": "io.net",
+  "slug": "io-net",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://io.net/"
+    ],
+    "twitter": [
+      "https://twitter.com/ionet"
+    ],
+    "message_board": [
+      "https://ionet.medium.com/"
+    ],
+    "chat": [
+      "https://discord.gg/ionetofficial",
+      "https://t.me/io_net"
+    ],
+    "explorer": [
+      "https://solscan.io/token/BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+      "https://explorer.io.net"
+    ],
+    "reddit": [
+      "https://reddit.com/r/io_net/"
+    ],
+    "technical_doc": [
+      "https://docs.io.net"
+    ],
+    "source_code": [
+      "https://github.com/ionet-official"
+    ],
+    "announcement": [
+      "https://io.net/"
+    ]
+  },
+  "added": "2024-06-06T04:47:03.000Z",
+  "supply": {
+    "circulating": 441987811.1378413,
+    "total": 796646358.5282906,
+    "max": 800000000
+  }
+}

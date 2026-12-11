@@ -1,0 +1,40 @@
+{
+  "id": 33120,
+  "symbol": "INIT",
+  "name": "Initia",
+  "slug": "initia",
+  "category": "token",
+  "urls": {
+    "website": [
+      "https://initia.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/initia"
+    ],
+    "message_board": [
+      "https://forum.initia.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/initia",
+      "https://medium.com/@initiafdn"
+    ],
+    "explorer": [
+      "https://scan.initia.xyz/"
+    ],
+    "technical_doc": [
+      "https://docs.initia.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/initia-labs/"
+    ],
+    "announcement": [
+      "https://x.com/initia"
+    ]
+  },
+  "added": "2025-04-17T09:02:11.000Z",
+  "supply": {
+    "circulating": 221603929.303541,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

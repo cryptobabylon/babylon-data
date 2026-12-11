@@ -1,0 +1,57 @@
+{
+  "id": 30140,
+  "symbol": "NES",
+  "name": "Nesa",
+  "slug": "nesa",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x097acf27503753e77bCA940277806156C5925B81"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x863F08A3d3B14fbD3D42fFD061D0e290F7dBC538"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://nesa.ai"
+    ],
+    "twitter": [
+      "https://twitter.com/nesaorg"
+    ],
+    "message_board": [
+      "https://nesa.ai/research",
+      "https://docs.nesa.ai/nesa"
+    ],
+    "chat": [
+      "https://discord.gg/nesa",
+      "https://nesa.ai/"
+    ],
+    "explorer": [
+      "https://explorer.nesa.ai/nesa_41443-1/dashboard",
+      "https://bscscan.com/token/0x097acf27503753e77bCA940277806156C5925B81",
+      "https://etherscan.io/token/0x863F08A3d3B14fbD3D42fFD061D0e290F7dBC538"
+    ],
+    "technical_doc": [
+      "https://nesa.ai/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/nesaorg/nesa"
+    ],
+    "announcement": [
+      "https://x.com/nesaorg"
+    ]
+  },
+  "added": "2024-03-27T07:03:10.000Z",
+  "supply": {
+    "circulating": 303982112.9642865,
+    "total": 1044980324.8376399
+  }
+}

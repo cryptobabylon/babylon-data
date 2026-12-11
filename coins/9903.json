@@ -1,0 +1,51 @@
+{
+  "id": 9903,
+  "symbol": "CVX",
+  "name": "Convex Finance",
+  "slug": "convex-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
+    },
+    {
+      "chain": "Solana",
+      "address": "BLvmrccP4g1B6SpiVvmQrLUDya1nZ4B2D1nm9jzKF7sz"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.convexfinance.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/convexfinance"
+    ],
+    "message_board": [
+      "https://convexfinance.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/convexEthChat",
+      "https://discord.com/invite/WHwgFwRG6h"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+      "https://solscan.io/token/BLvmrccP4g1B6SpiVvmQrLUDya1nZ4B2D1nm9jzKF7sz",
+      "https://www.oklink.com/eth/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
+    ],
+    "source_code": [
+      "https://github.com/convex-eth/platform"
+    ]
+  },
+  "added": "2021-05-18T00:00:00.000Z",
+  "supply": {
+    "circulating": 99985840.74222511,
+    "total": 100000000
+  }
+}

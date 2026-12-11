@@ -1,0 +1,67 @@
+{
+  "id": 21259,
+  "symbol": "ZETA",
+  "name": "ZetaChain",
+  "slug": "zetachain",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf091867ec603a6628ed83d274e835539d82e9cc8"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0000028a2eB8346cd5c0267856aB7594B7a55308"
+    },
+    {
+      "chain": "Zeta",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zetachain.com",
+      "https://docs.zetachain.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/zetachain"
+    ],
+    "message_board": [
+      "https://blog.zetachain.com/",
+      "https://www.zetachain.com/docs/"
+    ],
+    "chat": [
+      "https://discord.com/invite/zetachain",
+      "https://t.me/zetachainofficial"
+    ],
+    "explorer": [
+      "https://explorer.zetachain.com/",
+      "https://etherscan.io/token/0xf091867ec603a6628ed83d274e835539d82e9cc8",
+      "https://binplorer.com/address/0x0000028a2eB8346cd5c0267856aB7594B7a55308#",
+      "https://ethplorer.io/address/0xf091867ec603a6628ed83d274e835539d82e9cc8"
+    ],
+    "reddit": [
+      "https://reddit.com/r/zetablockchain"
+    ],
+    "technical_doc": [
+      "https://www.zetachain.com/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/zeta-chain"
+    ],
+    "announcement": [
+      "https://blog.zetachain.com/introducing-zetachain-85d71f289f78"
+    ]
+  },
+  "added": "2022-08-05T02:45:23.000Z",
+  "supply": {
+    "circulating": 1752989583,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

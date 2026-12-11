@@ -1,0 +1,85 @@
+{
+  "id": 3701,
+  "symbol": "RIF",
+  "name": "Rootstock Infrastructure Framework",
+  "slug": "rsk-infrastructure-framework",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Services",
+      "Filesharing",
+      "Payments",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem",
+      "Bitcoin Ecosystem",
+      "Base Ecosystem",
+      "RSK RBTC Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x01b603be3D545F096015741e6503440282BF45fb"
+    },
+    {
+      "chain": "Solana",
+      "address": "AAeENcfHbTExuTvs4q7r9Bjax98Dg6BGX3aMph4bTLdK"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xe5e851b01DD3Eda24FDe709a407dB44555B6d1E0"
+    },
+    {
+      "chain": "RSK RBTC",
+      "address": "0x2acc95758f8b5f583470ba265eb685a8f45fc9d5"
+    },
+    {
+      "chain": "Base",
+      "address": "0xe5e851b01DD3Eda24FDe709a407dB44555B6d1E0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://rif.technology/",
+      "https://rootstockcollective.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/RootstockInfra"
+    ],
+    "message_board": [
+      "https://rif.technology/content-hub/"
+    ],
+    "chat": [
+      "http://discord.gg/rootstock",
+      "https://t.me/rskofficialcommunity"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x01b603be3D545F096015741e6503440282BF45fb",
+      "https://solscan.io/token/AAeENcfHbTExuTvs4q7r9Bjax98Dg6BGX3aMph4bTLdK",
+      "https://basescan.org/address/0xe5e851b01DD3Eda24FDe709a407dB44555B6d1E0",
+      "https://rootstock.blockscout.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/rootstock/"
+    ],
+    "technical_doc": [
+      "https://rif.technology/static/add903ce229a6f45a606cd78b028cf9e/RIF-whitepaper-V2.pdf"
+    ],
+    "source_code": [
+      "https://github.com/riflabs"
+    ],
+    "announcement": [
+      "https://rif.technology/"
+    ]
+  },
+  "added": "2019-01-16T00:00:00.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

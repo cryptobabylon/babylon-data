@@ -1,0 +1,50 @@
+{
+  "id": 35749,
+  "symbol": "BROCCOLI",
+  "name": "CZ's Dog",
+  "slug": "broccoli-714",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6d5AD1592ed9D6D1dF9b93c793AB759573Ed6714"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.broccoli714.site/"
+    ],
+    "twitter": [
+      "https://twitter.com/broccoli714bnb"
+    ],
+    "chat": [
+      "https://t.me/BROCCOLI714_CTO"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x6d5ad1592ed9d6d1df9b93c793ab759573ed6714"
+    ],
+    "technical_doc": [
+      "https://www.broccoli.ngo/Broccoli%20Whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Broccoli-CTO/BroccoliNGO-Dapp"
+    ],
+    "announcement": [
+      "https://x.com/Broccoli_NGO/status/1982052101095354812"
+    ]
+  },
+  "added": "2025-02-14T05:04:11.000Z",
+  "supply": {
+    "circulating": 965967283.9136605,
+    "total": 965967283.9136605,
+    "max": 1000000000
+  }
+}

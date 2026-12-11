@@ -1,0 +1,38 @@
+{
+  "id": 38299,
+  "symbol": "AVNT",
+  "name": "Veranta",
+  "slug": "avantis",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x696F9436B67233384889472Cd7cD58A6fB5DF4f1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://veranta.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/verantaxyz"
+    ],
+    "chat": [
+      "https://discord.gg/veranta"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x696F9436B67233384889472Cd7cD58A6fB5DF4f1"
+    ]
+  },
+  "added": "2025-09-05T11:18:11.000Z",
+  "supply": {
+    "circulating": 399455083.6100361,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

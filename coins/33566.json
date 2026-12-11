@@ -1,0 +1,45 @@
+{
+  "id": 33566,
+  "symbol": "ACT",
+  "name": "Act I : The AI Prophecy",
+  "slug": "act-i-the-ai-prophecy",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://actsol.xyz",
+      "https://actswap.ai"
+    ],
+    "twitter": [
+      "https://twitter.com/ACTICOMMUNITY"
+    ],
+    "chat": [
+      "https://t.me/actportal"
+    ],
+    "explorer": [
+      "https://solscan.io/token/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump"
+    ],
+    "reddit": [
+      "https://reddit.com/r/ACT1"
+    ]
+  },
+  "added": "2024-10-22T14:22:27.000Z",
+  "supply": {
+    "circulating": 948222944.043515,
+    "total": 948222944.043515
+  }
+}

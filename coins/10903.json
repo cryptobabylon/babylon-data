@@ -1,0 +1,75 @@
+{
+  "id": 10903,
+  "symbol": "C98",
+  "name": "Coin98",
+  "slug": "coin98",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Celo Ecosystem",
+      "Injective Ecosystem",
+      "BNB Chain Ecosystem",
+      "Viction Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xaec945e04baf28b135fa7c640f624f8d90f1c3a6"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xae12c5930881c53715b369cec7606b70d8eb229f"
+    },
+    {
+      "chain": "Solana",
+      "address": "C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x77f56cf9365955486b12c4816992388ee8606f0e"
+    },
+    {
+      "chain": "Viction",
+      "address": "0x0Fd0288AAAE91eaF935e2eC14b23486f86516c8C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.coin98.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/coin98_wallet"
+    ],
+    "message_board": [
+      "https://blog.coin98.com/"
+    ],
+    "chat": [
+      "https://t.me/coin98_wallet",
+      "https://c98.link/discord"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xae12c5930881c53715b369cec7606b70d8eb229f",
+      "https://bscscan.com/token/0xaec945e04baf28b135fa7c640f624f8d90f1c3a6",
+      "https://solscan.io/token/C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
+      "https://explorer.solana.com/address/C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Coin98Community/"
+    ],
+    "technical_doc": [
+      "https://docs.coin98.com/"
+    ],
+    "source_code": [
+      "https://github.com/coin98"
+    ]
+  },
+  "added": "2021-07-15T00:00:00.000Z",
+  "supply": {
+    "circulating": 1002020406,
+    "total": 1000000000
+  }
+}

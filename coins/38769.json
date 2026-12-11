@@ -1,0 +1,71 @@
+{
+  "id": 38769,
+  "symbol": "KAT",
+  "name": "Katana",
+  "slug": "katana-network",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8F051Ca72a3440d83B18E71C3E59676203aB8f91"
+    },
+    {
+      "chain": "Base",
+      "address": "0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da"
+    },
+    {
+      "chain": "Katana",
+      "address": "0x7f1f4b4b29f5058fa32cc7a97141b8d7e5abdc2d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8104B8868Ef383e90269e999864C428192743505"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://katana.network",
+      "https://app.katana.network"
+    ],
+    "twitter": [
+      "https://twitter.com/katana"
+    ],
+    "message_board": [
+      "https://katana.network/blog"
+    ],
+    "chat": [
+      "https://discord.gg/katananetwork"
+    ],
+    "explorer": [
+      "https://katanascan.com/token/0x7f1f4b4b29f5058fa32cc7a97141b8d7e5abdc2d",
+      "https://bscscan.com/token/0x8104B8868Ef383e90269e999864C428192743505",
+      "https://basescan.org/token/0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da",
+      "https://etherscan.io/token/0x8F051Ca72a3440d83B18E71C3E59676203aB8f91"
+    ],
+    "reddit": [
+      "https://reddit.com/r/katana"
+    ],
+    "technical_doc": [
+      "https://docs.katana.network/"
+    ],
+    "source_code": [
+      "https://github.com/katana-network/kat-token"
+    ],
+    "announcement": [
+      "https://katana.network/blog/katana-mainnet-is-live-with-1-billion-kat-available-to-users-as-incentives-to-bootstrap-the-chain"
+    ]
+  },
+  "added": "2026-03-18T11:00:00.000Z",
+  "supply": {
+    "circulating": 3439909864,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

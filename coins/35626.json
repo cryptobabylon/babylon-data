@@ -1,0 +1,58 @@
+{
+  "id": 35626,
+  "symbol": "DATA",
+  "name": "Data Network",
+  "slug": "data-network",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Story Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xA37EDed373c5cdF88644db7C6b89f222e756aFB2"
+    },
+    {
+      "chain": "Story",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://datafdn.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/datafdn"
+    ],
+    "message_board": [
+      "https://www.datafnd.org/blog"
+    ],
+    "chat": [
+      "https://discord.gg/datafdn",
+      "http://t.me/DataFDN"
+    ],
+    "explorer": [
+      "http://datanetscan.io/",
+      "https://bscscan.com/address/0xA37EDed373c5cdF88644db7C6b89f222e756aFB2"
+    ],
+    "technical_doc": [
+      "https://docs.datafdn.org"
+    ],
+    "source_code": [
+      "https://github.com/piplabs/data-network"
+    ],
+    "announcement": [
+      "https://www.datafnd.org/blog"
+    ]
+  },
+  "added": "2025-02-06T07:02:40.000Z",
+  "supply": {
+    "circulating": 362477622,
+    "total": 1036004709
+  }
+}

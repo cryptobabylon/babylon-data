@@ -1,0 +1,45 @@
+{
+  "id": 8425,
+  "symbol": "JASMY",
+  "name": "JasmyCoin",
+  "slug": "jasmy",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "IoT"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7420B4b9a0110cdC71fB720908340C03F9Bc03EC"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.jasmy.co.jp/en_company.html"
+    ],
+    "twitter": [
+      "https://twitter.com/JasmyMGT"
+    ],
+    "chat": [
+      "https://t.me/jasmyofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7420B4b9a0110cdC71fB720908340C03F9Bc03EC",
+      "https://www.oklink.com/eth/token/0x7420B4b9a0110cdC71fB720908340C03F9Bc03EC"
+    ],
+    "technical_doc": [
+      "https://www.jasmy.co.jp/images/whitepaper.pdf"
+    ]
+  },
+  "added": "2021-02-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 49444999677.16958,
+    "total": 50000000000,
+    "max": 50000000000
+  }
+}

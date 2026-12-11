@@ -1,0 +1,53 @@
+{
+  "id": 28932,
+  "symbol": "DYM",
+  "name": "Dymension",
+  "slug": "dymension",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Osmosis Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/9A76CDF0CBCEF37923F32518FA15E5DC92B9F56128292BC4D63C4AEA76CBB110"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dymension.xyz/",
+      "https://portal.dymension.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/dymension"
+    ],
+    "message_board": [
+      "https://forum.dymension.xyz"
+    ],
+    "chat": [
+      "https://t.me/dymension",
+      "https://discord.com/invite/dymension"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/osmosis/assets/ibc/9A76CDF0CBCEF37923F32518FA15E5DC92B9F56128292BC4D63C4AEA76CBB110",
+      "https://dym.fyi"
+    ],
+    "technical_doc": [
+      "https://litepaper.dymension.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/dymensionxyz"
+    ],
+    "announcement": [
+      "https://medium.com/@dymension"
+    ]
+  },
+  "added": "2024-02-06T10:00:00.000Z",
+  "supply": {
+    "circulating": 727643874,
+    "total": 1075472253
+  }
+}

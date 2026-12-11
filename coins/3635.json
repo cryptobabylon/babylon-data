@@ -1,0 +1,70 @@
+{
+  "id": 3635,
+  "symbol": "CRO",
+  "name": "Cronos",
+  "slug": "cronos",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Mobile",
+      "Payments"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b"
+    },
+    {
+      "chain": "Solana",
+      "address": "DvjMYMVeXgKxaixGKpzQThLoG98nc7HSU7eanzsdCboA"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/E6931F78057F7CC5DA0FD6CEF82FF39373A6E0452BF1FD76910B93292CF356C1"
+    },
+    {
+      "chain": "Cronos",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "Cronos zkEVM Mainnet",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cronos.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/cronos_chain"
+    ],
+    "message_board": [
+      "https://blog.cronos.org/"
+    ],
+    "chat": [
+      "https://discord.com/invite/pahqHz26q4"
+    ],
+    "explorer": [
+      "https://explorer.cronos.org/",
+      "https://solscan.io/token/DvjMYMVeXgKxaixGKpzQThLoG98nc7HSU7eanzsdCboA",
+      "https://etherscan.io/token/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b"
+    ],
+    "technical_doc": [
+      "https://whitepaper.cronos.org/"
+    ],
+    "source_code": [
+      "https://github.com/crypto-org-chain/cronos"
+    ],
+    "announcement": [
+      "https://blog.cronos.org/"
+    ]
+  },
+  "added": "2018-12-14T00:00:00.000Z",
+  "supply": {
+    "circulating": 51989867623.02379,
+    "total": 99084539411.73506,
+    "max": 100000000000
+  }
+}

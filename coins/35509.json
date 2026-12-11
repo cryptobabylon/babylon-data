@@ -1,0 +1,53 @@
+{
+  "id": 35509,
+  "symbol": "VVV",
+  "name": "Venice Token",
+  "slug": "venice-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://venice.ai/home",
+      "https://venice.ai/token"
+    ],
+    "twitter": [
+      "https://twitter.com/veniceai"
+    ],
+    "message_board": [
+      "https://venice.ai/blog"
+    ],
+    "chat": [
+      "https://discord.gg/PxaQUQgshb"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+    ],
+    "reddit": [
+      "https://reddit.com/r/VeniceAI"
+    ],
+    "technical_doc": [
+      "https://docs.venice.ai/overview/about-venice"
+    ],
+    "announcement": [
+      "https://venice.ai/blog/introducing-the-venice-token-vvv"
+    ]
+  },
+  "added": "2025-01-28T02:53:32.000Z",
+  "supply": {
+    "circulating": 49696129.06111063,
+    "total": 81338563.59919281
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": 40224,
+  "symbol": "RE",
+  "name": "Re",
+  "slug": "re-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x526526528f35ac738177003b8773b402b8df8143"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://re.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/re"
+    ],
+    "message_board": [
+      "https://blog.re.xyz/"
+    ],
+    "chat": [
+      "https://t.me/re_protocol",
+      "https://www.linkedin.com/company/re-protocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x526526528f35ac738177003b8773b402b8df8143"
+    ],
+    "technical_doc": [
+      "https://docs.re.xyz/"
+    ],
+    "source_code": [
+      "http://github.com/re-protocol/"
+    ],
+    "announcement": [
+      "https://x.com/re/status/2066918823039816019"
+    ]
+  },
+  "added": "2026-06-17T02:55:31.000Z",
+  "supply": {
+    "circulating": 159600000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

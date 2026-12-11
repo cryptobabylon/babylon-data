@@ -1,0 +1,41 @@
+{
+  "id": 30126,
+  "symbol": "MEW",
+  "name": "cat in a dogs world",
+  "slug": "mew",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://mew.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/mew"
+    ],
+    "chat": [
+      "https://t.me/MewsWorld"
+    ],
+    "explorer": [
+      "https://solscan.io/token/MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5"
+    ]
+  },
+  "added": "2024-03-26T06:41:06.000Z",
+  "supply": {
+    "circulating": 88885354196.26816,
+    "total": 88885370164.68748,
+    "max": 88888888888
+  }
+}

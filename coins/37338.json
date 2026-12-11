@@ -1,0 +1,62 @@
+{
+  "id": 37338,
+  "symbol": "TAC",
+  "name": "TAC Protocol",
+  "slug": "tac-protocol",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc20d9413bb7c03cb147a5590960ddaf389afaaa4"
+    },
+    {
+      "chain": "TON",
+      "address": "EQBE_gBrU3mPI9hHjlJoR_kYyrhQgyCFD6EUWfa42W8T7EBP"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xb305E6954e4e0Cd021c06Ec355681abc8A00dbD7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://tac.build/"
+    ],
+    "twitter": [
+      "https://twitter.com/TacBuild"
+    ],
+    "message_board": [
+      "https://x.com/TacBuild/articles",
+      "https://tac.build/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/tacbuild",
+      "https://t.me/TACbuild"
+    ],
+    "explorer": [
+      "https://explorer.tac.build/",
+      "https://etherscan.io/token/0xc20d9413bb7c03cb147a5590960ddaf389afaaa4"
+    ],
+    "technical_doc": [
+      "https://docs.google.com/document/d/1cVs870C_h7sPpnPMXhcsMlT_OCPWHMRIYFawxlGU5R4/edit?tab=t.0#heading=h.icsu4ofvk88u"
+    ],
+    "source_code": [
+      "https://github.com/TacBuild/"
+    ]
+  },
+  "added": "2025-07-14T12:32:20.000Z",
+  "supply": {
+    "circulating": 6716750932,
+    "total": 10135735676
+  }
+}

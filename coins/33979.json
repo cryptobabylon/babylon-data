@@ -1,0 +1,59 @@
+{
+  "id": 33979,
+  "symbol": "USUAL",
+  "name": "Usual",
+  "slug": "usual",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xC4441c2BE5d8fA8126822B9929CA0b81Ea0DE38E"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4ACD4D03af6F9cc0fB7C5f0868B7b6287D7969c5"
+    },
+    {
+      "chain": "Base",
+      "address": "0x4ACD4D03af6F9cc0fB7C5f0868B7b6287D7969c5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://usual.money/",
+      "https://app.usual.money/"
+    ],
+    "twitter": [
+      "https://twitter.com/usualmoney"
+    ],
+    "message_board": [
+      "https://discord.usual.money/"
+    ],
+    "chat": [
+      "https://telegram.usual.money/",
+      "https://discord.usual.money/",
+      "https://linkedin.usual.money/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xC4441c2BE5d8fA8126822B9929CA0b81Ea0DE38E",
+      "https://basescan.org/address/0x4ACD4D03af6F9cc0fB7C5f0868B7b6287D7969c5",
+      "https://bscscan.com/address/0x4ACD4D03af6F9cc0fB7C5f0868B7b6287D7969c5"
+    ],
+    "technical_doc": [
+      "https://docs.usual.money/start-here/why-usual"
+    ]
+  },
+  "added": "2024-11-14T12:01:40.000Z",
+  "supply": {
+    "circulating": 1993337130.6794267,
+    "total": 1993337130.6794267,
+    "max": 3000000000
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": 5691,
+  "symbol": "SKL",
+  "name": "SKALE",
+  "slug": "skale-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://skale.space/?utm_medium=website&utm_source=coinmarketcap&utm_campaign=skalepage"
+    ],
+    "twitter": [
+      "https://twitter.com/SkaleNetwork"
+    ],
+    "message_board": [
+      "https://forum.skale.network/"
+    ],
+    "chat": [
+      "https://t.me/skaleofficial",
+      "http://skale.chat"
+    ],
+    "facebook": [
+      "https://www.facebook.com/SkaleNetwork/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7",
+      "https://explorer.skale.space/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SKALEnetwork"
+    ],
+    "technical_doc": [
+      "https://skale.space/docs/?utm_medium=website&utm_source=coinmarketcap&utm_campaign=skalepage"
+    ],
+    "source_code": [
+      "https://github.com/skalenetwork"
+    ],
+    "announcement": [
+      "https://skale.space/blog/?utm_medium=website&utm_source=coinmarketcap&utm_campaign=skalepage"
+    ]
+  },
+  "added": "2020-06-12T00:00:00.000Z",
+  "supply": {
+    "circulating": 6338394337,
+    "total": 6438541667,
+    "max": 7000000000
+  }
+}

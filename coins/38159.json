@@ -1,0 +1,57 @@
+{
+  "id": 38159,
+  "symbol": "HEMI",
+  "name": "Hemi",
+  "slug": "hemi",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xeb964a1a6fab73b8c72a0d15c7337fa4804f484d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5ffd0eadc186af9512542d0d5e5eafc65d5afc5b"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://hemi.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/hemi_xyz"
+    ],
+    "message_board": [
+      "https://hemi.xyz/blog"
+    ],
+    "chat": [
+      "https://discord.gg/hemixyz",
+      "https://t.me/hemi_news",
+      "https://t.me/hemi_community"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xeb964a1a6fab73b8c72a0d15c7337fa4804f484d",
+      "https://bscscan.com/token/0x5ffd0eadc186af9512542d0d5e5eafc65d5afc5b#transactions"
+    ],
+    "technical_doc": [
+      "https://hemi.xyz/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/hemilabs/hemi-token"
+    ],
+    "announcement": [
+      "https://discord.com/channels/1202677849887080508/1252653655753097277"
+    ]
+  },
+  "added": "2025-08-21T09:29:14.000Z",
+  "supply": {
+    "circulating": 3255942469.331182,
+    "total": 10000000000
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": 14280,
+  "symbol": "EUL",
+  "name": "Euler",
+  "slug": "euler-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xd9fcd98c322942075a5c3860693e9f4f03aae07b"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2117e8b79e8e176a670c9fcf945d4348556bffad"
+    },
+    {
+      "chain": "Base",
+      "address": "0xa153ad732f831a79b5575fa02e793ec4e99181b0"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x462cd9e0247b2e63831c3189ae738e5e9a5a4b64"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.euler.finance/",
+      "https://app.euler.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/eulerfinance"
+    ],
+    "message_board": [
+      "https://blog.euler.finance/",
+      "https://newsletter.euler.finance/"
+    ],
+    "chat": [
+      "https://t.me/eulerfinance_official",
+      "https://discord.euler.finance/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xd9fcd98c322942075a5c3860693e9f4f03aae07b",
+      "https://bscscan.com/token/0x2117E8b79e8E176A670c9fCf945d4348556bfFad",
+      "https://basescan.org/token/0xa153ad732f831a79b5575fa02e793ec4e99181b0",
+      "https://arbiscan.io/token/0x462cd9e0247b2e63831c3189ae738e5e9a5a4b64"
+    ],
+    "technical_doc": [
+      "https://docs.euler.finance/"
+    ],
+    "source_code": [
+      "https://github.com/euler-xyz/"
+    ],
+    "announcement": [
+      "https://t.me/eulerfinance"
+    ]
+  },
+  "added": "2021-11-10T15:58:41.000Z",
+  "supply": {
+    "circulating": 27182818.28459045,
+    "total": 27182818.28459045,
+    "max": 27182818.28459045
+  }
+}

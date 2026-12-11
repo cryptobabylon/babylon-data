@@ -1,0 +1,57 @@
+{
+  "id": 28933,
+  "symbol": "XAI",
+  "name": "Xai",
+  "slug": "xai-games",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x4Cb9a7AE498CEDcBb5EAe9f25736aE7d428C9D66"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://xai.games/"
+    ],
+    "twitter": [
+      "https://twitter.com/xai_games"
+    ],
+    "message_board": [
+      "https://medium.com/@xaifoundation"
+    ],
+    "chat": [
+      "https://t.me/XaiSentryNodes",
+      "https://discord.com/invite/xaigames"
+    ],
+    "explorer": [
+      "https://arbiscan.io/token/0x4Cb9a7AE498CEDcBb5EAe9f25736aE7d428C9D66"
+    ],
+    "reddit": [
+      "https://reddit.com/r/xai_games/"
+    ],
+    "technical_doc": [
+      "https://xai-foundation.gitbook.io/xai-network/xai-blockchain/welcome-to-xai"
+    ],
+    "source_code": [
+      "https://github.com/xai-foundation"
+    ],
+    "announcement": [
+      "https://medium.com/@xaifoundation"
+    ]
+  },
+  "added": "2024-01-09T15:55:00.000Z",
+  "supply": {
+    "circulating": 2135462199.5562482,
+    "total": 2226970531.14687,
+    "max": 2500000000
+  }
+}

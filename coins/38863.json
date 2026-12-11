@@ -1,0 +1,56 @@
+{
+  "id": 38863,
+  "symbol": "TRUST",
+  "name": "Intuition",
+  "slug": "intuition",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Data Provenance",
+      "Identity",
+      "Search Engine"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x6cd905dF2Ed214b22e0d48FF17CD4200C1C6d8A3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.intuition.systems/"
+    ],
+    "twitter": [
+      "https://twitter.com/0xIntuition"
+    ],
+    "message_board": [
+      "https://medium.com/0xintuition"
+    ],
+    "chat": [
+      "https://discord.gg/0xintuition",
+      "https://t.me/intuitionsystems"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x6cd905dF2Ed214b22e0d48FF17CD4200C1C6d8A3"
+    ],
+    "technical_doc": [
+      "https://github.com/0xIntuition/intuition-whitepaper/blob/main/intuition_whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/0xintuition"
+    ],
+    "announcement": [
+      "https://x.com/0xIntuition/status/1920505170888216700"
+    ]
+  },
+  "added": "2025-11-03T02:50:49.000Z",
+  "supply": {
+    "circulating": 179647832,
+    "total": 1072115384.6153846
+  }
+}

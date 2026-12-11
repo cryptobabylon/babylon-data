@@ -1,0 +1,30 @@
+{
+  "id": 40938,
+  "symbol": "PONS",
+  "name": "Pons",
+  "slug": "pons",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://pons.family/launchpad"
+    ],
+    "twitter": [
+      "https://twitter.com/ponsdotfamily"
+    ],
+    "explorer": [
+      "https://robinhoodchain.blockscout.com/token/0x39dbed3a2bd333467115de45665cc57f813c4571"
+    ]
+  },
+  "added": "2026-07-28T21:23:27.000Z",
+  "supply": {
+    "circulating": 666539299.3567678,
+    "total": 666539299.3567678,
+    "max": 666539299.3567678
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 28321,
+  "symbol": "POL",
+  "name": "Polygon (prev. MATIC)",
+  "slug": "polygon-ecosystem-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x455e53cbb86018ac2b8092fdcd39d8444affc3f6"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x0000000000000000000000000000000000001010"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://polygon.technology/"
+    ],
+    "twitter": [
+      "https://twitter.com/0xPolygon"
+    ],
+    "message_board": [
+      "https://polygon.technology/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/0xPolygonCommunity",
+      "https://t.me/polygonhq"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x455e53CBB86018Ac2B8092FdCd39d8444aFFC3F6",
+      "https://ethplorer.io/address/0x455e53cbb86018ac2b8092fdcd39d8444affc3f6",
+      "https://www.oklink.com/ethereum/token/0x455e53cbb86018ac2b8092fdcd39d8444affc3f6"
+    ],
+    "reddit": [
+      "https://reddit.com/r/0xPolygon"
+    ],
+    "technical_doc": [
+      "https://polygon.technology/papers/pol-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/0xPolygon/pol-token"
+    ],
+    "announcement": [
+      "https://forum.polygon.technology/"
+    ]
+  },
+  "added": "2023-10-30T14:43:57.000Z",
+  "supply": {
+    "circulating": 10665378836.751583,
+    "total": 10665378846.751583
+  }
+}

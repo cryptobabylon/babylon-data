@@ -1,0 +1,85 @@
+{
+  "id": 23095,
+  "symbol": "BONK",
+  "name": "Bonk",
+  "slug": "bonk1",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "Injective Ecosystem",
+      "Aptos Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x1151CB3d861920e07a38e03eEAd12C32178567F6"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xA697e272a73744b343528C3Bc4702F2565b2F422"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xe5b49820e5a1063f6f4ddf851327b5e8b2301048"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x09199d9a5f4448d0848e4395d065e1ad9c4a1f74"
+    },
+    {
+      "chain": "Aptos",
+      "address": "0x2a90fae71afc7460ee42b20ee49a9c9b29272905ad71fef92fbd8b3905a24b56"
+    },
+    {
+      "chain": "Injective",
+      "address": "inj14rry9q6dym3dgcwzq79yay0e9azdz55jr465ch"
+    },
+    {
+      "chain": "Base",
+      "address": "0xdf1cf211d38e7762c9691be4d779a441a17a6cfc"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bonkcoin.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/bonk_inu"
+    ],
+    "chat": [
+      "https://t.me/+gwaykxpOpq01OTgx"
+    ],
+    "explorer": [
+      "https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "https://etherscan.io/token/0x1151CB3d861920e07a38e03eEAd12C32178567F6"
+    ],
+    "reddit": [
+      "https://reddit.com/r/BONKcoin"
+    ],
+    "technical_doc": [
+      "https://assets-global.website-files.com/63d9862f53dc8e65d16eb0e0/63de6fb910d0b94a933c4a2f_BONK-PAPER-040223.pdf"
+    ],
+    "source_code": [
+      "https://github.com/BonkLabs"
+    ]
+  },
+  "added": "2022-12-30T06:58:50.000Z",
+  "supply": {
+    "circulating": 87994253782964.31,
+    "total": 87994253782964.31,
+    "max": 88872433754423.19
+  }
+}

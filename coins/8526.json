@@ -1,0 +1,49 @@
+{
+  "id": 8526,
+  "symbol": "RAY",
+  "name": "Raydium",
+  "slug": "raydium",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x13b6A55662f6591f8B8408Af1C73B017E32eEdB8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://raydium.io/#/"
+    ],
+    "twitter": [
+      "https://twitter.com/raydiumprotocol"
+    ],
+    "chat": [
+      "https://t.me/raydiumprotocol",
+      "https://t.me/raydium",
+      "https://discord.com/invite/raydium"
+    ],
+    "explorer": [
+      "https://solscan.io/token/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "https://explorer.solana.com/address/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "https://bscscan.com/token/0x13b6a55662f6591f8b8408af1c73b017e32eedb8"
+    ],
+    "technical_doc": [
+      "https://raydium.io/Raydium-Litepaper.pdf"
+    ]
+  },
+  "added": "2021-02-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 270088442.858644,
+    "total": 554997242.614014,
+    "max": 555000000
+  }
+}

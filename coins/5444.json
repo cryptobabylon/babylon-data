@@ -1,0 +1,88 @@
+{
+  "id": 5444,
+  "symbol": "CTSI",
+  "name": "Cartesi",
+  "slug": "cartesi",
+  "category": "token",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x491604c0fdf08347dd1fa4ee062a822a5dd06b5d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8da443f84fea710266c8eb6bc34b71702d033ef2"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x2727Ab1c2D22170ABc9b595177B2D5C6E1Ab7B7B"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xEc6adef5E1006bb305bB1975333e8fc4071295bf"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x319f865b287fCC10b30d8cE6144e8b6D1b476999"
+    },
+    {
+      "chain": "Base",
+      "address": "0x259fac10c5cbfefe3e710e1d9467f70a76138d45"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cartesi.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/cartesiproject"
+    ],
+    "message_board": [
+      "https://medium.com/cartesi"
+    ],
+    "chat": [
+      "https://t.me/cartesiproject",
+      "https://discord.gg/Y6qXzM9DeJ"
+    ],
+    "facebook": [
+      "https://www.facebook.com/cartesiproject"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x491604c0fdf08347dd1fa4ee062a822a5dd06b5d",
+      "https://bscscan.com/token/0x8da443f84fea710266c8eb6bc34b71702d033ef2",
+      "https://explorer.cartesi.io/",
+      "https://explorer-mainnet.maticvigil.com/address/0x2727Ab1c2D22170ABc9b595177B2D5C6E1Ab7B7B/transactions"
+    ],
+    "reddit": [
+      "https://reddit.com/r/cartesi"
+    ],
+    "technical_doc": [
+      "https://cartesi.io/docs/"
+    ],
+    "source_code": [
+      "https://github.com/cartesi"
+    ],
+    "announcement": [
+      "https://t.me/CartesiAnnouncements"
+    ]
+  },
+  "added": "2020-04-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 959509412.3193784,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

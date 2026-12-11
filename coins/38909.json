@@ -1,0 +1,60 @@
+{
+  "id": 38909,
+  "symbol": "JCT",
+  "name": "Janction",
+  "slug": "janction",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xC477B6dfd26EC2460b3b92de18837Fd476Ea7549"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.janction.ai/home"
+    ],
+    "twitter": [
+      "https://twitter.com/JANCTION_Global"
+    ],
+    "message_board": [
+      "https://medium.com/@JANCTION"
+    ],
+    "chat": [
+      "https://t.me/jasmyofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc477b6dfd26ec2460b3b92de18837fd476ea7549",
+      "http://bscscan.com/token/0xea37a8de1de2d9d10772eeb569e28bfa5cb17707"
+    ],
+    "technical_doc": [
+      "https://docs.janction.ai/"
+    ],
+    "source_code": [
+      "https://github.com/orgs/Janction-R-D/repositories"
+    ],
+    "announcement": [
+      "https://x.com/JANCTION_Global"
+    ]
+  },
+  "added": "2025-11-10T01:52:49.000Z",
+  "supply": {
+    "circulating": 11117858512.14,
+    "total": 50000000000,
+    "max": 50000000000
+  }
+}

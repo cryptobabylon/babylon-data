@@ -1,0 +1,76 @@
+{
+  "id": 33793,
+  "symbol": "USDG",
+  "name": "Global Dollar",
+  "slug": "global-dollar-usdg",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D"
+    },
+    {
+      "chain": "Solana",
+      "address": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH"
+    },
+    {
+      "chain": "X Layer",
+      "address": "0x4ae46a509f6b1d9056937ba4500cb143933d2dc8"
+    },
+    {
+      "chain": "Ink",
+      "address": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D"
+    },
+    {
+      "chain": "Robinhood Chain Testnet",
+      "address": "0x7E955252E15c84f5768B83c41a71F9eba181802F"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0x063C1d1ef6e9099Ce3E8e9AD5C6173d12C49C086"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://globaldollar.com"
+    ],
+    "twitter": [
+      "https://twitter.com/global_dollar"
+    ],
+    "message_board": [
+      "https://www.linkedin.com/feed/update/urn:li:activity:7257865630844948481/"
+    ],
+    "chat": [
+      "https://www.linkedin.com/company/globaldollar"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+      "https://robinhoodchain.blockscout.com/token/0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "https://solscan.io/token/2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+      "https://www.oklink.com/x-layer/evm/token/0x4ae46a509f6b1d9056937ba4500cb143933d2dc8",
+      "https://arbiscan.io/token/0x004b506865409877c9fa29bfb1eba929984b9bbc#transactions"
+    ],
+    "technical_doc": [
+      "https://424565.fs1.hubspotusercontent-na1.net/hubfs/424565/USDGWhitePaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/paxosglobal/usdg-contract"
+    ],
+    "announcement": [
+      "https://x.com/global_dollar/status/1852101183332323561"
+    ]
+  },
+  "added": "2024-11-05T04:54:47.000Z",
+  "supply": {
+    "circulating": 2520861399.638564,
+    "total": 2520861399.638564
+  }
+}

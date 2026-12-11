@@ -1,0 +1,74 @@
+{
+  "id": 38828,
+  "symbol": "KITE",
+  "name": "Kite",
+  "slug": "kite",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Avalanche Ecosystem",
+      "HyperEVM Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x118B70dF4F06Fa5678E7d543e6066e028C8ea0c0"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x904567252D8F48555b7447c67dCA23F0372E16be"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x904567252D8F48555b7447c67dCA23F0372E16be"
+    },
+    {
+      "chain": "Hyperliquid",
+      "address": "0x1ea14af5f4e13431ceda398ec7823441"
+    },
+    {
+      "chain": "HyperEVM",
+      "address": "0xbc28beac0b6765429c8ee7a6acab2af5a4e7a679"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gokite.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/GoKiteAI"
+    ],
+    "message_board": [
+      "https://medium.com/@KiteAI"
+    ],
+    "chat": [
+      "https://discord.com/invite/gokiteai"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x118B70dF4F06Fa5678E7d543e6066e028C8ea0c0",
+      "https://app.hyperliquid.xyz/explorer/token/0x1ea14af5f4e13431ceda398ec7823441",
+      "https://bscscan.com/address/0x904567252D8F48555b7447c67dCA23F0372E16be",
+      "https://snowtrace.io/address/0x904567252D8F48555b7447c67dCA23F0372E16be",
+      "https://hyperevmscan.io/token/0xbc28beac0b6765429c8ee7a6acab2af5a4e7a679#transactions"
+    ],
+    "technical_doc": [
+      "https://gokite.ai/kite-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/gokite-ai"
+    ],
+    "announcement": [
+      "https://fortune.com/crypto/2025/09/02/kite-ai-blockchain-paypal-general-catalyst-18-million/"
+    ]
+  },
+  "added": "2025-10-29T11:11:32.000Z",
+  "supply": {
+    "circulating": 2877076408,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

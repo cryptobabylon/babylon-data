@@ -1,0 +1,51 @@
+{
+  "id": 3964,
+  "symbol": "RSR",
+  "name": "Reserve Rights",
+  "slug": "reserve-rights",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Bitcoin Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x320623b8e4ff03373931769a31fc52a4e78b5d70"
+    },
+    {
+      "chain": "Base",
+      "address": "0xab36452dbac151be02b16ca17d8919826072f64a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://reserve.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/reserveprotocol"
+    ],
+    "chat": [
+      "https://discord.gg/reserveprotocol"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
+      "https://basescan.org/token/0xab36452dbac151be02b16ca17d8919826072f64a"
+    ],
+    "technical_doc": [
+      "https://reserve.org/protocol/introduction/"
+    ],
+    "source_code": [
+      "https://github.com/reserve-protocol"
+    ]
+  },
+  "added": "2019-05-24T00:00:00.000Z",
+  "supply": {
+    "circulating": 62553174091,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

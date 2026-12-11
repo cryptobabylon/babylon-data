@@ -1,0 +1,66 @@
+{
+  "id": 29587,
+  "symbol": "W",
+  "name": "Wormhole",
+  "slug": "wormhole",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xB0fFa8000886e57F86dd5264b9582b2Ad87b2b91"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xB0fFa8000886e57F86dd5264b9582b2Ad87b2b91"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xB0fFa8000886e57F86dd5264b9582b2Ad87b2b91"
+    },
+    {
+      "chain": "Base",
+      "address": "0xB0fFa8000886e57F86dd5264b9582b2Ad87b2b91"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://wormhole.com"
+    ],
+    "twitter": [
+      "https://twitter.com/wormhole"
+    ],
+    "chat": [
+      "https://discord.gg/wormholecrypto",
+      "https://t.me/wormholecrypto"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xB0fFa8000886e57F86dd5264b9582b2Ad87b2b91",
+      "https://solscan.io/token/85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ"
+    ],
+    "source_code": [
+      "https://github.com/wormhole-foundation/wormhole"
+    ]
+  },
+  "added": "2024-03-29T04:25:44.000Z",
+  "supply": {
+    "circulating": 6938085856,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

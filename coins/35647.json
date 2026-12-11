@@ -1,0 +1,40 @@
+{
+  "id": 35647,
+  "symbol": "TST",
+  "name": "Test",
+  "slug": "test-token-bsc",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://testtoken.vip/"
+    ],
+    "twitter": [
+      "https://twitter.com/TestonBSC"
+    ],
+    "chat": [
+      "https://t.me/Testonbsc"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429"
+    ]
+  },
+  "added": "2025-02-07T09:34:08.000Z",
+  "supply": {
+    "circulating": 936470839.9544296,
+    "total": 936470839.9544296
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": 1274,
+  "symbol": "WAVES",
+  "name": "Waves",
+  "slug": "waves",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "LPoS"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Waves Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7296eaA225804451a91616b29D040cAB05435f0d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xcbc86b26e0BD751683ecF2581B21f7cE4a224042"
+    },
+    {
+      "chain": "Solana",
+      "address": "4XEjo9GZkKom3E26NQiidJLawwM9kbt76gUMDdGe1meQ"
+    },
+    {
+      "chain": "Waves",
+      "address": "WAVES"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://waves.tech/",
+      "https://medium.com/wavesprotocol"
+    ],
+    "twitter": [
+      "https://twitter.com/wavesprotocol"
+    ],
+    "message_board": [
+      "https://forum.wavesplatform.com/",
+      "https://wavestalk.org/"
+    ],
+    "chat": [
+      "https://t.me/Wavescommunity",
+      "https://discordapp.com/invite/cnFmDyA"
+    ],
+    "explorer": [
+      "https://solscan.io/token/4XEjo9GZkKom3E26NQiidJLawwM9kbt76gUMDdGe1meQ",
+      "http://wavesexplorer.com/",
+      "https://wscan.io/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Wavesplatform"
+    ],
+    "technical_doc": [
+      "https://docs.waves.tech/en/"
+    ],
+    "source_code": [
+      "https://github.com/wavesplatform/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=3223136.0"
+    ]
+  },
+  "added": "2016-06-02T00:00:00.000Z",
+  "supply": {
+    "circulating": 139584666,
+    "total": 139584666
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 24647,
+  "symbol": "BERA",
+  "name": "Berachain",
+  "slug": "berachain",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Bera Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Bera Chain",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://berachain.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/berachain"
+    ],
+    "chat": [
+      "https://discord.gg/berachain"
+    ],
+    "technical_doc": [
+      "https://docs.berachain.com/"
+    ]
+  },
+  "added": "2025-02-06T13:00:00.000Z",
+  "supply": {
+    "circulating": 381131255.5166063,
+    "total": 567078477.7388284
+  }
+}

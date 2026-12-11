@@ -1,0 +1,51 @@
+{
+  "id": 39548,
+  "symbol": "ESP",
+  "name": "Espresso",
+  "slug": "espresso",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x3b8db18e69d6686ad9371a423afe3dd1065c94f1"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x031de51f3e8016514bd0963d0b2ab825a591db9a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://espresso.foundation/",
+      "https://www.espressosys.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/espressofndn"
+    ],
+    "chat": [
+      "https://discord.com/invite/DRfcHRnnBz"
+    ],
+    "explorer": [
+      "https://explorer.espresso.network/",
+      "https://arbiscan.io/token/0x3b8db18e69d6686ad9371a423afe3dd1065c94f1",
+      "https://etherscan.io/token/0x031de51f3e8016514bd0963d0b2ab825a591db9a"
+    ],
+    "technical_doc": [
+      "https://docs.espressosys.com/"
+    ],
+    "source_code": [
+      "https://github.com/EspressoSystems"
+    ]
+  },
+  "added": "2026-02-12T11:00:00.000Z",
+  "supply": {
+    "circulating": 520550000,
+    "total": 3590000000
+  }
+}

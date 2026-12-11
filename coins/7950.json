@@ -1,0 +1,43 @@
+{
+  "id": 7950,
+  "symbol": "FLR",
+  "name": "Flare",
+  "slug": "flare",
+  "category": "coin",
+  "urls": {
+    "website": [
+      "https://flare.network",
+      "https://portal.flare.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/FlareNetworks"
+    ],
+    "message_board": [
+      "https://medium.com/flarenetwork"
+    ],
+    "chat": [
+      "https://discord.com/invite/flarenetwork",
+      "https://t.me/FlareNetwork"
+    ],
+    "explorer": [
+      "https://flare-explorer.flare.network/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/FlareNetworks/"
+    ],
+    "technical_doc": [
+      "https://docs.flare.network/"
+    ],
+    "source_code": [
+      "https://github.com/flare-foundation/"
+    ],
+    "announcement": [
+      "https://flare.network/live/"
+    ]
+  },
+  "added": "2020-12-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 88065233534.50163,
+    "total": 107124115080.12364
+  }
+}

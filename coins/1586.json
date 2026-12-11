@@ -1,0 +1,57 @@
+{
+  "id": 1586,
+  "symbol": "ARK",
+  "name": "Ark",
+  "slug": "ark",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "DPoS"
+    ],
+    "industry": [
+      "Marketplace",
+      "Payments"
+    ],
+    "platform": [
+      "Polygon Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "http://ark.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/ArkEcosystem"
+    ],
+    "message_board": [
+      "https://arkscic.com/blog"
+    ],
+    "chat": [
+      "https://t.me/arkannouncements",
+      "https://discord.gg/arkcoin"
+    ],
+    "facebook": [
+      "https://www.facebook.com/ArkEcosystem"
+    ],
+    "explorer": [
+      "https://arkscan.io"
+    ],
+    "reddit": [
+      "https://reddit.com/r/ArkEcosystem"
+    ],
+    "technical_doc": [
+      "https://arkscic.com/Whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/ArkEcosystem"
+    ],
+    "announcement": [
+      "https://arkscic.com/blog"
+    ]
+  },
+  "added": "2017-03-22T00:00:00.000Z",
+  "supply": {
+    "circulating": 201009314,
+    "total": 201009314
+  }
+}

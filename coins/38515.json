@@ -1,0 +1,53 @@
+{
+  "id": 38515,
+  "symbol": "2Z",
+  "name": "DoubleZero",
+  "slug": "doublezero",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Hardware"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://doublezero.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/doublezero"
+    ],
+    "message_board": [
+      "https://doublezero.xyz/journal"
+    ],
+    "chat": [
+      "https://discord.com/invite/doublezerotech"
+    ],
+    "explorer": [
+      "https://solscan.io/token/J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd"
+    ],
+    "technical_doc": [
+      "https://doublezero.xyz/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://docs.malbeclabs.com/connect/"
+    ],
+    "announcement": [
+      "https://doublezero.xyz/journal"
+    ]
+  },
+  "added": "2025-09-29T01:04:27.000Z",
+  "supply": {
+    "circulating": 3471417500,
+    "total": 9994862272.7,
+    "max": 10000000000
+  }
+}

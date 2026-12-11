@@ -1,0 +1,61 @@
+{
+  "id": 1831,
+  "symbol": "BCH",
+  "name": "Bitcoin Cash",
+  "slug": "bitcoin-cash",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "SHA-256"
+    ],
+    "industry": [
+      "Marketplace",
+      "Medium of Exchange",
+      "Enterprise Solutions",
+      "Payments"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8fF795a6F4D97E7887C79beA79aba5cc76444aDf"
+    },
+    {
+      "chain": "HECO",
+      "address": "0xef3cebd77e0c52cb6f60875d9306397b5caca375"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://bch.info"
+    ],
+    "chat": [
+      "https://t.me/bchchannel"
+    ],
+    "explorer": [
+      "https://explorer.bitcoin.com/bch",
+      "https://blockchair.com/bitcoin-cash",
+      "https://bch.tokenview.com/en",
+      "https://www.oklink.com/bch"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Bitcoincash"
+    ],
+    "technical_doc": [
+      "https://bch.info/bitcoin.pdf"
+    ],
+    "source_code": [
+      "https://gitlab.com/bitcoin-cash-node/"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2040221.0"
+    ]
+  },
+  "added": "2017-07-23T00:00:00.000Z",
+  "supply": {
+    "circulating": 20129159.375,
+    "total": 20129159.375,
+    "max": 21000000
+  }
+}

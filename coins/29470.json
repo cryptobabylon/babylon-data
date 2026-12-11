@@ -1,0 +1,100 @@
+{
+  "id": 29470,
+  "symbol": "USDe",
+  "name": "Ethena USDe",
+  "slug": "ethena-usde",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "EigenLayer Ecosystem",
+      "Plasma Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chain": "Kava",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Metis Andromeda",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Manta Pacific",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Scroll",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "Base",
+      "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34"
+    },
+    {
+      "chain": "MegaETH",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.ethena.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/ethena_labs"
+    ],
+    "chat": [
+      "https://discord.gg/ethena",
+      "https://t.me/ethena_labs"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+      "https://arbiscan.io/token/0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34",
+      "https://explorer.mantle.xyz/token/0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+      "https://bscscan.com/token/0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    ],
+    "technical_doc": [
+      "https://ethena-labs.gitbook.io/ethena-labs/"
+    ],
+    "source_code": [
+      "https://github.com/ethena-labs"
+    ]
+  },
+  "added": "2024-02-20T11:05:01.000Z",
+  "supply": {
+    "circulating": 4832817241.095772,
+    "total": 4867398939.359528
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": 1437,
+  "symbol": "ZEC",
+  "name": "Zcash",
+  "slug": "zcash",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "Equihash"
+    ],
+    "industry": [
+      "Medium of Exchange"
+    ],
+    "platform": [
+      "Binance Chain"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb"
+    },
+    {
+      "chain": "Near",
+      "address": "zec.omft.near"
+    },
+    {
+      "chain": "Starknet",
+      "address": "0x5ce53b9b68fb8e9ecab9283a96d97948914733fd6ed8d9a53a276a419497841"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://z.cash/"
+    ],
+    "twitter": [
+      "https://twitter.com/electriccoinco"
+    ],
+    "message_board": [
+      "https://forum.z.cash/"
+    ],
+    "chat": [
+      "https://t.me/Zcash_Community",
+      "https://discord.com/invite/PhJY6Pm"
+    ],
+    "explorer": [
+      "https://zecblock.com/",
+      "https://www.oklink.com/bsc/token/0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
+      "https://blockchair.com/zcash",
+      "https://bscscan.com/token/0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb"
+    ],
+    "reddit": [
+      "https://reddit.com/r/zec"
+    ],
+    "technical_doc": [
+      "https://github.com/zcash/zips/blob/master/protocol/protocol.pdf"
+    ],
+    "source_code": [
+      "https://github.com/zcash/zcash"
+    ],
+    "announcement": [
+      "https://discord.com/invite/na6QZNd"
+    ]
+  },
+  "added": "2016-10-29T00:00:00.000Z",
+  "supply": {
+    "circulating": 17008365.52825849,
+    "total": 17008365.52825849,
+    "max": 21000000
+  }
+}

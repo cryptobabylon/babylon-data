@@ -1,0 +1,73 @@
+{
+  "id": 3987,
+  "symbol": "BDX",
+  "name": "Beldex",
+  "slug": "beldex",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9d10a1ec41Fe7878429BB457e31F9b050D38c633"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x6ad12E761b438beA3EA09F6C6266556Bb24C2181"
+    },
+    {
+      "chain": "Solana",
+      "address": "CP4w2B3og2TaFUpye1kr8pdeJwwahtESKppZnffN9n9d"
+    },
+    {
+      "chain": "Base",
+      "address": "0x6ad12E761b438beA3EA09F6C6266556Bb24C2181"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.beldex.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/BeldexCoin"
+    ],
+    "message_board": [
+      "https://beldexcoin.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/beldexcoin",
+      "https://discord.com/invite/Hj4MAmA5gs"
+    ],
+    "explorer": [
+      "https://explorer.beldex.io/",
+      "https://bscscan.com/token/0x9d10a1ec41Fe7878429BB457e31F9b050D38c633",
+      "https://etherscan.io/token/0x6ad12E761b438beA3EA09F6C6266556Bb24C2181",
+      "https://solscan.io/token/CP4w2B3og2TaFUpye1kr8pdeJwwahtESKppZnffN9n9d"
+    ],
+    "technical_doc": [
+      "https://beldex.io/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Beldex-Coin"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=5050775.0"
+    ]
+  },
+  "added": "2019-06-07T00:00:00.000Z",
+  "supply": {
+    "circulating": 7872413362.903786,
+    "total": 9939718245.382559
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 29073,
+  "symbol": "ALT",
+  "name": "Altlayer",
+  "slug": "altlayer",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8457CA5040ad67fdebbCC8EdCE889A335Bc0fbFB"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8457ca5040ad67fdebbcc8edce889a335bc0fbfb"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://altlayer.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/alt_layer"
+    ],
+    "chat": [
+      "https://t.me/altlayer",
+      "https://discord.com/invite/altlayer"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x8457CA5040ad67fdebbCC8EdCE889A335Bc0fbFB",
+      "https://bscscan.com/token/0x8457ca5040ad67fdebbcc8edce889a335bc0fbfb",
+      "https://ethplorer.io/address/0x8457CA5040ad67fdebbCC8EdCE889A335Bc0fbFB",
+      "https://binplorer.com/address/0x8457ca5040ad67fdebbcc8edce889a335bc0fbfb"
+    ],
+    "technical_doc": [
+      "https://docs.altlayer.io/"
+    ],
+    "announcement": [
+      "https://blog.altlayer.io/"
+    ]
+  },
+  "added": "2024-01-17T12:59:16.000Z",
+  "supply": {
+    "circulating": 7848703670.765356,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

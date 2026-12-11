@@ -1,0 +1,53 @@
+{
+  "id": 40872,
+  "symbol": "AEON",
+  "name": "AEON",
+  "slug": "aeon-xyz",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x277aDD739c6E0477616948357AF9E79Fe1Ec9B80"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aeon.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/AEON_Community"
+    ],
+    "message_board": [
+      "https://medium.com/@www_aeon_xyz"
+    ],
+    "chat": [
+      "https://t.me/aeon_xyz"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x277add739c6e0477616948357af9e79fe1ec9b80#transactions"
+    ],
+    "technical_doc": [
+      "https://web3-revolution.gitbook.io/aeon-whitepaper/tokenomics/usdaeon"
+    ],
+    "source_code": [
+      "https://github.com/AEON-Project/"
+    ],
+    "announcement": [
+      "https://aeon.xyz/news"
+    ]
+  },
+  "added": "2026-07-24T03:07:56.000Z",
+  "supply": {
+    "circulating": 250946959.30134678,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

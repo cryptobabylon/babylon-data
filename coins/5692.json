@@ -1,0 +1,76 @@
+{
+  "id": 5692,
+  "symbol": "COMP",
+  "name": "Compound",
+  "slug": "compound",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Gnosis Chain Ecosystem",
+      "Sora Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc00e94cb662c3520282e6f5717214004a7f26888"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0xDf6FF92bfDC1e8bE45177DC1f4845d391D3ad8fD"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x52ce071bd9b1c4b00a0b92d298c512478cad67e8"
+    },
+    {
+      "chain": "Sora",
+      "address": "0x00dbd45af9f2ea406746f9025110297469e9d29efc60df8d88efb9b0179d6c2c"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xc3048E19E76CB9a3Aa9d77D8C03c29Fc906e2437"
+    },
+    {
+      "chain": "Solana",
+      "address": "AwEauVaTMQRB71WeDnwf1DWSBxaMKjEPuxyLr1uixFom"
+    },
+    {
+      "chain": "Near",
+      "address": "c00e94cb662c3520282e6f5717214004a7f26888.factory.bridge.near"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.compound.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/Compound_xyz"
+    ],
+    "message_board": [
+      "https://medium.com/compound-finance"
+    ],
+    "chat": [
+      "https://compound.finance/discord"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc00e94cb662c3520282e6f5717214004a7f26888",
+      "https://solscan.io/token/AwEauVaTMQRB71WeDnwf1DWSBxaMKjEPuxyLr1uixFom",
+      "https://www.oklink.com/eth/token/0xc00e94cb662c3520282e6f5717214004a7f26888",
+      "https://nearblocks.io/token/c00e94cb662c3520282e6f5717214004a7f26888.factory.bridge.near"
+    ],
+    "source_code": [
+      "https://github.com/compound-finance/compound-protocol"
+    ]
+  },
+  "added": "2020-06-16T00:00:00.000Z",
+  "supply": {
+    "circulating": 9999999.99996592,
+    "total": 10000000
+  }
+}

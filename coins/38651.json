@@ -1,0 +1,51 @@
+{
+  "id": 38651,
+  "symbol": "YB",
+  "name": "YieldBasis",
+  "slug": "yieldbasis",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x01791F726B4103694969820be083196cC7c045fF"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xFB93EE8152dd0a0e6F4b49C66c06d800Cf1Db72d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://yieldbasis.com"
+    ],
+    "twitter": [
+      "https://twitter.com/yieldbasis"
+    ],
+    "chat": [
+      "https://t.me/yieldbasis_chat",
+      "https://discord.com/invite/yieldbasis"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
+      "https://bscscan.com/token/0xFB93EE8152dd0a0e6F4b49C66c06d800Cf1Db72d"
+    ],
+    "technical_doc": [
+      "https://github.com/yield-basis/yb-paper/blob/master/leveraged-liquidity-paper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/yield-basis"
+    ]
+  },
+  "added": "2025-10-11T17:15:50.000Z",
+  "supply": {
+    "circulating": 234988854.94830057,
+    "total": 763436598.193658,
+    "max": 1000000000
+  }
+}

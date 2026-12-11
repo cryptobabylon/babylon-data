@@ -1,0 +1,56 @@
+{
+  "id": 31838,
+  "symbol": "COOKIE",
+  "name": "Cookie DAO",
+  "slug": "cookie",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketing",
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc0041ef357b183448b235a8ea73ce4e4ec8c265f"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc0041ef357b183448b235a8ea73ce4e4ec8c265f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.cookie.fun/",
+      "https://www.cookie.community/"
+    ],
+    "twitter": [
+      "https://twitter.com/cookiedotfun"
+    ],
+    "chat": [
+      "https://t.me/cookie_dao",
+      "https://discord.com/invite/cookiedao"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
+      "https://basescan.org/token/0xC0041EF357B183448B235a8Ea73Ce4E4eC8c265F"
+    ],
+    "technical_doc": [
+      "https://docs.cookie.community/cookie-dao"
+    ],
+    "announcement": [
+      "https://t.me/cookie_dao"
+    ]
+  },
+  "added": "2024-06-14T09:37:53.000Z",
+  "supply": {
+    "circulating": 823814924,
+    "total": 999892384,
+    "max": 1000000000
+  }
+}

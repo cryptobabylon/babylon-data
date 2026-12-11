@@ -1,0 +1,86 @@
+{
+  "id": 10407,
+  "symbol": "BabyDoge",
+  "name": "Baby Doge Coin",
+  "slug": "baby-doge-coin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketing",
+      "Art",
+      "Marketplace",
+      "Media",
+      "Philanthropy",
+      "Real Estate",
+      "Services",
+      "Communications & Social Media",
+      "AI & Big Data",
+      "Loyalty",
+      "Content Creation",
+      "Gaming",
+      "Entertainment",
+      "Memes",
+      "Payments",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc748673057861a797275cd8a068abb95a902e8de"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xac57de9c1a09fec648e93eb98875b212db0d460b"
+    },
+    {
+      "chain": "Solana",
+      "address": "7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann"
+    },
+    {
+      "chain": "TON",
+      "address": "EQCWDj49HFInSwSk49eAo476E1YBywLoFuSZ6OO3x7jmP2jn"
+    },
+    {
+      "chain": "Base",
+      "address": "0x58ecef26335af7b04a998105a6603b0dc475af33"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.babydoge.com"
+    ],
+    "twitter": [
+      "https://twitter.com/BabyDoge"
+    ],
+    "chat": [
+      "https://t.me/babydogearmy",
+      "https://discord.gg/5Rb8vkBYnQ",
+      "https://www.instagram.com/thebabydogecoin/"
+    ],
+    "facebook": [
+      "https://www.facebook.com/babydogecoin"
+    ],
+    "explorer": [
+      "https://solscan.io/token/7dUKUopcNWW6CcU4eRxCHh1uiMh32zDrmGf6ufqhxann",
+      "https://bscscan.com/token/0xc748673057861a797275cd8a068abb95a902e8de",
+      "https://basescan.org/token/0x58ecef26335af7b04a998105a6603b0dc475af33",
+      "https://tonviewer.com/EQCWDj49HFInSwSk49eAo476E1YBywLoFuSZ6OO3x7jmP2jn"
+    ],
+    "reddit": [
+      "https://reddit.com/r/BABYDOGEARMY"
+    ]
+  },
+  "added": "2021-06-11T00:00:00.000Z",
+  "supply": {
+    "circulating": 182374062366568480,
+    "total": 202611018834413060
+  }
+}

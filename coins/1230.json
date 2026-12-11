@@ -1,0 +1,54 @@
+{
+  "id": 1230,
+  "symbol": "STEEM",
+  "name": "Steem",
+  "slug": "steem",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Media",
+      "Communications & Social Media",
+      "Content Creation",
+      "Web3"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://steem.com/",
+      "https://steemit.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Steemit"
+    ],
+    "message_board": [
+      "https://steemit.com/@steemitblog"
+    ],
+    "chat": [
+      "https://discord.gg/pqmDxNR"
+    ],
+    "facebook": [
+      "https://www.facebook.com/steemnetwork"
+    ],
+    "explorer": [
+      "https://steemdb.io",
+      "https://steemscan.com"
+    ],
+    "reddit": [
+      "https://reddit.com/r/steemit"
+    ],
+    "technical_doc": [
+      "https://steem.io/SteemWhitePaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/steemit/steem"
+    ],
+    "announcement": [
+      "https://steemit.com/@steemitblog"
+    ]
+  },
+  "added": "2016-04-18T00:00:00.000Z",
+  "supply": {
+    "circulating": 565345277.332,
+    "total": 565345277.332
+  }
+}

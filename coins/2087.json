@@ -1,0 +1,54 @@
+{
+  "id": 2087,
+  "symbol": "KCS",
+  "name": "KuCoin Token",
+  "slug": "kucoin-token",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "KCC Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf34960d9d60be18cc1d5afc1a6f012a723a28811"
+    },
+    {
+      "chain": "KCC",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.kucoin.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/kucoincom"
+    ],
+    "explorer": [
+      "https://explorer.kcc.io",
+      "https://scan.kcc.io",
+      "https://www.oklink.com/cn/eth/token/0xf34960d9d60be18cc1d5afc1a6f012a723a28811"
+    ],
+    "reddit": [
+      "https://reddit.com/r/kucoin"
+    ],
+    "technical_doc": [
+      "https://www.kcs.foundation/kcs-whitepaper.pdf"
+    ],
+    "announcement": [
+      "https://www.kucoin.com/blog/en_US"
+    ]
+  },
+  "added": "2017-10-24T00:00:00.000Z",
+  "supply": {
+    "circulating": 139655021.2773955,
+    "total": 142155021.2773955,
+    "max": 200000000
+  }
+}
