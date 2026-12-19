@@ -1,0 +1,55 @@
+{
+  "id": 12165,
+  "symbol": "SOLV",
+  "name": "Solv Protocol",
+  "slug": "solv-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xabe8e5cabe24cb36df9540088fd7ce1175b9bc52"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x169E36F327cAA83d004f5c2668AC25A1424C940d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://Solv.finance/?chl=CMC"
+    ],
+    "twitter": [
+      "https://twitter.com/SolvProtocol"
+    ],
+    "message_board": [
+      "https://solvprotocol.medium.com/"
+    ],
+    "chat": [
+      "https://discord.gg/e74B2w8bu6",
+      "https://t.me/Solv_Protocol"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xabe8e5cabe24cb36df9540088fd7ce1175b9bc52",
+      "https://etherscan.io/token/0x169E36F327cAA83d004f5c2668AC25A1424C940d"
+    ],
+    "technical_doc": [
+      "https://docs.solv.finance/solv-documentation/?chl=CMC"
+    ],
+    "source_code": [
+      "https://github.com/solv-finance"
+    ]
+  },
+  "added": "2021-09-27T03:14:13.000Z",
+  "supply": {
+    "circulating": 5904733334.99,
+    "total": 9660000000,
+    "max": 9660000000
+  }
+}

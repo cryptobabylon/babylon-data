@@ -1,0 +1,67 @@
+{
+  "id": 39042,
+  "symbol": "POWER",
+  "name": "Power Protocol",
+  "slug": "powerprotocol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Ronin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x9dC44ae5BE187ECA9e2A67e33f27A4c91cEA1223"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9dC44ae5BE187ECA9e2A67e33f27A4c91cEA1223"
+    },
+    {
+      "chain": "Ronin",
+      "address": "0x394cEF8bDd737EE24DBc9f43d0d5D2ab83136054"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://powerprotocol.xyz/en",
+      "https://fableborne.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/PowerPrtcl"
+    ],
+    "message_board": [
+      "https://powerprotocol.xyz/en,",
+      "https://fableborne.medium.com/"
+    ],
+    "chat": [
+      "https://discord.gg/fableborne"
+    ],
+    "explorer": [
+      "https://etherscan.io/address/0x9dC44ae5BE187ECA9e2A67e33f27A4c91cEA1223",
+      "https://bscscan.com/address/0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+      "https://app.roninchain.com/token/0x394cef8bdd737ee24dbc9f43d0d5d2ab83136054?p=1&ps=25"
+    ],
+    "technical_doc": [
+      "https://pixion-games-1.gitbook.io/fableborne-litepaper"
+    ],
+    "source_code": [
+      "https://github.com/Pixion-Games"
+    ],
+    "announcement": [
+      "https://x.com/PowerPrtcl/status/1996281665988247808?s=20"
+    ]
+  },
+  "added": "2025-12-02T09:59:07.000Z",
+  "supply": {
+    "circulating": 210000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

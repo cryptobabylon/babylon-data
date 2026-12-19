@@ -1,0 +1,41 @@
+{
+  "id": 33881,
+  "symbol": "BAN",
+  "name": "Comedian",
+  "slug": "comedian",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://comedian.meme/"
+    ],
+    "twitter": [
+      "https://twitter.com/ban_comedian"
+    ],
+    "chat": [
+      "https://t.me/comedian_ban"
+    ],
+    "explorer": [
+      "https://solscan.io/token/9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump"
+    ]
+  },
+  "added": "2024-11-11T07:48:59.000Z",
+  "supply": {
+    "circulating": 999961859,
+    "total": 999961859,
+    "max": 999961859
+  }
+}

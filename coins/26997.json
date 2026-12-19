@@ -1,0 +1,80 @@
+{
+  "id": 26997,
+  "symbol": "ZRO",
+  "name": "LayerZero",
+  "slug": "layerzero",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    },
+    {
+      "chain": "Base",
+      "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://layerzero.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/LayerZero_Fndn"
+    ],
+    "message_board": [
+      "https://info.layerzero.foundation/"
+    ],
+    "chat": [
+      "https://discord.gg/ktbvm8Nkcr",
+      "https://t.me/joinchat/VcqxYkStIDsyN2Rh"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6985884C4392D348587B19cb9eAAf157F13271cd",
+      "https://layerzeroscan.com/",
+      "https://bscscan.com/token/0x6985884c4392d348587b19cb9eaaf157f13271cd",
+      "https://optimistic.etherscan.io/token/0x6985884c4392d348587b19cb9eaaf157f13271cd"
+    ],
+    "technical_doc": [
+      "https://layerzero.network/publications/LayerZero_Whitepaper_V2.1.0.pdf"
+    ],
+    "source_code": [
+      "https://github.com/LayerZero-Labs"
+    ]
+  },
+  "added": "2024-06-20T05:52:25.000Z",
+  "supply": {
+    "circulating": 781250000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": 38671,
+  "symbol": "TURTLE",
+  "name": "Turtle",
+  "slug": "turtle-xyz",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Linea Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x66fD8de541c0594b4DccdFc13Bf3a390E50d3Afd"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x56aa6d651bfefa9207b35e508716466359bae8ef"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.turtle.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/turtledotxyz"
+    ],
+    "chat": [
+      "https://discord.com/invite/turtlexyz"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd",
+      "https://bscscan.com/token/0x66fD8de541c0594b4DccdFc13Bf3a390E50d3Afd",
+      "https://lineascan.build/token/0x56aa6d651bfefa9207b35e508716466359bae8ef"
+    ],
+    "technical_doc": [
+      "https://docs.turtle.xyz/resources/whitepapers"
+    ],
+    "source_code": [
+      "https://github.com/turtle-dao"
+    ],
+    "announcement": [
+      "https://x.com/turtledotxyz/status/1972632386845237344"
+    ]
+  },
+  "added": "2025-10-13T07:11:59.000Z",
+  "supply": {
+    "circulating": 154700000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

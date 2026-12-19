@@ -1,0 +1,49 @@
+{
+  "id": 38892,
+  "symbol": "STABLE",
+  "name": "Stable",
+  "slug": "stable",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "Payments"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x011EBe7d75E2C9D1E0bD0be0bEf5C36f0A90075F"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.stable.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/stable"
+    ],
+    "message_board": [
+      "https://blog.stable.xyz/"
+    ],
+    "chat": [
+      "https://discord.gg/stablexyz",
+      "https://t.me/stablechainofficial"
+    ],
+    "explorer": [
+      "https://stablescan.xyz/token/0x0000000000000000000000000000000000001003",
+      "https://bscscan.com/token/0x011EBe7d75E2C9D1E0bD0be0bEf5C36f0A90075F"
+    ],
+    "technical_doc": [
+      "https://www.stable.xyz/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/stablelabs/stable"
+    ]
+  },
+  "added": "2025-11-06T14:24:37.000Z",
+  "supply": {
+    "circulating": 18000000000,
+    "total": 100000000000
+  }
+}

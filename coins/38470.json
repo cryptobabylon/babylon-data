@@ -1,0 +1,48 @@
+{
+  "id": 38470,
+  "symbol": "GIGGLE",
+  "name": "Giggle Fund",
+  "slug": "giggle-fund",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x20d6015660b3fe52e6690a889b5C51F69902cE0e"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://giggletoken.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/GiggleFundBSC"
+    ],
+    "message_board": [
+      "https://x.com/i/communities/1969807538154811438/about"
+    ],
+    "chat": [
+      "https://t.me/GigglefundBSC",
+      "https://t.me/giggle_cto_bsc"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x20d6015660b3fe52e6690a889b5c51f69902ce0e"
+    ],
+    "announcement": [
+      "https://x.com/GiggleFundBSC/"
+    ]
+  },
+  "added": "2025-09-22T04:35:26.000Z",
+  "supply": {
+    "circulating": 985823.02909293,
+    "total": 985823.02909293,
+    "max": 985823.02909293
+  }
+}

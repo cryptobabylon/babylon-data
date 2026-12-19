@@ -1,0 +1,66 @@
+{
+  "id": 3978,
+  "symbol": "CHR",
+  "name": "Chromia",
+  "slug": "chromia",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Enterprise Solutions",
+      "Gaming",
+      "Web3"
+    ],
+    "platform": [
+      "Chromia Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8a2279d4a90b6fe1c4b30fa660cc9f926797baa2"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xf9CeC8d50f6c8ad3Fb6dcCEC577e05aA32B224FE"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://chromia.com/",
+      "https://vault.chromia.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Chromia"
+    ],
+    "message_board": [
+      "https://blog.chromia.com/"
+    ],
+    "chat": [
+      "https://t.me/hellochromia"
+    ],
+    "facebook": [
+      "https://www.facebook.com/teamchromia"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x8a2279d4a90b6fe1c4b30fa660cc9f926797baa2",
+      "https://ethplorer.io/address/0x8a2279d4a90b6fe1c4b30fa660cc9f926797baa2",
+      "https://explorer.chromia.com/Mainnet"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Teamchromia"
+    ],
+    "technical_doc": [
+      "https://chromia.com/documents/Chromia-_-Platform-white-paper2019.pdf"
+    ],
+    "source_code": [
+      "https://bitbucket.org/chromawallet/"
+    ]
+  },
+  "added": "2019-05-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 978064789,
+    "total": 978064789,
+    "max": 978064789
+  }
+}

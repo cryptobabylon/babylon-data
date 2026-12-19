@@ -1,0 +1,49 @@
+{
+  "id": 28324,
+  "symbol": "DYDX",
+  "name": "dYdX",
+  "slug": "dydx-chain",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Osmosis",
+      "address": "ibc/831F0B1BBB1D08A2B75311892876D71565478C532967545476DF4C2D7492E48C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dydx.trade/?utm_source=cmc&utm_medium=media&utm_campaign=cmc-feed"
+    ],
+    "twitter": [
+      "https://twitter.com/dYdX"
+    ],
+    "message_board": [
+      "https://dydx.forum/"
+    ],
+    "chat": [
+      "https://discord.com/invite/dydx"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/osmosis/assets/ibc/831F0B1BBB1D08A2B75311892876D71565478C532967545476DF4C2D7492E48C",
+      "https://www.mintscan.io/dydx/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/dydxprotocol"
+    ],
+    "technical_doc": [
+      "https://docs.dydx.community/dydx-token-migration/start-here/introduction"
+    ],
+    "source_code": [
+      "https://github.com/dydxfoundation/"
+    ],
+    "announcement": [
+      "https://dydx.foundation/blog"
+    ]
+  },
+  "added": "2021-08-03T00:00:00.000Z",
+  "supply": {
+    "circulating": 846094216.4335754,
+    "total": 958342962.317931,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": 9285,
+  "symbol": "MOVR",
+  "name": "Moonriver",
+  "slug": "moonriver",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Moonriver Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://moonbeam.network/networks/moonriver/",
+      "https://moonbeam.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/MoonriverNW"
+    ],
+    "message_board": [
+      "https://medium.com/moonbeam-network"
+    ],
+    "chat": [
+      "https://t.me/Moonbeam_Official",
+      "https://discord.gg/amTRXQ9ZpW"
+    ],
+    "explorer": [
+      "https://moonriver.moonscan.io/",
+      "https://moonriver.subscan.io/"
+    ],
+    "technical_doc": [
+      "https://docs.moonbeam.network/"
+    ],
+    "source_code": [
+      "https://github.com/moonbeam-foundation/moonbeam"
+    ],
+    "announcement": [
+      "https://moonbeam.network/news/"
+    ]
+  },
+  "added": "2021-04-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 12568389,
+    "total": 12568389
+  }
+}

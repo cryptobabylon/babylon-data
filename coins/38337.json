@@ -1,0 +1,76 @@
+{
+  "id": 38337,
+  "symbol": "0G",
+  "name": "0G",
+  "slug": "zero-gravity",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "Data Provenance",
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4C1Dab3Be86347977F3DfC4b9688224ef2272939"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x2C2d4d99F95643C8EC2EbD1d73a6Fd0273068B1e"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x32003CC8357938bCF615c1222a349c58f2B30698"
+    },
+    {
+      "chain": "Base",
+      "address": "0x23cd099eB438CcA50349EE2BC809196b1ae00861"
+    },
+    {
+      "chain": "Solana",
+      "address": "gNyJyS9pQt33o4y4L3gdWZAF2XHgPrCBRQuaiCZStMe"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.0gfoundation.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/0g_foundation"
+    ],
+    "message_board": [
+      "https://0g.ai/blog",
+      "https://0g.ai/research"
+    ],
+    "chat": [
+      "https://discord.com/invite/0glabs",
+      "https://t.me/web3_0glabs"
+    ],
+    "explorer": [
+      "https://chainscan.0g.ai/",
+      "https://bscscan.com/token/0x2C2d4d99F95643C8EC2EbD1d73a6Fd0273068B1e",
+      "https://etherscan.io/token/0x4C1Dab3Be86347977F3DfC4b9688224ef2272939",
+      "https://basescan.org/token/0x23cd099eB438CcA50349EE2BC809196b1ae00861",
+      "https://solscan.io/token/gNyJyS9pQt33o4y4L3gdWZAF2XHgPrCBRQuaiCZStMe"
+    ],
+    "reddit": [
+      "https://reddit.com/r/0GLabs"
+    ],
+    "technical_doc": [
+      "https://cdn.jsdelivr.net/gh/0glabs/0g-doc/static/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/0glabs"
+    ],
+    "announcement": [
+      "https://0g.ai/blog/how-0g-unlocks-token-release-schedule-and-vesting-explained"
+    ]
+  },
+  "added": "2025-09-10T06:05:00.000Z",
+  "supply": {
+    "circulating": 600073664.01,
+    "total": 1090000000
+  }
+}

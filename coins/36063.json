@@ -1,0 +1,67 @@
+{
+  "id": 36063,
+  "symbol": "BR",
+  "name": "Bedrock",
+  "slug": "bedrock-dao",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Bera Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xff7d6a96ae471bbcd7713af9cb1feeb16cf56b41"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x9B61879e91a0b1322F3d61c23Aaf936231882096"
+    },
+    {
+      "chain": "Base",
+      "address": "0xd6122ddADa244913521F3d62006eaF756c157660"
+    },
+    {
+      "chain": "Bera Chain",
+      "address": "0xd352dc6e5f0c45e2f2b38eb5565eb286a1ea4087"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bedrockdao.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Bedrock_DeFi"
+    ],
+    "message_board": [
+      "https://mirror.xyz/0xF3c0C25090ae1458FC152947Aab57253cB8E0F0F"
+    ],
+    "chat": [
+      "https://t.me/Bedrock_Official",
+      "https://discord.gg/ArAY7n5Zpa"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xff7d6a96ae471bbcd7713af9cb1feeb16cf56b41",
+      "https://app.nansen.ai/token-god-mode?chain=bnb&tab=transactions&tokenAddress=0xff7d6a96ae471bbcd7713af9cb1feeb16cf56b41"
+    ],
+    "technical_doc": [
+      "https://docs.bedrockdao.com/"
+    ],
+    "source_code": [
+      "https://github.com/Bedrock-Technology/BR"
+    ],
+    "announcement": [
+      "https://x.com/Bedrock_DeFi/status/1901201572841017458"
+    ]
+  },
+  "added": "2025-03-19T01:52:05.000Z",
+  "supply": {
+    "circulating": 301666666,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

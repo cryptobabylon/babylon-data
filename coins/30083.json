@@ -1,0 +1,58 @@
+{
+  "id": 30083,
+  "symbol": "ATH",
+  "name": "Aethir",
+  "slug": "aethir",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xc87b37a581ec3257b734886d9d3a581f5a9d056c"
+    },
+    {
+      "chain": "Solana",
+      "address": "Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.aethir.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/AethirCloud"
+    ],
+    "chat": [
+      "https://discord.com/invite/aethircloud"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b",
+      "https://solscan.io/token/Dm5BxyMetG3Aq5PaG1BrG7rBYqEMtnkjvPNMExfacVk7",
+      "https://arbiscan.io/token/0xc87b37a581ec3257b734886d9d3a581f5a9d056c"
+    ],
+    "technical_doc": [
+      "https://aethir.gitbook.io/aethir/ljvx8d8ee4ElPliP31K1"
+    ]
+  },
+  "added": "2024-06-12T02:20:00.000Z",
+  "supply": {
+    "circulating": 20128764593,
+    "total": 42000000000,
+    "max": 42000000000
+  }
+}

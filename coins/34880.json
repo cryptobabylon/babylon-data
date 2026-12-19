@@ -1,0 +1,44 @@
+{
+  "id": 34880,
+  "symbol": "ALCH",
+  "name": "Alchemist AI",
+  "slug": "alchemist-ai",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ],
+    "industry": [
+      "DeSci"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.alchemistai.app/"
+    ],
+    "twitter": [
+      "https://twitter.com/alchemistAIapp"
+    ],
+    "chat": [
+      "https://t.me/merlin_alchAI"
+    ],
+    "explorer": [
+      "https://solscan.io/token/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump"
+    ],
+    "technical_doc": [
+      "https://docs.alchemistai.app/docs"
+    ]
+  },
+  "added": "2024-12-26T08:47:25.000Z",
+  "supply": {
+    "circulating": 850000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

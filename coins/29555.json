@@ -1,0 +1,53 @@
+{
+  "id": 29555,
+  "symbol": "PORTAL",
+  "name": "Portal",
+  "slug": "portal-gaming",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1bbe973bef3a977fc51cbed703e8ffdefe001fed"
+    },
+    {
+      "chain": "Solana",
+      "address": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5"
+    },
+    {
+      "chain": "Base",
+      "address": "0x0FfebC403F2d3dd9EA5501ca03916E98967aCB2D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.portalgaming.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Portalcoin"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x1bbe973bef3a977fc51cbed703e8ffdefe001fed",
+      "https://solscan.io/token/FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5",
+      "https://basescan.org/token/0x0FfebC403F2d3dd9EA5501ca03916E98967aCB2D"
+    ],
+    "technical_doc": [
+      "https://portalcoin.xyz/whitepaper"
+    ]
+  },
+  "added": "2024-02-21T08:01:46.000Z",
+  "supply": {
+    "circulating": 873791795.3811152,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

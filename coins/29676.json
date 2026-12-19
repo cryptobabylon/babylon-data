@@ -1,0 +1,47 @@
+{
+  "id": 29676,
+  "symbol": "AEVO",
+  "name": "Aevo",
+  "slug": "aevo",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xB528edBef013aff855ac3c50b381f253aF13b997"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.aevo.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/aevoxyz"
+    ],
+    "message_board": [
+      "https://aevo.mirror.xyz/"
+    ],
+    "chat": [
+      "https://discord.gg/aevo"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xB528edBef013aff855ac3c50b381f253aF13b997"
+    ],
+    "technical_doc": [
+      "https://docs.aevo.xyz"
+    ],
+    "source_code": [
+      "https://github.com/aevoxyz"
+    ]
+  },
+  "added": "2024-03-07T06:26:50.000Z",
+  "supply": {
+    "circulating": 932701806.9314295,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

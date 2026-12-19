@@ -1,0 +1,66 @@
+{
+  "id": 32452,
+  "symbol": "MOVE",
+  "name": "Movement",
+  "slug": "movement",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Movement Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3073f7aAA4DB83f95e9FFf17424F71D4751a3073"
+    },
+    {
+      "chain": "Base",
+      "address": "0x3073f7aaa4db83f95e9fff17424f71d4751a3073"
+    },
+    {
+      "chain": "Movement Network",
+      "address": "0x1::aptos_coin::AptosCoin"
+    },
+    {
+      "chain": "Hyperliquid",
+      "address": "0xedfb8d993ee8cb935338601d8673dfcf"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.movementnetwork.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/movementfdn"
+    ],
+    "message_board": [
+      "https://www.movementnetwork.xyz/blog"
+    ],
+    "chat": [
+      "https://t.me/movementlabsxyz",
+      "https://discord.com/invite/movementlabsxyz"
+    ],
+    "explorer": [
+      "https://explorer.movementlabs.xyz/coin/0x1::aptos_coin::AptosCoin?network=mainnet",
+      "https://etherscan.io/token/0x3073f7aAA4DB83f95e9FFf17424F71D4751a3073",
+      "https://basescan.org/address/0x3073f7aaa4db83f95e9fff17424f71d4751a3073",
+      "https://hyperevmscan.io/address/0x3073f7aaa4db83f95e9fff17424f71d4751a3073"
+    ],
+    "technical_doc": [
+      "https://docs.movementnetwork.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/movementlabsxyz/"
+    ],
+    "announcement": [
+      "https://x.com/movementfdn"
+    ]
+  },
+  "added": "2024-07-29T03:27:27.000Z",
+  "supply": {
+    "circulating": 4989583333,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

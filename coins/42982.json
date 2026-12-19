@@ -1,0 +1,51 @@
+{
+  "id": 42982,
+  "symbol": "STRN",
+  "name": "Saturn",
+  "slug": "saturn-foundation",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x72934CD27C70F69C55371EE5C744b27A758882E2"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://saturn.credit/"
+    ],
+    "twitter": [
+      "https://twitter.com/saturn_credit"
+    ],
+    "chat": [
+      "https://t.me/+5JnV-oTxzpFlNjlh",
+      "https://discord.com/invite/A8MdmCwha2"
+    ],
+    "explorer": [
+      "https://etherscan.io/address/0x72934CD27C70F69C55371EE5C744b27A758882E2",
+      "https://bscscan.com/token/0x9b0189b80c7041c98ce354531e039b8f0fa7258d"
+    ],
+    "technical_doc": [
+      "https://drive.google.com/drive/folders/1VOeFXq4n-zMa5Tepf4i2qQd_L0jbKjhA?usp=sharing"
+    ],
+    "source_code": [
+      "https://github.com/saturn-organization"
+    ]
+  },
+  "added": "2026-12-02T06:39:21.000Z",
+  "supply": {
+    "circulating": 155000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

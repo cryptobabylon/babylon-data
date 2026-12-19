@@ -1,0 +1,48 @@
+{
+  "id": 42642,
+  "symbol": "PREDICT",
+  "name": "Predict.fun",
+  "slug": "predict-fun",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gambling"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8888cef3923385c7f90ade66d09f41fb16668888"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://predict.fun"
+    ],
+    "twitter": [
+      "https://twitter.com/predictdotfun"
+    ],
+    "chat": [
+      "https://discord.com/invite/predictdotfun",
+      "https://t.me/predictzh"
+    ],
+    "explorer": [
+      "https://bscscan.com/address/0x8888cef3923385c7f90ade66d09f41fb16668888"
+    ],
+    "source_code": [
+      "https://github.com/PredictDotFun/"
+    ],
+    "announcement": [
+      "https://discord.com/invite/predictdotfun"
+    ]
+  },
+  "added": "2026-10-21T17:03:00.000Z",
+  "supply": {
+    "circulating": 160000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": 33093,
+  "symbol": "MOODENG",
+  "name": "Moo Deng (moodengsol.com)",
+  "slug": "moo-deng-solana",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.moodengsol.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/MooDengSOL"
+    ],
+    "explorer": [
+      "https://solscan.io/token/ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY"
+    ]
+  },
+  "added": "2024-09-21T02:09:39.000Z",
+  "supply": {
+    "circulating": 989971791.17,
+    "total": 989971791.17,
+    "max": 989971791.17
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 40980,
+  "symbol": "DOS",
+  "name": "DAPPOS",
+  "slug": "dappos",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x951f086a127e280724fd93ccc543f65065afeb5e"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xb0f09ea9ae0515c3551080d4a745c8115aa30e37"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dappos.com"
+    ],
+    "twitter": [
+      "https://twitter.com/dappOS_com"
+    ],
+    "message_board": [
+      "https://medium.com/@dappos.com"
+    ],
+    "chat": [
+      "https://t.me/DapposOfficial",
+      "https://discord.com/invite/Uk9GJJZXur"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x951f086a127e280724fd93ccc543f65065afeb5e"
+    ],
+    "technical_doc": [
+      "https://dappos.gitbook.io/docs/"
+    ],
+    "source_code": [
+      "https://github.com/DappOSDao/"
+    ],
+    "announcement": [
+      "https://x.com/dappOS_com"
+    ]
+  },
+  "added": "2026-08-06T12:44:08.000Z",
+  "supply": {
+    "circulating": 200000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

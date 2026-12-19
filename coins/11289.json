@@ -1,0 +1,70 @@
+{
+  "id": 11289,
+  "symbol": "SPELL",
+  "name": "Spell Token",
+  "slug": "spell-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Fantom Ecosystem",
+      "Olympus Pro Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x090185f2135308bad17527004364ebcc2d37e5f6"
+    },
+    {
+      "chain": "Fantom",
+      "address": "0x468003b688943977e6130f4f68f23aad939a1040"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xCE1bFFBD5374Dac86a2893119683F4911a2F7814"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x3e6648c5a70a150a88bce65f4ad4d506fe15d2af"
+    },
+    {
+      "chain": "Solana",
+      "address": "BCsFXYm81iqXyYmrLKgAp3AePcgLHnirb8FjTs6sjM7U"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://abracadabra.money/"
+    ],
+    "twitter": [
+      "https://twitter.com/MIM_Spell"
+    ],
+    "message_board": [
+      "https://abracadabramoney.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/mim"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x090185f2135308bad17527004364ebcc2d37e5f6",
+      "https://solscan.io/token/BCsFXYm81iqXyYmrLKgAp3AePcgLHnirb8FjTs6sjM7U",
+      "https://ftmscan.com/token/0x468003b688943977e6130f4f68f23aad939a1040",
+      "https://avascan.info/blockchain/c/address/0xCE1bFFBD5374Dac86a2893119683F4911a2F7814/token"
+    ],
+    "technical_doc": [
+      "https://docs.abracadabra.money/"
+    ],
+    "source_code": [
+      "https://github.com/Abracadabra-money"
+    ]
+  },
+  "added": "2021-08-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 195241050264.79446,
+    "total": 196008739620
+  }
+}

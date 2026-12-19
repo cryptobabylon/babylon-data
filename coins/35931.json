@@ -1,0 +1,53 @@
+{
+  "id": 35931,
+  "symbol": "ZORA",
+  "name": "ZORA",
+  "slug": "zora",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Communications & Social Media"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x1111111111166b7fe7bd91427724b487980afc69"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zora.co/"
+    ],
+    "twitter": [
+      "https://twitter.com/zora"
+    ],
+    "message_board": [
+      "https://x.com/ZORAengineering"
+    ],
+    "chat": [
+      "https://x.com/ZORAengineering"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x1111111111166b7fe7bd91427724b487980afc69"
+    ],
+    "technical_doc": [
+      "https://github.com/ourzora/zora-token"
+    ],
+    "source_code": [
+      "https://github.com/ourzora"
+    ],
+    "announcement": [
+      "https://zora.co/writings/the-ticker-is-zora"
+    ]
+  },
+  "added": "2025-03-04T04:17:05.000Z",
+  "supply": {
+    "circulating": 4469999999,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

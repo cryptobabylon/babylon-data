@@ -1,0 +1,76 @@
+{
+  "id": 4846,
+  "symbol": "KAVA",
+  "name": "Kava",
+  "slug": "kava",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Web3"
+    ],
+    "platform": [
+      "Kava Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0C356B7fD36a5357E5A017EF11887ba100C9AB76"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9BAFC8d4b487cEBff201721702507a3E2C67ad79"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x87D32F2C0A3D6D091772890C81E321026454a125"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/57AA1A70A4BC9769C525EBF6386F7A21536E04A79D62E1981EFCEF9428EBB205"
+    },
+    {
+      "chain": "Kava",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.kava.io/",
+      "https://app.kava.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/KAVA_CHAIN"
+    ],
+    "message_board": [
+      "https://medium.com/kava-labs"
+    ],
+    "chat": [
+      "https://t.me/kavalabs",
+      "https://discord.com/invite/q6QuanE4bx"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/kava",
+      "https://kava.bigdipper.live",
+      "https://explorer.binance.org/asset/KAVA-10C",
+      "https://kavascan.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/kava_platform/"
+    ],
+    "technical_doc": [
+      "https://docsend.com/view/gwbwpc3"
+    ],
+    "source_code": [
+      "https://github.com/kava-labs"
+    ],
+    "announcement": [
+      "https://medium.com/kava-labs"
+    ]
+  },
+  "added": "2019-10-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 1082846736,
+    "total": 1082846736
+  }
+}

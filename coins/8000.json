@@ -1,0 +1,73 @@
+{
+  "id": 8000,
+  "symbol": "LDO",
+  "name": "Lido DAO",
+  "slug": "lido-dao",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Terra Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x5a98fcbea516cf06857215779fd812ca3bef1b32"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x986854779804799C1d68867F5E03e601E781e41b"
+    },
+    {
+      "chain": "Solana",
+      "address": "HZRCwxP2Vq9PCpPXooayhJ2bxTpo5xfpQrwB1svh332p"
+    },
+    {
+      "chain": "Terra Classic",
+      "address": "terra1jxypgnfa07j6w92wazzyskhreq2ey2a5crgt6z"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x13Ad51ed4F1B7e9Dc168d8a00cB3f4dDD85EfA60"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://lido.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/lidofinance"
+    ],
+    "message_board": [
+      "https://blog.lido.fi/"
+    ],
+    "chat": [
+      "https://t.me/lidofinance",
+      "https://discord.gg/vgdPfhZ"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x5a98fcbea516cf06857215779fd812ca3bef1b32",
+      "https://solscan.io/token/HZRCwxP2Vq9PCpPXooayhJ2bxTpo5xfpQrwB1svh332p",
+      "https://www.oklink.com/eth/token/0x5A98FcBEA516Cf06857215779Fd812CA3beF1B32",
+      "https://explorer.solana.com/address/HZRCwxP2Vq9PCpPXooayhJ2bxTpo5xfpQrwB1svh332p"
+    ],
+    "reddit": [
+      "https://reddit.com/r/lidofinance"
+    ],
+    "technical_doc": [
+      "https://lido.fi/static/Lido:Ethereum-Liquid-Staking.pdf"
+    ],
+    "source_code": [
+      "https://github.com/lidofinance"
+    ]
+  },
+  "added": "2020-12-15T00:00:00.000Z",
+  "supply": {
+    "circulating": 822924517.8454174,
+    "total": 1000000000
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": 1637,
+  "symbol": "RLC",
+  "name": "iExec RLC",
+  "slug": "rlc",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketing",
+      "Art",
+      "Marketplace",
+      "Services",
+      "Communications & Social Media",
+      "AI & Big Data",
+      "Enterprise Solutions",
+      "Distributed Computing",
+      "Content Creation",
+      "Filesharing",
+      "Payments",
+      "Research",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x607f4c5bb672230e8672085532f7e901544a7375"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xe649e6a1F2afc63ca268C2363691ceCAF75CF47C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://iex.ec/",
+      "https://docs.iex.ec/"
+    ],
+    "twitter": [
+      "https://twitter.com/iEx_ec"
+    ],
+    "message_board": [
+      "https://www.iex.ec/blog"
+    ],
+    "chat": [
+      "https://t.me/iexec_rlc_official",
+      "https://discord.com/invite/suKYHguMdK",
+      "https://warpcast.com/iexec"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x607F4C5BB672230e8672085532f7e901544a7375",
+      "https://arbiscan.io/token/0xe649e6a1F2afc63ca268C2363691ceCAF75CF47C"
+    ],
+    "reddit": [
+      "https://reddit.com/r/iexec"
+    ],
+    "technical_doc": [
+      "https://docs.iex.ec/"
+    ],
+    "source_code": [
+      "https://github.com/iExecBlockchainComputing"
+    ],
+    "announcement": [
+      "https://t.me/iexec_announcements"
+    ]
+  },
+  "added": "2017-04-20T00:00:00.000Z",
+  "supply": {
+    "circulating": 86999784.9868455,
+    "total": 86999784.9868455,
+    "max": 86999784.9868455
+  }
+}

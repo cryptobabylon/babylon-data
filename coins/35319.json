@@ -1,0 +1,49 @@
+{
+  "id": 35319,
+  "symbol": "ANIME",
+  "name": "Animecoin",
+  "slug": "anime",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Entertainment"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x37a645648df29205c6261289983fb04ecd70b4b3"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x4dc26fc5854e7648a064a4abd590bbe71724c277"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.anime.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/Animecoin"
+    ],
+    "chat": [
+      "https://discord.com/invite/azuki"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4dc26fc5854e7648a064a4abd590bbe71724c277",
+      "https://arbiscan.io/token/0x37a645648df29205c6261289983fb04ecd70b4b3"
+    ],
+    "source_code": [
+      "https://github.com/chiru-labs-org/anime-erc20"
+    ]
+  },
+  "added": "2025-01-23T14:00:00.000Z",
+  "supply": {
+    "circulating": 5538604656,
+    "total": 10000000000
+  }
+}

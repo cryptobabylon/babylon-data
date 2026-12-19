@@ -1,0 +1,50 @@
+{
+  "id": 10052,
+  "symbol": "GTC",
+  "name": "Gitcoin",
+  "slug": "gitcoin",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Near Protocol Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xde30da39c46104798bb5aa3fe8b9e0e1f348163f"
+    },
+    {
+      "chain": "Near",
+      "address": "de30da39c46104798bb5aa3fe8b9e0e1f348163f.factory.bridge.near"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://gitcoin.co/"
+    ],
+    "twitter": [
+      "https://twitter.com/gitcoin"
+    ],
+    "chat": [
+      "https://discord.com/invite/gitcoin"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xde30da39c46104798bb5aa3fe8b9e0e1f348163f",
+      "https://ethplorer.io/address/0xde30da39c46104798bb5aa3fe8b9e0e1f348163f",
+      "https://nearblocks.io/token/de30da39c46104798bb5aa3fe8b9e0e1f348163f.factory.bridge.near"
+    ],
+    "reddit": [
+      "https://reddit.com/r/gitcoincommunity"
+    ]
+  },
+  "added": "2021-05-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 87491501.9042429,
+    "total": 100000000
+  }
+}

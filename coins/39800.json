@@ -1,0 +1,61 @@
+{
+  "id": 39800,
+  "symbol": "OPG",
+  "name": "OpenGradient",
+  "slug": "opengradient",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5feCcD17C393CaF1001D18164236A37E731FCb9d"
+    },
+    {
+      "chain": "Base",
+      "address": "0xFbC2051AE2265686a469421b2C5A2D5462FbF5eB"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.opengradient.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/opengradient"
+    ],
+    "message_board": [
+      "https://medium.com/@opengradient"
+    ],
+    "chat": [
+      "https://discord.com/invite/2t5sx5BCpB"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0xFbC2051AE2265686a469421b2C5A2D5462FbF5eB",
+      "https://bscscan.com/token/0x5feCcD17C393CaF1001D18164236A37E731FCb9d"
+    ],
+    "technical_doc": [
+      "https://docs.opengradient.ai/"
+    ],
+    "source_code": [
+      "https://github.com/OpenGradient"
+    ],
+    "announcement": [
+      "https://x.com/OpenGradient/status/2046506458892972455?s=20"
+    ]
+  },
+  "added": "2026-03-23T15:17:41.000Z",
+  "supply": {
+    "circulating": 246156249.71,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

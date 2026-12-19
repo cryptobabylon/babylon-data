@@ -1,0 +1,60 @@
+{
+  "id": 36645,
+  "symbol": "XPL",
+  "name": "Plasma",
+  "slug": "plasma-xpl",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Payments"
+    ],
+    "platform": [
+      "Bitcoin Ecosystem",
+      "Plasma Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Plasma",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x405FBc9004D857903bFD6b3357792D71a50726b0"
+    },
+    {
+      "chain": "Solana",
+      "address": "XPLTrL1ZH3tZJBdFWbbtrNjK9qoqZWfuhQJnXibbdfT"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.plasma.to/"
+    ],
+    "twitter": [
+      "https://twitter.com/Plasma"
+    ],
+    "message_board": [
+      "https://www.plasma.to/insights"
+    ],
+    "chat": [
+      "https://discord.com/invite/plasmafdn"
+    ],
+    "explorer": [
+      "https://plasmascan.to/",
+      "https://bscscan.com/token/0x405FBc9004D857903bFD6b3357792D71a50726b0",
+      "https://solscan.io/token/XPLTrL1ZH3tZJBdFWbbtrNjK9qoqZWfuhQJnXibbdfT"
+    ],
+    "technical_doc": [
+      "https://docs.plasma.to/"
+    ],
+    "announcement": [
+      "https://www.plasma.to/insights"
+    ]
+  },
+  "added": "2025-09-25T11:30:00.000Z",
+  "supply": {
+    "circulating": 4988888888.8889,
+    "total": 10000000000
+  }
+}

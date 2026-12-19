@@ -1,0 +1,56 @@
+{
+  "id": 38231,
+  "symbol": "MMT",
+  "name": "Momentum",
+  "slug": "momentum-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xac246674dd88dd08f9c6dd0ab5e2115988bff34a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.mmt.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/MMTFinance"
+    ],
+    "message_board": [
+      "https://mmtfinance.medium.com/"
+    ],
+    "chat": [
+      "https://discord.com/invite/mmtfinance",
+      "https://t.me/mmtfinance"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT",
+      "https://bscscan.com/token/0xac246674dd88dd08f9c6dd0ab5e2115988bff34a"
+    ],
+    "technical_doc": [
+      "https://docs.mmt.finance/"
+    ],
+    "source_code": [
+      "https://github.com/mmt-finance/clmm-sdk"
+    ],
+    "announcement": [
+      "https://x.com/MMTFinance/articles"
+    ]
+  },
+  "added": "2025-08-29T04:02:20.000Z",
+  "supply": {
+    "circulating": 204095424,
+    "total": 1000000000
+  }
+}

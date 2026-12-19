@@ -1,0 +1,64 @@
+{
+  "id": 36277,
+  "symbol": "BTR",
+  "name": "Bitlayer",
+  "slug": "bitlayer",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6C76dE483F1752Ac8473e2B4983A873991e70dA7"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfed13d0c40790220fbde712987079eda1ed75c51"
+    },
+    {
+      "chain": "Bitlayer",
+      "address": "0x0e4cf4affdb72b39ea91fa726d291781cbd020bf"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bitlayer.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/BitLayerLabs"
+    ],
+    "message_board": [
+      "https://blog.bitlayer.org/",
+      "https://medium.com/@Bitlayer"
+    ],
+    "chat": [
+      "https://t.me/bitlayerofficial",
+      "https://discord.com/invite/bitlayer"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6C76dE483F1752Ac8473e2B4983A873991e70dA7",
+      "https://www.btrscan.com/token/0x0e4cf4affdb72b39ea91fa726d291781cbd020bf?tab=Transfers",
+      "https://bscscan.com/token/0xfed13d0c40790220fbde712987079eda1ed75c51"
+    ],
+    "technical_doc": [
+      "https://docs.bitlayer.org/docs/Learn/Introduction"
+    ],
+    "source_code": [
+      "https://github.com/bitlayer-org"
+    ],
+    "announcement": [
+      "https://blog.bitlayer.org/?types=audio"
+    ]
+  },
+  "added": "2025-04-16T06:10:54.000Z",
+  "supply": {
+    "circulating": 333285907,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

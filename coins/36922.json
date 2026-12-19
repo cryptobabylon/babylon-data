@@ -1,0 +1,60 @@
+{
+  "id": 36922,
+  "symbol": "H",
+  "name": "Humanity",
+  "slug": "humanity-protocol",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Identity"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xE76c5b78f93909d34404E9eb4C1f19e7582a5dE1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.humanity.org/",
+      "https://drive.google.com/file/d/1VutrqjTF8pFYzYCst87a29HmPsXZNjCJ/view?usp=drive_link"
+    ],
+    "twitter": [
+      "https://twitter.com/Humanityprot"
+    ],
+    "message_board": [
+      "https://www.humanity.org/blog"
+    ],
+    "chat": [
+      "https://x.com/Humanityprot"
+    ],
+    "facebook": [
+      "https://www.facebook.com/notapplicable"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xE76c5b78f93909d34404E9eb4C1f19e7582a5dE1"
+    ],
+    "reddit": [
+      "https://reddit.com/r/notapplicable"
+    ],
+    "technical_doc": [
+      "https://humanity-protocol.gitbook.io/humanity-protocol"
+    ],
+    "source_code": [
+      "https://github.com/humanity-org/hp-basic-token/tree/master"
+    ],
+    "announcement": [
+      "https://www.humanity.org/blog/humanity-protocol-acquires-moongate-to-accelerate-real-world-adoption-of-decentralized-identity"
+    ]
+  },
+  "added": "2025-06-23T03:36:52.000Z",
+  "supply": {
+    "circulating": 2114264716.5181122,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

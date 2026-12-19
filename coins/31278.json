@@ -1,0 +1,40 @@
+{
+  "id": 31278,
+  "symbol": "DRIFT",
+  "name": "Drift",
+  "slug": "drift",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.drift.trade/"
+    ],
+    "twitter": [
+      "https://twitter.com/DriftProtocol"
+    ],
+    "chat": [
+      "https://discord.com/invite/95kByNnDy5"
+    ],
+    "explorer": [
+      "https://solscan.io/token/DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7"
+    ],
+    "technical_doc": [
+      "https://docs.drift.trade/"
+    ]
+  },
+  "added": "2024-05-16T07:44:32.000Z",
+  "supply": {
+    "circulating": 611515824.085346,
+    "total": 1000000000
+  }
+}

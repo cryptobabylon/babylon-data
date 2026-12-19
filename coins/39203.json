@@ -1,0 +1,43 @@
+{
+  "id": 39203,
+  "symbol": "ESIM",
+  "name": "Depinsim",
+  "slug": "depinsim",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7765A659C5b0cFBFD9fbc2Ef2298b75a598F2d2D"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.depinsim.com/",
+      "https://flashsale.depinsim.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/depinsim"
+    ],
+    "chat": [
+      "https://t.me/DepinSimBot?profile",
+      "https://t.me/depinsimchat"
+    ],
+    "explorer": [
+      "https://bscscan.com/address/0x7765A659C5b0cFBFD9fbc2Ef2298b75a598F2d2D"
+    ],
+    "technical_doc": [
+      "https://docs.depinsim.com/"
+    ]
+  },
+  "added": "2026-01-04T14:03:09.000Z",
+  "supply": {
+    "circulating": 134500000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

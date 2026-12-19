@@ -1,0 +1,59 @@
+{
+  "id": 5824,
+  "symbol": "SLP",
+  "name": "Smooth Love Potion",
+  "slug": "smooth-love-potion",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Ronin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ronin",
+      "address": "0xa8754b9fa15fc18bb59458815510e40a12cd2014"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xCC8Fa225D80b9c7D42F96e9570156c65D6cAAa25"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x070a08BeEF8d36734dD67A491202fF35a6A16d97"
+    },
+    {
+      "chain": "Solana",
+      "address": "4hpngEp1v3CXpeKB81Gw4sv7YvwUVRKvY3SGag9ND8Q4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://axieinfinity.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/AxieInfinity"
+    ],
+    "message_board": [
+      "https://medium.com/@AxieInfinity"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xCC8Fa225D80b9c7D42F96e9570156c65D6cAAa25",
+      "https://solscan.io/token/4hpngEp1v3CXpeKB81Gw4sv7YvwUVRKvY3SGag9ND8Q4"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AxieInfinity"
+    ]
+  },
+  "added": "2020-07-08T00:00:00.000Z",
+  "supply": {
+    "circulating": 36339980070,
+    "total": 36339980070
+  }
+}

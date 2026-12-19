@@ -1,0 +1,41 @@
+{
+  "id": 33280,
+  "symbol": "CHEEMS",
+  "name": "Cheems (cheems.pet)",
+  "slug": "cheems-pet",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0df0587216a4a1bb7d5082fdc491d93d2dd4b413"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cheems.pet/"
+    ],
+    "twitter": [
+      "https://twitter.com/LordCheems_bsc"
+    ],
+    "chat": [
+      "https://t.me/LordCheems_Bsc"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x0df0587216a4a1bb7d5082fdc491d93d2dd4b413"
+    ]
+  },
+  "added": "2024-10-03T03:58:19.000Z",
+  "supply": {
+    "circulating": 187495034775398,
+    "total": 203672952644644.2,
+    "max": 203672960023058
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 34103,
+  "symbol": "AIXBT",
+  "name": "aixbt",
+  "slug": "aixbt",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x0D37aF9D8AE74F35F3A38bD2a08FcB29890Ca6d2"
+    },
+    {
+      "chain": "Solana",
+      "address": "14zP2ToQ79XWvc7FQpm4bRnp9d6Mp1rFfsUW3gpLcRX"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aixbt.tech"
+    ],
+    "twitter": [
+      "https://twitter.com/aixbt_agent"
+    ],
+    "message_board": [
+      "https://aixbt.substack.com"
+    ],
+    "chat": [
+      "https://t.me/aixbtportal"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x0D37aF9D8AE74F35F3A38bD2a08FcB29890Ca6d2",
+      "https://solscan.io/token/14zP2ToQ79XWvc7FQpm4bRnp9d6Mp1rFfsUW3gpLcRX",
+      "https://basescan.org/token/0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825"
+    ],
+    "technical_doc": [
+      "https://aixbt-labs.gitbook.io/v1"
+    ],
+    "announcement": [
+      "https://x.com/aixbt_labs"
+    ]
+  },
+  "added": "2024-11-20T08:37:44.000Z",
+  "supply": {
+    "circulating": 998914867.3841392,
+    "total": 998914867.3841392,
+    "max": 1000000000
+  }
+}

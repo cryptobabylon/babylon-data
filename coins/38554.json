@@ -1,0 +1,70 @@
+{
+  "id": 38554,
+  "symbol": "KGEN",
+  "name": "KGeN",
+  "slug": "kgen",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Identity"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Aptos Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xf3d5b4c34ed623478cc5141861776e6cf7ae3a1e"
+    },
+    {
+      "chain": "Aptos",
+      "address": "0x2a8227993a4e38537a57caefe5e7e9a51327bf6cd732c1f56648f26f68304ebc"
+    },
+    {
+      "chain": "Base",
+      "address": "0xF3d5b4c34Ed623478cc5141861776E6cf7AE3A1E"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://kgen.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/KGeN_IO"
+    ],
+    "message_board": [
+      "https://kgennewsletter.substack.com"
+    ],
+    "chat": [
+      "https://discord.gg/kgen-904054419597955164",
+      "https://t.me/KGeN_Ann"
+    ],
+    "facebook": [
+      "https://www.facebook.com/kratosgamernetwork"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xf3d5b4c34ed623478cc5141861776e6cf7ae3a1e",
+      "https://explorer.aptoslabs.com/fungible_asset/0x2a8227993a4e38537a57caefe5e7e9a51327bf6cd732c1f56648f26f68304ebc?network=mainnet",
+      "https://basescan.org/token/0xF3d5b4c34Ed623478cc5141861776E6cf7AE3A1E"
+    ],
+    "technical_doc": [
+      "https://docsend.com/view/hk4x68ncce4cpssy"
+    ],
+    "source_code": [
+      "https://github.com/kgen-protocol/smartcontracts/tree/main/KGeN-Token"
+    ],
+    "announcement": [
+      "https://x.com/KGeN_IO/status/1975563200331735275"
+    ]
+  },
+  "added": "2025-10-07T00:00:00.000Z",
+  "supply": {
+    "circulating": 265658648.38,
+    "total": 978000000,
+    "max": 978000000
+  }
+}

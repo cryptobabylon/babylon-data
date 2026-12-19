@@ -1,0 +1,48 @@
+{
+  "id": 39521,
+  "symbol": "AZTEC",
+  "name": "Aztec",
+  "slug": "aztec",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://aztec.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/aztecnetwork"
+    ],
+    "message_board": [
+      "https://aztec.network/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/aztec",
+      "https://forum.aztec.network/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2"
+    ],
+    "technical_doc": [
+      "https://aztec.network/technical-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/AztecProtocol"
+    ]
+  },
+  "added": "2026-02-12T07:00:00.000Z",
+  "supply": {
+    "circulating": 2879599600,
+    "total": 10350000000,
+    "max": 10350000000
+  }
+}

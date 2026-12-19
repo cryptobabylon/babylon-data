@@ -1,0 +1,46 @@
+{
+  "id": 1,
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "slug": "bitcoin",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoW",
+      "SHA-256"
+    ],
+    "platform": [
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://bitcoin.org/"
+    ],
+    "message_board": [
+      "https://bitcointalk.org"
+    ],
+    "explorer": [
+      "https://blockchain.info/",
+      "https://live.blockcypher.com/btc/",
+      "https://blockchair.com/bitcoin",
+      "https://explorer.viabtc.com/btc",
+      "https://www.okx.com/web3/explorer/btc"
+    ],
+    "reddit": [
+      "https://reddit.com/r/bitcoin"
+    ],
+    "technical_doc": [
+      "https://bitcoin.org/bitcoin.pdf"
+    ],
+    "source_code": [
+      "https://github.com/bitcoin/bitcoin"
+    ]
+  },
+  "added": "2010-07-13T00:00:00.000Z",
+  "supply": {
+    "circulating": 20119925,
+    "total": 20119925,
+    "max": 21000000
+  }
+}

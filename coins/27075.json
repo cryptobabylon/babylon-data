@@ -1,0 +1,62 @@
+{
+  "id": 27075,
+  "symbol": "MNT",
+  "name": "Mantle",
+  "slug": "mantle",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Mantle Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x3c3a81e81dc49a522a592e7622a7e711c06bf354"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000"
+    },
+    {
+      "chain": "Solana",
+      "address": "4SoQ8UkWfeDH47T56PA53CZCeW4KytYCiU65CwBWoJUt"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://group.mantle.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/Mantle_Official"
+    ],
+    "message_board": [
+      "https://group.mantle.xyz/blog",
+      "https://forum.mantle.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/0xMantle",
+      "https://t.me/mantlenetwork"
+    ],
+    "explorer": [
+      "https://mantlescan.xyz/",
+      "https://explorer.mantle.xyz/"
+    ],
+    "technical_doc": [
+      "https://docs.mantle.xyz/network/for-developers/quick-access"
+    ],
+    "source_code": [
+      "https://github.com/mantlenetworkio"
+    ],
+    "announcement": [
+      "https://x.com/Mantle_Official/status/1915375616914055661"
+    ]
+  },
+  "added": "2023-07-17T11:00:31.000Z",
+  "supply": {
+    "circulating": 3312003382.53684,
+    "total": 6219316794.889999,
+    "max": 6219316795
+  }
+}

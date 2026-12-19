@@ -1,0 +1,60 @@
+{
+  "id": 24613,
+  "symbol": "EDU",
+  "name": "Open Campus",
+  "slug": "open-campus",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Education"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xBdEAe1cA48894A1759A8374D63925f21f2Ee2639"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xf8173a39c56a554837C4C7f104153A005D284D11"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xf8173a39c56a554837C4C7f104153A005D284D11"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.opencampus.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/opencampus_xyz"
+    ],
+    "message_board": [
+      "https://opencampus-xyz.medium.com/"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xbdeae1ca48894a1759a8374d63925f21f2ee2639",
+      "https://etherscan.io/token/0xf8173a39c56a554837c4c7f104153a005d284d11",
+      "https://arbiscan.io/token/0xf8173a39c56a554837c4c7f104153a005d284d11",
+      "https://explorer.educhain.xyz/"
+    ],
+    "technical_doc": [
+      "https://userdocs.opencampus.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/opencampus-xyz/"
+    ]
+  },
+  "added": "2023-04-21T08:06:26.000Z",
+  "supply": {
+    "circulating": 877972222,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

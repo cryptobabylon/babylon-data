@@ -1,0 +1,71 @@
+{
+  "id": 6138,
+  "symbol": "DIA",
+  "name": "DIA",
+  "slug": "dia",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Avalanche Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Injective Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x84ca8bc7997272c7cfb4d0cd3d55cd942b3c9419"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x99956d38059cf7beda96ec91aa7bb2477e0901dd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://diadata.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/DIAdata_org"
+    ],
+    "message_board": [
+      "https://www.diadata.org/blog/"
+    ],
+    "chat": [
+      "https://t.me/DIAdata_org",
+      "https://go.diadata.org/CMC"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x84ca8bc7997272c7cfb4d0cd3d55cd942b3c9419",
+      "https://ethplorer.io/address/0x84ca8bc7997272c7cfb4d0cd3d55cd942b3c9419"
+    ],
+    "reddit": [
+      "https://reddit.com/r/DIAdata"
+    ],
+    "technical_doc": [
+      "https://www.diadata.org/docs/home"
+    ],
+    "source_code": [
+      "https://github.com/diadata-org"
+    ],
+    "announcement": [
+      "http://t.me/DIAannouncements"
+    ]
+  },
+  "added": "2020-08-04T00:00:00.000Z",
+  "supply": {
+    "circulating": 119676104,
+    "total": 168817248,
+    "max": 200000000
+  }
+}

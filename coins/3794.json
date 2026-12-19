@@ -1,0 +1,87 @@
+{
+  "id": 3794,
+  "symbol": "ATOM",
+  "name": "Cosmos",
+  "slug": "cosmos",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Cosmos Ecosystem",
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "Cronos Ecosystem",
+      "Injective Ecosystem",
+      "Canto Ecosystem",
+      "Osmosis Ecosystem"
+    ],
+    "industry": [
+      "Communications & Social Media",
+      "Content Creation"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0eb3a705fc54725037cc9e008bdede697f62f335"
+    },
+    {
+      "chain": "Osmosis",
+      "address": "ibc/27394FB092D2ECCD56123C74F36E4C1F926001CEADA9CA97EA622B25F41E5EB2"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x8D983cb9388EaC77af0474fA441C4815500Cb7BB"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xac51C4c48Dc3116487eD4BC16542e27B5694Da1b"
+    },
+    {
+      "chain": "Cronos",
+      "address": "0xb888d8dd1733d72681b30c00ee76bde93ae7aa93"
+    },
+    {
+      "chain": "Canto",
+      "address": "0xecEEEfCEE421D8062EF8d6b4D814efe4dc898265"
+    },
+    {
+      "chain": "Injective",
+      "address": "ibc/c4cff46fd6de35ca4cf4ce031e643c8fdc9ba4b99ae598e9b0ed98fe3a2319f9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cosmos.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/cosmos"
+    ],
+    "message_board": [
+      "https://blog.cosmos.network/",
+      "https://forum.cosmos.network/"
+    ],
+    "chat": [
+      "https://t.me/cosmosproject"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/",
+      "https://atomscan.com",
+      "https://atom.tokenview.com/en",
+      "https://bscscan.com/token/0x0eb3a705fc54725037cc9e008bdede697f62f335"
+    ],
+    "reddit": [
+      "https://reddit.com/r/cosmosnetwork"
+    ],
+    "technical_doc": [
+      "https://cosmos.network/resources/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/cosmos"
+    ]
+  },
+  "added": "2019-03-14T00:00:00.000Z",
+  "supply": {
+    "circulating": 540425557.232905,
+    "total": 540425557.232905
+  }
+}

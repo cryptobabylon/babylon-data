@@ -1,0 +1,51 @@
+{
+  "id": 39916,
+  "symbol": "CTR",
+  "name": "Citrea",
+  "slug": "citrea",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x11030f79109269d796fd0fb956d6244e502757f7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://citrea.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/citrea_xyz"
+    ],
+    "message_board": [
+      "https://www.blog.citrea.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/citrea"
+    ],
+    "explorer": [
+      "https://explorer.mainnet.citrea.xyz/address/0x547AfD93B9c47D552059FEb556909e017f8a9b25",
+      "https://basescan.org/token/0x11030f79109269d796fd0fb956d6244e502757f7"
+    ],
+    "technical_doc": [
+      "https://docs.citrea.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/chainwayxyz/citrea"
+    ],
+    "announcement": [
+      "https://www.blog.citrea.xyz/"
+    ]
+  },
+  "added": "2026-05-19T06:21:10.000Z",
+  "supply": {
+    "circulating": 1500000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

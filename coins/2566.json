@@ -1,0 +1,80 @@
+{
+  "id": 2566,
+  "symbol": "ONT",
+  "name": "Ontology",
+  "slug": "ontology",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "Gaming",
+      "Identity",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "ONT Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xcb46C550539ac3DB72dc7aF7c89B11c306C727c2"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfd7b3a77848f1c2d67e05e54d78d174a0c850335"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xD4814770065F634003A8d8D70B4743E0C3f334ad"
+    },
+    {
+      "chain": "ONT",
+      "address": "0100000000000000000000000000000000000000"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ont.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/OntologyNetwork"
+    ],
+    "message_board": [
+      "https://medium.com/ontologynetwork"
+    ],
+    "chat": [
+      "https://t.me/OntologyNetwork",
+      "https://discord.gg/jdsKp2k"
+    ],
+    "facebook": [
+      "https://www.facebook.com/ONTnetwork"
+    ],
+    "explorer": [
+      "https://explorer.ont.io/",
+      "https://ont.tokenview.com/",
+      "https://bscscan.com/token/0xfd7b3a77848f1c2d67e05e54d78d174a0c850335",
+      "https://www.oklink.com/eth/token/0xcb46C550539ac3DB72dc7aF7c89B11c306C727c2"
+    ],
+    "reddit": [
+      "https://reddit.com/r/OntologyNetwork"
+    ],
+    "technical_doc": [
+      "https://docs.ont.io"
+    ],
+    "source_code": [
+      "https://github.com/ontio"
+    ],
+    "announcement": [
+      "https://t.me/OntologyAnnouncements"
+    ]
+  },
+  "added": "2018-03-08T00:00:00.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

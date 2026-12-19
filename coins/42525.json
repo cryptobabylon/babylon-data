@@ -1,0 +1,56 @@
+{
+  "id": 42525,
+  "symbol": "AXIS",
+  "name": "Axis Robotics",
+  "slug": "axis-robotics",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Crowdsourcing",
+      "Research"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x5bE75e3b0aFf5D1A042A5363Ae36AcB1d6d755ea"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://axisrobotics.ai/",
+      "https://docs.axisrobotics.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/axisrobotics"
+    ],
+    "message_board": [
+      "https://axisrobotics.ai/blogs"
+    ],
+    "chat": [
+      "https://discord.com/invite/axisrobotics"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x5bE75e3b0aFf5D1A042A5363Ae36AcB1d6d755ea",
+      "https://base.blockscout.com/token/0x5bE75e3b0aFf5D1A042A5363Ae36AcB1d6d755ea"
+    ],
+    "technical_doc": [
+      "https://docs.axisrobotics.ai/resources/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/AxisAIOrg/Axis-Token-ERC20-Contract"
+    ],
+    "announcement": [
+      "https://x.com/axisrobotics"
+    ]
+  },
+  "added": "2026-10-11T05:41:41.000Z",
+  "supply": {
+    "circulating": 185088096,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

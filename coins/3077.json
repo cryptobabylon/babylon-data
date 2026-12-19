@@ -1,0 +1,57 @@
+{
+  "id": 3077,
+  "symbol": "VET",
+  "name": "VeChain",
+  "slug": "vechain",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Logistics",
+      "Data Provenance",
+      "IoT"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.vechain.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/vechainofficial"
+    ],
+    "message_board": [
+      "https://vechainofficial.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/vechainandfriends",
+      "https://discord.gg/vechain",
+      "https://vechain.discourse.group"
+    ],
+    "facebook": [
+      "https://www.facebook.com/vechainOfficial"
+    ],
+    "explorer": [
+      "https://vechainstats.com",
+      "https://explore.vechain.org/",
+      "https://myvechain.com",
+      "https://insight.vecha.in"
+    ],
+    "reddit": [
+      "https://reddit.com/r/vechain"
+    ],
+    "technical_doc": [
+      "https://docs.vechain.org"
+    ],
+    "source_code": [
+      "https://github.com/vechain"
+    ],
+    "announcement": [
+      "https://x.com/vechainofficial"
+    ]
+  },
+  "added": "2017-08-22T00:00:00.000Z",
+  "supply": {
+    "circulating": 85985041177,
+    "total": 85985041177,
+    "max": 86712634466
+  }
+}

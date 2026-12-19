@@ -1,0 +1,32 @@
+{
+  "id": 28452,
+  "symbol": "rats",
+  "name": "rats (Ordinals)",
+  "slug": "rats-ordinals",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Bitcoin Ecosystem",
+      "Ordinals - BRC20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ordinals - BRC20",
+      "address": "77df24c9f1bd1c6a606eb12eeae3e2a2db40774d54b839b5ae11f438353ddf47i0"
+    }
+  ],
+  "urls": {
+    "explorer": [
+      "https://ordinalswallet.com/inscription/77df24c9f1bd1c6a606eb12eeae3e2a2db40774d54b839b5ae11f438353ddf47i0"
+    ]
+  },
+  "added": "2023-11-20T04:38:31.000Z",
+  "supply": {
+    "total": 1000000000000,
+    "max": 1000000000000
+  }
+}

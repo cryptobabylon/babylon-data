@@ -1,0 +1,75 @@
+{
+  "id": 36281,
+  "symbol": "HYPER",
+  "name": "Hyperlane",
+  "slug": "hyperlane",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xC9d23ED2ADB0f551369946BD377f8644cE1ca5c4"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x93A2Db22B7c736B341C32Ff666307F4a9ED910F5"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x9923DB8d7FBAcC2E69E87fAd19b886C81cd74979"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xC9d23ED2ADB0f551369946BD377f8644cE1ca5c4"
+    },
+    {
+      "chain": "Base",
+      "address": "0xC9d23ED2ADB0f551369946BD377f8644cE1ca5c4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://hyperlane.xyz/",
+      "https://www.hyperlane.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/hyperlane"
+    ],
+    "message_board": [
+      "https://medium.com/hyperlane",
+      "https://medium.com/@hyperlane_fdn"
+    ],
+    "chat": [
+      "https://discord.com/invite/VK9ZUy3aTV"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x93A2Db22B7c736B341C32Ff666307F4a9ED910F5",
+      "https://bscscan.com/token/0xC9d23ED2ADB0f551369946BD377f8644cE1ca5c4",
+      "https://arbiscan.io/token/0xC9d23ED2ADB0f551369946BD377f8644cE1ca5c4",
+      "https://optimistic.etherscan.io/token/0x9923DB8d7FBAcC2E69E87fAd19b886C81cd74979"
+    ],
+    "technical_doc": [
+      "https://docs.hyperlane.xyz/docs/protocol-economics/intro"
+    ],
+    "source_code": [
+      "https://github.com/hyperlane-xyz"
+    ],
+    "announcement": [
+      "https://medium.com/@hyperlane_fdn/introducing-hyper-f3846883f1f5"
+    ]
+  },
+  "added": "2025-04-16T09:27:48.000Z",
+  "supply": {
+    "circulating": 466551964.4375,
+    "total": 812666666.6666666,
+    "max": 1000000000
+  }
+}

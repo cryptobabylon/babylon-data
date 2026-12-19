@@ -1,0 +1,75 @@
+{
+  "id": 1966,
+  "symbol": "MANA",
+  "name": "Decentraland",
+  "slug": "decentraland",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Payments"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Gnosis Chain Ecosystem",
+      "Fusion Network Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0f5d2fb29fb7d3cfee444a200298f468908cc942"
+    },
+    {
+      "chain": "Gnosis Chain",
+      "address": "0x7838796B6802B18D7Ef58fc8B757705D6c9d12b3"
+    },
+    {
+      "chain": "Solana",
+      "address": "7dgHoN8wBZCc5wbnQ2C47TDnBMAxG4Q5L3KjP67z8kNi"
+    },
+    {
+      "chain": "Fusion Network",
+      "address": "0x61be5df5459573a7c25673e74281cef4cef81e7d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://decentraland.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/decentraland"
+    ],
+    "message_board": [
+      "https://forum.decentraland.org/"
+    ],
+    "chat": [
+      "https://t.me/DecentralandTG",
+      "https://dcl.gg/discord"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
+      "https://solscan.io/token/7dgHoN8wBZCc5wbnQ2C47TDnBMAxG4Q5L3KjP67z8kNi",
+      "https://etherscan.io/token/decentraland"
+    ],
+    "reddit": [
+      "https://reddit.com/r/decentraland"
+    ],
+    "technical_doc": [
+      "https://decentraland.org/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/decentraland/mana"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2065128.0"
+    ]
+  },
+  "added": "2017-09-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 1985909566.5331404,
+    "total": 2193179327.320146
+  }
+}

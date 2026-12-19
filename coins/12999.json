@@ -1,0 +1,52 @@
+{
+  "id": 12999,
+  "symbol": "SSV",
+  "name": "ssv.network",
+  "slug": "ssv-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x9D65fF81a3c488d585bBfb0Bfe3c7707c7917f54"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://ssv.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/ssv_network"
+    ],
+    "message_board": [
+      "https://ssv.network/blog/",
+      "https://www.youtube.com/@ssvnetwork"
+    ],
+    "chat": [
+      "https://discord.gg/ssvnetworkofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x9D65fF81a3c488d585bBfb0Bfe3c7707c7917f54",
+      "https://explorer.ssv.network/",
+      "https://www.oklink.com/eth/token/0x9D65fF81a3c488d585bBfb0Bfe3c7707c7917f54"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SSVnetwork/"
+    ],
+    "technical_doc": [
+      "https://docs.ssv.network/"
+    ],
+    "source_code": [
+      "https://github.com/ssvlabs/ssv"
+    ]
+  },
+  "added": "2021-10-22T05:12:07.000Z",
+  "supply": {
+    "circulating": 16728665.57745917,
+    "total": 17361673.60305064
+  }
+}

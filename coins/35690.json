@@ -1,0 +1,47 @@
+{
+  "id": 35690,
+  "symbol": "B3",
+  "name": "B3 (Base)",
+  "slug": "b3",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0xB3B32F9f8827D4634fE7d973Fa1034Ec9fdDB3B3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://b3.fun/"
+    ],
+    "twitter": [
+      "https://twitter.com/b3labs"
+    ],
+    "chat": [
+      "https://discord.com/invite/b3dotfun"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0xB3B32F9f8827D4634fE7d973Fa1034Ec9fdDB3B3"
+    ],
+    "technical_doc": [
+      "https://docs.b3.fun/"
+    ],
+    "source_code": [
+      "https://github.com/b3-fun"
+    ],
+    "announcement": [
+      "https://discord.com/invite/b3dotfun"
+    ]
+  },
+  "added": "2025-02-10T21:30:07.000Z",
+  "supply": {
+    "circulating": 46431583333,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

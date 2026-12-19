@@ -1,0 +1,58 @@
+{
+  "id": 2132,
+  "symbol": "POWR",
+  "name": "Powerledger",
+  "slug": "power-ledger",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Energy",
+      "Communications & Social Media",
+      "Sharing Economy"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x595832f8fc6bf59c85c527fec3740a1b7a361269"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://powerledger.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/powerledger_io"
+    ],
+    "message_board": [
+      "https://medium.com/power-ledger"
+    ],
+    "chat": [
+      "https://t.me/powerledger"
+    ],
+    "facebook": [
+      "https://www.facebook.com/powerledger"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x595832f8fc6bf59c85c527fec3740a1b7a361269",
+      "https://ethplorer.io/address/0x595832f8fc6bf59c85c527fec3740a1b7a361269"
+    ],
+    "reddit": [
+      "https://reddit.com/r/powerledger"
+    ],
+    "technical_doc": [
+      "https://www.powerledger.io/company/power-ledger-whitepaper"
+    ],
+    "announcement": [
+      "https://t.me/powerledgerANN"
+    ]
+  },
+  "added": "2017-11-01T00:00:00.000Z",
+  "supply": {
+    "circulating": 573167323.428291,
+    "total": 1000000000
+  }
+}
