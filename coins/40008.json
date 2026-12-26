@@ -1,0 +1,62 @@
+{
+  "id": 40008,
+  "symbol": "ZEST",
+  "name": "Zest Protocol",
+  "slug": "zest-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Bitcoin Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5506599c722389a60580b5213ea1da60d64754a1"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xf326c8c9a691319f6330e27aa4a39f2d22c88dc5"
+    },
+    {
+      "chain": "Base",
+      "address": "0x7297968ffb753dd12e4f6b1f18d9865c76707fc2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.zestprotocol.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/ZestProtocol"
+    ],
+    "message_board": [
+      "https://www.zestprotocol.com/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/zestprotocol",
+      "https://t.me/ZestProtocol_Community"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x5506599c722389a60580b5213ea1da60d64754a1"
+    ],
+    "technical_doc": [
+      "https://docs.zestprotocol.com/start"
+    ],
+    "source_code": [
+      "https://docs.zestprotocol.com/start/stacks-market-v2-smart-contracts-overview/v2-contracts"
+    ],
+    "announcement": [
+      "https://x.com/ZestProtocol/status/2056722448222241152?s=20"
+    ]
+  },
+  "added": "2026-05-18T01:26:22.000Z",
+  "supply": {
+    "circulating": 146000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

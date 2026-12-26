@@ -1,0 +1,53 @@
+{
+  "id": 39552,
+  "symbol": "UP",
+  "name": "Superform",
+  "slug": "superform",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1D926bbE67425C9F507b9A0E8030eEdc7880BF33"
+    },
+    {
+      "chain": "Base",
+      "address": "0x5b2193fDc451C1f847bE09CA9d13A4Bf60f8c86B"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.superform.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/superformxyz"
+    ],
+    "chat": [
+      "https://discord.com/invite/superform",
+      "https://www.instagram.com/superformxyz/",
+      "https://www.tiktok.com/@superformxyz"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b",
+      "https://etherscan.io/token/0x1D926bbE67425C9F507b9A0E8030eEdc7880BF33",
+      "https://scan.superform.xyz/"
+    ],
+    "technical_doc": [
+      "https://docs.superform.xyz/"
+    ],
+    "source_code": [
+      "https://github.com/superform-xyz"
+    ]
+  },
+  "added": "2026-02-07T10:21:37.000Z",
+  "supply": {
+    "circulating": 260235711,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

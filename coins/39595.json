@@ -1,0 +1,50 @@
+{
+  "id": 39595,
+  "symbol": "ROBO",
+  "name": "Fabric Protocol",
+  "slug": "fabric-foundation",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x32b4d049fE4c888D2b92eEcaf729F44DF6B1F36E"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x475cbf5919608e0c6Af00e7bf87FaB83bF3Ef6e2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://fabric.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/FabricFND"
+    ],
+    "chat": [
+      "https://discord.com/invite/fabricfnd"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x32b4d049fe4c888d2b92eecaf729f44df6b1f36e",
+      "https://bscscan.com/token/0x475cbf5919608e0c6Af00e7bf87FaB83bF3Ef6e2"
+    ],
+    "announcement": [
+      "https://x.com/FabricFND/status/2015758707041427967"
+    ]
+  },
+  "added": "2026-02-20T18:34:09.000Z",
+  "supply": {
+    "circulating": 2231000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

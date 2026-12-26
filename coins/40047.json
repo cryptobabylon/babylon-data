@@ -1,0 +1,59 @@
+{
+  "id": 40047,
+  "symbol": "SLX",
+  "name": "Solstice",
+  "slug": "solstice",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x02bcC4C181B83a8c0A342BC003389CbEcb4BC54D"
+    },
+    {
+      "chain": "Solana",
+      "address": "SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://solstice.finance/",
+      "https://app.solstice.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/solsticefi"
+    ],
+    "message_board": [
+      "https://docs.solstice.finance/solstice-for-users/slx"
+    ],
+    "chat": [
+      "https://t.me/Solstice_TG",
+      "https://discord.gg/TSmeMaYty2"
+    ],
+    "explorer": [
+      "https://solscan.io/token/SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq",
+      "https://explorer.solana.com/address/SLXdx4BUt2v9uJQNzWqSfzTJ9UKLUDsvxHFMEEdrfgq?chain=solana",
+      "https://bscscan.com/token/0x02bcc4c181b83a8c0a342bc003389cbecb4bc54d#transactions"
+    ],
+    "technical_doc": [
+      "https://docs.solstice.finance/overview/resources"
+    ],
+    "source_code": [
+      "https://github.com/Solstice-Labs-Official"
+    ],
+    "announcement": [
+      "https://x.com/solsticefi/status/2054746628473643493"
+    ]
+  },
+  "added": "2026-05-22T15:12:03.000Z",
+  "supply": {
+    "circulating": 508632569,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 23254,
+  "symbol": "CORE",
+  "name": "Core",
+  "slug": "core-dao",
+  "category": "coin",
+  "contracts": [
+    {
+      "chain": "Core",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.coredao.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Coredao_Org"
+    ],
+    "message_board": [
+      "https://medium.com/@core_dao"
+    ],
+    "chat": [
+      "https://discord.gg/coredaoofficial"
+    ],
+    "explorer": [
+      "https://scan.coredao.org/"
+    ],
+    "technical_doc": [
+      "https://docs.coredao.org/core-white-paper-v1.0.5/"
+    ],
+    "announcement": [
+      "https://t.me/CoreDAOTelegram"
+    ]
+  },
+  "added": "2023-02-08T12:26:11.000Z",
+  "supply": {
+    "circulating": 1574979740.2737901,
+    "total": 2093769839.0352812,
+    "max": 2100000000
+  }
+}

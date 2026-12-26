@@ -1,0 +1,42 @@
+{
+  "id": 39170,
+  "symbol": "COLLECT",
+  "name": "Collect on Fanable",
+  "slug": "collect-on-fanable",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Content Creation",
+      "Entertainment"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4B3D30992f003c8167699735F5Ab2831B2A087D3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://collectfoundation.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/CollectFDN"
+    ],
+    "chat": [
+      "https://t.me/COLLECTonFanable"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x4B3D30992f003c8167699735F5Ab2831B2A087D3"
+    ]
+  },
+  "added": "2025-12-24T12:05:04.000Z",
+  "supply": {
+    "circulating": 1133350000,
+    "total": 3000000000,
+    "max": 3000000000
+  }
+}

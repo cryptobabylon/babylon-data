@@ -1,0 +1,76 @@
+{
+  "id": 33372,
+  "symbol": "CARV",
+  "name": "CARV",
+  "slug": "carv",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc08Cd26474722cE93F4D0c34D16201461c10AA8C"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc08cd26474722ce93f4d0c34d16201461c10aa8c"
+    },
+    {
+      "chain": "Solana",
+      "address": "AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xc08Cd26474722cE93F4D0c34D16201461c10AA8C"
+    },
+    {
+      "chain": "Base",
+      "address": "0xc08Cd26474722cE93F4D0c34D16201461c10AA8C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://carv.io"
+    ],
+    "twitter": [
+      "https://twitter.com/carv_official"
+    ],
+    "message_board": [
+      "https://medium.com/@Carv"
+    ],
+    "chat": [
+      "https://discord.gg/carv",
+      "https://t.me/carv_official_global"
+    ],
+    "facebook": [
+      "https://www.facebook.com/carvyofficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc08Cd26474722cE93F4D0c34D16201461c10AA8C",
+      "https://solscan.io/token/AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A",
+      "https://arbiscan.io/token/0xc08Cd26474722cE93F4D0c34D16201461c10AA8C",
+      "https://bscscan.com/token/0xc08cd26474722ce93f4d0c34d16201461c10aa8c"
+    ],
+    "technical_doc": [
+      "https://docs.carv.io/"
+    ],
+    "source_code": [
+      "https://github.com/carv-protocol"
+    ],
+    "announcement": [
+      "https://medium.com/@Carv/722a49baf588"
+    ]
+  },
+  "added": "2024-10-09T06:46:03.000Z",
+  "supply": {
+    "circulating": 754496569,
+    "total": 1000000000
+  }
+}

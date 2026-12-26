@@ -1,0 +1,58 @@
+{
+  "id": 6928,
+  "symbol": "BEL",
+  "name": "Bella Protocol",
+  "slug": "bella-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Chromia Ecosystem",
+      "Polygon Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa91ac63d040deb1b7a5e4d4134ad23eb0ba07e14"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8443f091997f06a61670b735ed92734f5628692f"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x28c388fb1f4fa9f9eb445f0579666849ee5eeb42"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bella.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/BellaProtocol"
+    ],
+    "message_board": [
+      "https://medium.com/@Bellaofficial"
+    ],
+    "chat": [
+      "https://t.me/bellaprotocol",
+      "https://discord.gg/jcuFJZWFMh"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xa91ac63d040deb1b7a5e4d4134ad23eb0ba07e14",
+      "https://bscscan.com/token/0x8443f091997f06a61670b735ed92734f5628692f"
+    ],
+    "technical_doc": [
+      "https://bellafi.gitbook.io/bella-protocol/"
+    ],
+    "announcement": [
+      "https://xangle.io/project/BEL/recent-disclosure"
+    ]
+  },
+  "added": "2020-09-07T00:00:00.000Z",
+  "supply": {
+    "circulating": 80000000,
+    "total": 100000000
+  }
+}

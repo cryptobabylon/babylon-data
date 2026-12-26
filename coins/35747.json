@@ -1,0 +1,53 @@
+{
+  "id": 35747,
+  "symbol": "DOOD",
+  "name": "Doodles",
+  "slug": "doodles",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Art",
+      "Communications & Social Media",
+      "Content Creation"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.doodles.app/"
+    ],
+    "twitter": [
+      "https://twitter.com/doodles"
+    ],
+    "chat": [
+      "https://discord.gg/doodles",
+      "https://www.youtube.com/channel/UCtPrgLDvHqOCAG8K4E1Cw6g"
+    ],
+    "explorer": [
+      "https://solscan.io/token/DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV"
+    ],
+    "announcement": [
+      "https://x.com/doodles/status/1890082282364629239"
+    ]
+  },
+  "added": "2025-02-14T03:43:55.000Z",
+  "supply": {
+    "circulating": 7800000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

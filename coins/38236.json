@@ -1,0 +1,59 @@
+{
+  "id": 38236,
+  "symbol": "Q",
+  "name": "Quack AI",
+  "slug": "quack-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xc07e1300dc138601FA6B0b59f8D0FA477e690589"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xc07e1300dc138601FA6B0b59f8D0FA477e690589"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://quackai.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/QuackAI_AI"
+    ],
+    "message_board": [
+      "https://medium.com/@quackai"
+    ],
+    "chat": [
+      "https://t.me/quackai_Community"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xc07e1300dc138601fa6b0b59f8d0fa477e690589",
+      "https://bscscan.com/token/0xc07e1300dc138601fa6b0b59f8d0fa477e690589"
+    ],
+    "technical_doc": [
+      "https://quackai.gitbook.io/docs"
+    ],
+    "source_code": [
+      "https://github.com/quackai-labs"
+    ],
+    "announcement": [
+      "https://t.me/QuackAIAnn"
+    ]
+  },
+  "added": "2025-08-29T10:41:46.000Z",
+  "supply": {
+    "circulating": 5122823481.34503,
+    "total": 9999990161.64503,
+    "max": 10000000000
+  }
+}

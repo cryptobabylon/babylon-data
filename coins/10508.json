@@ -1,0 +1,53 @@
+{
+  "id": 10508,
+  "symbol": "FLUID",
+  "name": "Fluid",
+  "slug": "instadapp",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6f40d4A6237C257fff2dB00FA0510DeEECd303eb"
+    },
+    {
+      "chain": "Base",
+      "address": "0x61e030a56d33e8260fdd81f03b162a79fe3449cd"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x61e030a56d33e8260fdd81f03b162a79fe3449cd"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://fluid.io/",
+      "https://instadapp.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/0xfluid"
+    ],
+    "message_board": [
+      "https://blog.instadapp.io/",
+      "https://discuss.instadapp.io/"
+    ],
+    "chat": [
+      "https://discord.com/invite/C76CeZc"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6f40d4A6237C257fff2dB00FA0510DeEECd303eb",
+      "https://ethplorer.io/address/0x6f40d4A6237C257fff2dB00FA0510DeEECd303eb"
+    ]
+  },
+  "added": "2021-06-19T00:00:00.000Z",
+  "supply": {
+    "circulating": 83696996.82034639,
+    "total": 100000000
+  }
+}

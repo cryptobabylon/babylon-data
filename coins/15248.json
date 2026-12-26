@@ -1,0 +1,39 @@
+{
+  "id": 15248,
+  "symbol": "SANTOS",
+  "name": "Santos FC Fan Token",
+  "slug": "santos-fc-fan-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xA64455a4553C9034236734FadDAddbb64aCE4Cc7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.santosfc.com.br/",
+      "https://www.binance.com/en/fan-token/team-profile/santos?ref=SBFTM505&utm_source=fan-token&utm_medium=santos-cmc&utm_campaign=santos-cmc"
+    ],
+    "twitter": [
+      "https://twitter.com/SantosFC"
+    ],
+    "facebook": [
+      "https://www.facebook.com/SantosFC"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xA64455a4553C9034236734FadDAddbb64aCE4Cc7"
+    ]
+  },
+  "added": "2021-12-01T11:03:09.000Z",
+  "supply": {
+    "circulating": 16094854.291549,
+    "total": 30000000,
+    "max": 30000000
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 38430,
+  "symbol": "AIA",
+  "name": "DeAgentAI",
+  "slug": "deagentai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x53EC33Cd4fA46b9ecED9cA3f6dB626C5FfCd55cC"
+    },
+    {
+      "chain": "Sui Network",
+      "address": "0x99cc0e7834326ec6ac571421e9b8e042e9eb63062771c77ac592bd194180b5da::deagent_token::DEAGENT_TOKEN"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://deagent.ai"
+    ],
+    "twitter": [
+      "https://twitter.com/DeAgentAI"
+    ],
+    "message_board": [
+      "https://medium.com/@deagent.ai"
+    ],
+    "chat": [
+      "https://discord.com/invite/officialdeagentai",
+      "https://t.me/officialdeagentai"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x53EC33Cd4fA46b9ecED9cA3f6dB626C5FfCd55cC",
+      "https://suivision.xyz/coin/0x99cc0e7834326ec6ac571421e9b8e042e9eb63062771c77ac592bd194180b5da::deagent_token::DEAGENT_TOKEN",
+      "https://suiscan.xyz/mainnet/coin/0x99cc0e7834326ec6ac571421e9b8e042e9eb63062771c77ac592bd194180b5da::deagent_token::DEAGENT_TOKEN/traders"
+    ],
+    "technical_doc": [
+      "https://deagentai.gitbook.io/deagentai"
+    ],
+    "source_code": [
+      "https://github.com/deagentAI"
+    ],
+    "announcement": [
+      "https://x.com/DeAgentAI"
+    ]
+  },
+  "added": "2025-09-17T20:55:45.000Z",
+  "supply": {
+    "circulating": 188951500,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": 28194,
+  "symbol": "SATS",
+  "name": "SATS (Ordinals)",
+  "slug": "sats-ordinals",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Bitcoin Ecosystem",
+      "Ordinals - BRC20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ordinals - BRC20",
+      "address": "9b664bdd6f5ed80d8d88957b63364c41f3ad4efb8eee11366aa16435974d9333i0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://satscoin.vip/"
+    ],
+    "twitter": [
+      "https://twitter.com/satsvipordinal"
+    ],
+    "chat": [
+      "https://t.me/satsbrc20_community"
+    ],
+    "explorer": [
+      "https://ordinalswallet.com/inscription/9b664bdd6f5ed80d8d88957b63364c41f3ad4efb8eee11366aa16435974d9333i0",
+      "https://ordiscan.com/inscription/357097"
+    ]
+  },
+  "added": "2023-09-29T05:13:12.000Z",
+  "supply": {
+    "circulating": 2100000000000000,
+    "total": 2100000000000000,
+    "max": 2100000000000000
+  }
+}

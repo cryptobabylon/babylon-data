@@ -1,0 +1,63 @@
+{
+  "id": 29814,
+  "symbol": "ETHFI",
+  "name": "ether.fi",
+  "slug": "ether-fi-ethfi",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xe0080d2F853ecDdbd81A643dC10DA075Df26fD3f"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x7189fb5B6504bbfF6a852B13B7B82a3c118fDc27"
+    },
+    {
+      "chain": "Base",
+      "address": "0x6C240DDA6b5c336DF09A4D011139beAAa1eA2Aa2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.ether.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/ether_fi"
+    ],
+    "message_board": [
+      "https://www.ether.fi/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/zqGzcuQWvD",
+      "https://t.me/+C3fpSjmPqzA5NTVh"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xFe0c30065B384F05761f15d0CC899D4F9F9Cc0eB"
+    ],
+    "technical_doc": [
+      "https://etherfi.gitbook.io/etherfi/ether.fi-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/etherfi-protocol"
+    ]
+  },
+  "added": "2024-03-13T06:06:39.000Z",
+  "supply": {
+    "circulating": 965350000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

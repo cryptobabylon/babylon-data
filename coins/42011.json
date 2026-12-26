@@ -1,0 +1,51 @@
+{
+  "id": 42011,
+  "symbol": "CNPY",
+  "name": "Canopy",
+  "slug": "canopy",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xC69B16CF18CEA1e5D0bb6a1a9db802097790dDD2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://canopynetwork.org"
+    ],
+    "twitter": [
+      "https://twitter.com/CNPYNetwork"
+    ],
+    "message_board": [
+      "https://www.canopynetwork.org/blog"
+    ],
+    "chat": [
+      "https://discord.gg/canopynetwork"
+    ],
+    "explorer": [
+      "https://app.canopynetwork.org/explorer",
+      "https://bscscan.com/token/0xC69B16CF18CEA1e5D0bb6a1a9db802097790dDD2#transactions"
+    ],
+    "technical_doc": [
+      "https://canopy-network.github.io/whitepaper/The%20Blockchain%20Incubator%20Model_%20Bridging%20Dependent%20Applications%20to%20Autonomous%20Networks.pdf"
+    ],
+    "source_code": [
+      "https://github.com/canopy-network/canopy"
+    ]
+  },
+  "added": "2026-09-04T12:18:21.000Z",
+  "supply": {
+    "circulating": 67125696,
+    "total": 266271440,
+    "max": 560000000
+  }
+}

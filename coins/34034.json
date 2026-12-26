@@ -1,0 +1,51 @@
+{
+  "id": 34034,
+  "symbol": "OL",
+  "name": "Open Loot",
+  "slug": "open-loot",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1F57da732A77636D913C9a75d685B26CC85DCC3A"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3f160760535eb715d5809a26cf55408a2d9844c1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://openloot.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/OpenLoot"
+    ],
+    "chat": [
+      "discord.gg/openloot",
+      "https://medium.com/@Openloot"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x1F57da732A77636D913C9a75d685B26CC85DCC3A",
+      "https://etherscan.io/address/0x1F57da732A77636D913C9a75d685B26CC85DCC3A"
+    ],
+    "technical_doc": [
+      "https://wiki.openloot.com/"
+    ]
+  },
+  "added": "2024-11-18T08:15:27.000Z",
+  "supply": {
+    "circulating": 839708825.1140146,
+    "total": 5000000000,
+    "max": 5000000000
+  }
+}

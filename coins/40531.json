@@ -1,0 +1,54 @@
+{
+  "id": 40531,
+  "symbol": "CAP",
+  "name": "Cap",
+  "slug": "cap-app",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x99991c6AAbba5a096f24f250b73580F5179b9999"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x99991c6AAbba5a096f24f250b73580F5179b9999"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cap.app/"
+    ],
+    "twitter": [
+      "https://twitter.com/capapp"
+    ],
+    "message_board": [
+      "https://www.cap.app/blog",
+      "https://www.cap.app/blog"
+    ],
+    "chat": [
+      "https://t.me/stablecoinmafia"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x99991c6aabba5a096f24f250b73580f5179b9999",
+      "https://bscscan.com/token/0x99991c6AAbba5a096f24f250b73580F5179b9999"
+    ],
+    "technical_doc": [
+      "https://docs.cap.app/resources/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/cap-labs-dev/cap-contracts/blob/main/contracts/token/Token.sol"
+    ]
+  },
+  "added": "2026-06-26T12:00:00.000Z",
+  "supply": {
+    "circulating": 1560000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 38117,
+  "symbol": "SAPIEN",
+  "name": "Sapien",
+  "slug": "sapien-io",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0xC729777d0470F30612B1564Fd96E8Dd26f5814E3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sapien.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/BuildOnSapien"
+    ],
+    "message_board": [
+      "https://www.sapien.io/blog",
+      "https://www.sapien.io/resources/case-studies"
+    ],
+    "chat": [
+      "https://t.me/SapienCommunity",
+      "https://discord.gg/sapien"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0xC729777d0470F30612B1564Fd96E8Dd26f5814E3",
+      "https://basescan.org/address/0xC729777d0470F30612B1564Fd96E8Dd26f5814E3"
+    ],
+    "technical_doc": [
+      "https://docs.sapien.io/"
+    ],
+    "source_code": [
+      "https://github.com/Sapien-io/sapien-contracts"
+    ]
+  },
+  "added": "2025-08-18T15:38:43.000Z",
+  "supply": {
+    "circulating": 250000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

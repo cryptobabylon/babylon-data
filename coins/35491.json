@@ -1,0 +1,57 @@
+{
+  "id": 35491,
+  "symbol": "M",
+  "name": "MemeCore",
+  "slug": "memecore",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa"
+    },
+    {
+      "chain": "MemeCore",
+      "address": "0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://memecore.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/MemeCore_M"
+    ],
+    "chat": [
+      "https://t.me/MemeCoreLabs",
+      "https://t.me/MemeCoreCommunity"
+    ],
+    "explorer": [
+      "https://memecorescan.io/",
+      "https://bscscan.com/token/0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa",
+      "https://web3.okx.com/explorer/memecore"
+    ],
+    "technical_doc": [
+      "https://docs.memecore.com/"
+    ],
+    "source_code": [
+      "https://github.com/memecore-foundation/Go-MemeCore"
+    ],
+    "announcement": [
+      "https://x.com/MemeCore_M"
+    ]
+  },
+  "added": "2025-07-03T09:16:58.000Z",
+  "supply": {
+    "circulating": 2313183963.272316,
+    "total": 5452173708.779541,
+    "max": 10000000000
+  }
+}

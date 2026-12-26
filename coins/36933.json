@@ -1,0 +1,54 @@
+{
+  "id": 36933,
+  "symbol": "XNY",
+  "name": "XnY",
+  "slug": "codatta",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Content Creation",
+      "Crowdsourcing",
+      "Research"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xE3225e11Cab122F1a126A28997788E5230838ab9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://xny.ai"
+    ],
+    "twitter": [
+      "https://twitter.com/xnyai_hq"
+    ],
+    "message_board": [
+      "https://blog.xny.ai/"
+    ],
+    "chat": [
+      "https://t.me/codatta_io",
+      "https://discord.com/invite/YCESVmHEYv"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xE3225e11Cab122F1a126A28997788E5230838ab9"
+    ],
+    "technical_doc": [
+      "https://docs.xny.ai/"
+    ],
+    "source_code": [
+      "https://github.com/codatta"
+    ]
+  },
+  "added": "2025-06-24T05:42:20.000Z",
+  "supply": {
+    "circulating": 3635833333.3333335,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

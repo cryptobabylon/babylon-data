@@ -1,0 +1,51 @@
+{
+  "id": 39965,
+  "symbol": "NEX",
+  "name": "Nexus",
+  "slug": "nexus-labs",
+  "category": "token",
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf57D49646621F563b0B905aFc8336923AC569Ec5"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x365de036a1f7dccb621530d517133521debb2013"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://nexusfnd.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/NexusLabs"
+    ],
+    "message_board": [
+      "https://blog.nexusfnd.org"
+    ],
+    "chat": [
+      "https://discord.gg/nexus-xyz",
+      "https://t.me/nexus_zkvm"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf57D49646621F563b0B905aFc8336923AC569Ec5",
+      "https://bscscan.com/token/0x365de036a1f7dccb621530d517133521debb2013"
+    ],
+    "technical_doc": [
+      "https://docs.nexusfnd.org/"
+    ],
+    "source_code": [
+      "https://github.com/nexus-xyz/"
+    ],
+    "announcement": [
+      "https://x.com/NexusLabs/status/2057123174869848155?s=20"
+    ]
+  },
+  "added": "2026-05-08T04:45:35.000Z",
+  "supply": {
+    "circulating": 60000000000000,
+    "total": 100000000000000,
+    "max": 100000000000000
+  }
+}

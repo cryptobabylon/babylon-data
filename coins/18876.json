@@ -1,0 +1,60 @@
+{
+  "id": 18876,
+  "symbol": "APE",
+  "name": "ApeCoin",
+  "slug": "apecoin-ape",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media",
+      "Content Creation",
+      "Gaming",
+      "Entertainment",
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4d224452801aced8b2f0aebe155379bb5d594381"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8f86a15EC17cb3369d8b3E666dAdBC11daA82b79"
+    },
+    {
+      "chain": "ApeChain",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x8f86a15ec17cb3369d8b3e666dadbc11daa82b79"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://apecoin.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/apecoin"
+    ],
+    "chat": [
+      "https://forum.apecoin.com"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4d224452801aced8b2f0aebe155379bb5d594381",
+      "https://www.oklink.com/cn/eth/token/0x4d224452801aced8b2f0aebe155379bb5d594381",
+      "https://bscscan.com/token/0x8f86a15EC17cb3369d8b3E666dAdBC11daA82b79"
+    ]
+  },
+  "added": "2022-03-17T12:26:36.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

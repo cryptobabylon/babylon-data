@@ -1,0 +1,51 @@
+{
+  "id": 36737,
+  "symbol": "TRADOOR",
+  "name": "Tradoor",
+  "slug": "tradoor",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9123400446a56176eb1b6be9ee5cf703e409f492"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://tradoor.io"
+    ],
+    "twitter": [
+      "https://twitter.com/tradoor_io"
+    ],
+    "message_board": [
+      "https://x.com/tradoor_io"
+    ],
+    "chat": [
+      "https://t.me/tradoor_io_chat"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x9123400446a56176eb1b6be9ee5cf703e409f492"
+    ],
+    "technical_doc": [
+      "https://docs.tradoor.io"
+    ],
+    "announcement": [
+      "https://t.me/tradoor_io"
+    ]
+  },
+  "added": "2025-06-05T09:50:19.000Z",
+  "supply": {
+    "circulating": 14349000,
+    "total": 60000000,
+    "max": 60000000
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 38837,
+  "symbol": "BEAT",
+  "name": "Audiera",
+  "slug": "audiera",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Music"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xcf3232B85b43BCa90E51D38cc06Cc8bB8C8A3E36"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://audiera.fi/"
+    ],
+    "twitter": [
+      "https://twitter.com/Audiera_web3"
+    ],
+    "message_board": [
+      "https://x.com/Audiera_web3"
+    ],
+    "chat": [
+      "https://t.me/Audiera_web3"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xcf3232B85b43BCa90E51D38cc06Cc8bB8C8A3E36"
+    ],
+    "technical_doc": [
+      "https://docs.audiera.fi/"
+    ],
+    "source_code": [
+      "https://github.com/Audition2049"
+    ],
+    "announcement": [
+      "https://x.com/Audiera_web3"
+    ]
+  },
+  "added": "2025-10-30T05:07:08.000Z",
+  "supply": {
+    "circulating": 375516666,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

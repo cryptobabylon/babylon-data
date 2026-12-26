@@ -1,0 +1,52 @@
+{
+  "id": 11092,
+  "symbol": "BGB",
+  "name": "Bitget Token",
+  "slug": "bitget-token-new",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x54D2252757e1672EEaD234D27B1270728fF90581"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bitget.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/bitgetglobal"
+    ],
+    "message_board": [
+      "https://www.instagram.com/bitget_official/"
+    ],
+    "chat": [
+      "https://t.me/Bitget_NewMarket_Bot"
+    ],
+    "facebook": [
+      "https://www.facebook.com/BitgetGlobalOfficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x54D2252757e1672EEaD234D27B1270728fF90581",
+      "https://www.okx.com/web3/explorer/eth/token/0x54D2252757e1672EEaD234D27B1270728fF90581",
+      "https://explorer.morphl2.io/token/0x55d1f1879969bdbB9960d269974564C58DBc3238"
+    ],
+    "technical_doc": [
+      "https://img.bitgetimg.com/multiLang/events/BGB-whitepaper-en-20241227.pdf"
+    ],
+    "announcement": [
+      "https://medium.com/bitgetglobal"
+    ]
+  },
+  "added": "2021-07-29T00:00:00.000Z",
+  "supply": {
+    "circulating": 699992029.6481038,
+    "total": 907875973.6481038,
+    "max": 919992035.98
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": 38590,
+  "symbol": "币安人生",
+  "name": "币安人生",
+  "slug": "bianrensheng",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x924fa68a0FC644485b8df8AbfA0A41C2e7744444"
+    }
+  ],
+  "urls": {
+    "twitter": [
+      "https://twitter.com/1974489756164575458"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x924fa68a0FC644485b8df8AbfA0A41C2e7744444"
+    ]
+  },
+  "added": "2025-10-07T03:15:16.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

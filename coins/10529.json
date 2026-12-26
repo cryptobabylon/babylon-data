@@ -1,0 +1,52 @@
+{
+  "id": 10529,
+  "symbol": "SUN",
+  "name": "Sun [New]",
+  "slug": "sun-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "TRON Ecosystem",
+      "Tron20 Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Tron20",
+      "address": "TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://sun.io/",
+      "https://sunpump.meme/"
+    ],
+    "twitter": [
+      "https://twitter.com/OfficialSUNio"
+    ],
+    "message_board": [
+      "https://medium.com/@sunpumpmeme"
+    ],
+    "chat": [
+      "https://t.me/officialsunecosystem"
+    ],
+    "explorer": [
+      "https://tronscan.org/#/token20/TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S"
+    ],
+    "technical_doc": [
+      "https://sun.io/docs/SUN_V3_Whitepaper_cn.pdf"
+    ],
+    "source_code": [
+      "https://github.com/sunswapteam"
+    ],
+    "announcement": [
+      "https://sunio.zendesk.com/hc/zh-cn/categories/360004849231"
+    ]
+  },
+  "added": "2021-06-21T00:00:00.000Z",
+  "supply": {
+    "circulating": 19214949011.205658,
+    "total": 19214949011.205658,
+    "max": 19900730000
+  }
+}

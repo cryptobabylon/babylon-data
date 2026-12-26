@@ -1,0 +1,47 @@
+{
+  "id": 28850,
+  "symbol": "NOT",
+  "name": "Notcoin",
+  "slug": "notcoin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media",
+      "Gaming",
+      "Memes",
+      "Web3"
+    ],
+    "platform": [
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "TON",
+      "address": "EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://notco.in/"
+    ],
+    "twitter": [
+      "https://twitter.com/notcoin"
+    ],
+    "chat": [
+      "https://t.me/notcoin"
+    ],
+    "explorer": [
+      "https://tonviewer.com/EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT"
+    ],
+    "technical_doc": [
+      "https://cdn.joincommunity.xyz/notcoin/Notcoin_Whitepaper.pdf"
+    ]
+  },
+  "added": "2024-05-09T15:38:45.000Z",
+  "supply": {
+    "circulating": 99429355866.90741,
+    "total": 102452705868.52051,
+    "max": 102456957533.56
+  }
+}

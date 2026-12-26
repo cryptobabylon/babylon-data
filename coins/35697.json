@@ -1,0 +1,43 @@
+{
+  "id": 35697,
+  "symbol": "PI",
+  "name": "Pi",
+  "slug": "pi",
+  "category": "token",
+  "urls": {
+    "website": [
+      "https://minepi.com",
+      "https://pinet.com"
+    ],
+    "twitter": [
+      "https://twitter.com/PiCoreTeam"
+    ],
+    "message_board": [
+      "https://minepi.com/blog/"
+    ],
+    "chat": [
+      "https://t.me/PiAnnouncements"
+    ],
+    "facebook": [
+      "https://www.facebook.com/PiCoreTeam"
+    ],
+    "explorer": [
+      "https://blockexplorer.minepi.com"
+    ],
+    "technical_doc": [
+      "https://minepi.com/white-paper/"
+    ],
+    "source_code": [
+      "https://github.com/orgs/pi-apps/"
+    ],
+    "announcement": [
+      "https://minepi.com/blog/"
+    ]
+  },
+  "added": "2025-02-11T07:16:10.000Z",
+  "supply": {
+    "circulating": 11543189739.184526,
+    "total": 100000000000,
+    "max": 100000000000
+  }
+}

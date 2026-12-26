@@ -1,0 +1,45 @@
+{
+  "id": 33391,
+  "symbol": "DEEP",
+  "name": "DeepBook Protocol",
+  "slug": "deepbook-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://deepbook.tech/"
+    ],
+    "twitter": [
+      "https://twitter.com/DeepBookonSui"
+    ],
+    "chat": [
+      "https://discord.gg/deepbook"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+      "https://suiscan.xyz/mainnet/coin/0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP/txs"
+    ],
+    "technical_doc": [
+      "https://drive.google.com/file/d/12JaXqshtbIgyvWIxV8j2GVRCINafqYqe/view"
+    ],
+    "source_code": [
+      "https://github.com/MystenLabs/deepbookv3"
+    ]
+  },
+  "added": "2024-10-10T05:43:32.000Z",
+  "supply": {
+    "circulating": 6145295222.11112,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

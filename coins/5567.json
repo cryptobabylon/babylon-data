@@ -1,0 +1,67 @@
+{
+  "id": 5567,
+  "symbol": "CELO",
+  "name": "Celo",
+  "slug": "celo",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Mobile",
+      "Payments"
+    ],
+    "platform": [
+      "Near Protocol Ecosystem",
+      "Celo Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Celo",
+      "address": "0x471ece3750da237f93b8e339c536989b8978a438"
+    },
+    {
+      "chain": "Near",
+      "address": "celo.token.a11bd.near"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://celo.org/",
+      "https://www.celocamp.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/Celo"
+    ],
+    "message_board": [
+      "http://forum.celo.org/"
+    ],
+    "chat": [
+      "https://chat.celo.org",
+      "https://t.me/celoplatform"
+    ],
+    "explorer": [
+      "https://celoscan.io",
+      "https://explorer.celo.org",
+      "https://mondo.celo.org",
+      "https://stats.celo.org"
+    ],
+    "reddit": [
+      "https://reddit.com/r/CeloHQ"
+    ],
+    "technical_doc": [
+      "http://docs.celo.org/"
+    ],
+    "source_code": [
+      "https://github.com/celo-org/celo-monorepo/"
+    ]
+  },
+  "added": "2020-05-22T00:00:00.000Z",
+  "supply": {
+    "circulating": 611528205,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

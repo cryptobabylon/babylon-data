@@ -1,0 +1,56 @@
+{
+  "id": 39797,
+  "symbol": "PRL",
+  "name": "Perle",
+  "slug": "perle",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd20fB09A49a8e75Fef536A2dBc68222900287BAc"
+    },
+    {
+      "chain": "Solana",
+      "address": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.perle.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/PerleFDN"
+    ],
+    "message_board": [
+      "https://www.perle.xyz/blog"
+    ],
+    "chat": [
+      "https://t.me/perlelabs"
+    ],
+    "explorer": [
+      "https://solscan.io/token/PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+      "https://bscscan.com/token/0xd20fb09a49a8e75fef536a2dbc68222900287bac"
+    ],
+    "technical_doc": [
+      "https://perle.gitbook.io/perle-docs"
+    ],
+    "announcement": [
+      "https://x.com/CoinbaseMarkets/status/2036540321853505536?s=20"
+    ]
+  },
+  "added": "2026-03-23T07:39:28.000Z",
+  "supply": {
+    "circulating": 175000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

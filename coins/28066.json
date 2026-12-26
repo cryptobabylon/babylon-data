@@ -1,0 +1,44 @@
+{
+  "id": 28066,
+  "symbol": "BANANA",
+  "name": "Banana Gun",
+  "slug": "banana-gun",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x38e68a37e401f7271568cecaac63c6b1e19130b4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bananagun.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/BananaGun"
+    ],
+    "message_board": [
+      "https://www.bananagun.io/blog"
+    ],
+    "chat": [
+      "https://t.me/Banana_Gun_Portal"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x38e68a37e401f7271568cecaac63c6b1e19130b4"
+    ]
+  },
+  "added": "2023-09-20T12:34:29.000Z",
+  "supply": {
+    "circulating": 4012027.43499283,
+    "total": 8402188.16807323,
+    "max": 10000000
+  }
+}

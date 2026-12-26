@@ -1,0 +1,53 @@
+{
+  "id": 38489,
+  "symbol": "COAI",
+  "name": "ChainOpera AI",
+  "slug": "chainopera-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0A8D6C86e1bcE73fE4D0bD531e1a567306836EA5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://chainopera.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/ChainOpera_AI"
+    ],
+    "message_board": [
+      "https://medium.com/@chainopera"
+    ],
+    "chat": [
+      "https://discord.com/invite/chainopera"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x0A8D6C86e1bcE73fE4D0bD531e1a567306836EA5"
+    ],
+    "technical_doc": [
+      "https://paper.chainopera.ai/"
+    ],
+    "source_code": [
+      "https://github.com/ChainOpera-AI/"
+    ],
+    "announcement": [
+      "https://x.com/chainopera_ai"
+    ]
+  },
+  "added": "2025-09-23T11:09:53.000Z",
+  "supply": {
+    "circulating": 188000098,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

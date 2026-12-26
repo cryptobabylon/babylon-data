@@ -1,0 +1,54 @@
+{
+  "id": 2416,
+  "symbol": "THETA",
+  "name": "Theta Network",
+  "slug": "theta-network",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Media",
+      "VR/AR",
+      "Communications & Social Media",
+      "AI & Big Data",
+      "Distributed Computing",
+      "Content Creation",
+      "Entertainment",
+      "Sharing Economy",
+      "Video",
+      "Web3",
+      "DePIN"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://www.thetatoken.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Theta_Network"
+    ],
+    "chat": [
+      "https://discord.com/invite/QfMpeZBfKB"
+    ],
+    "explorer": [
+      "https://explorer.thetatoken.org/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/theta_network"
+    ],
+    "technical_doc": [
+      "https://s3.us-east-2.amazonaws.com/assets.thetatoken.org/Theta-white-paper-latest.pdf?v=1553657855.509"
+    ],
+    "source_code": [
+      "https://github.com/thetatoken"
+    ],
+    "announcement": [
+      "https://bitcointalk.org/index.php?topic=2451089.0"
+    ]
+  },
+  "added": "2018-01-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

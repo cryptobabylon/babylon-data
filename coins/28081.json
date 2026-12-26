@@ -1,0 +1,58 @@
+{
+  "id": 28081,
+  "symbol": "SPX",
+  "name": "SPX6900",
+  "slug": "spx6900",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c"
+    },
+    {
+      "chain": "Solana",
+      "address": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr"
+    },
+    {
+      "chain": "Base",
+      "address": "0x50dA645f148798F68EF2d7dB7C1CB22A6819bb2C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.spx6900.com"
+    ],
+    "twitter": [
+      "https://twitter.com/spx6900"
+    ],
+    "chat": [
+      "https://t.me/SPX6900Portal",
+      "https://warpcast.com/~/channel/spx6900",
+      "https://www.instagram.com/spx6900coin"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xE0f63A424a4439cBE457D80E4f4b51aD25b2c56C",
+      "https://solscan.io/token/J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+      "https://basescan.org/token/0x50dA645f148798F68EF2d7dB7C1CB22A6819bb2C"
+    ],
+    "reddit": [
+      "https://reddit.com/r/spx6900/"
+    ]
+  },
+  "added": "2023-08-17T10:00:00.000Z",
+  "supply": {
+    "circulating": 930993090.07,
+    "total": 930993090.07,
+    "max": 1000000000
+  }
+}

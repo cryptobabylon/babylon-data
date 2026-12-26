@@ -1,0 +1,56 @@
+{
+  "id": 39158,
+  "symbol": "BTW",
+  "name": "Bitway",
+  "slug": "bitway-btw",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x444045B0EE1ee319A660a5E3d604CA0ffA35ACaA"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x3A63DE3572c69a1307ff08394f3Ee7702C16d25d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bitway.com"
+    ],
+    "twitter": [
+      "https://twitter.com/bitwayofficial"
+    ],
+    "message_board": [
+      "https://medium.com/@bitwayofficial"
+    ],
+    "chat": [
+      "https://t.me/bitwaycommunity"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
+      "https://etherscan.io/token/0x3a63de3572c69a1307ff08394f3ee7702c16d25d"
+    ],
+    "technical_doc": [
+      "https://docs.bitway.com/resources/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/bitwaylabs"
+    ],
+    "announcement": [
+      "https://t.me/bitwayann"
+    ]
+  },
+  "added": "2025-12-21T21:12:37.000Z",
+  "supply": {
+    "circulating": 3114656104,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

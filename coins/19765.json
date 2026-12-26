@@ -1,0 +1,47 @@
+{
+  "id": 19765,
+  "symbol": "BIRB",
+  "name": "Moonbirds",
+  "slug": "moonbirds",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://moonbirds.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/moonbirds"
+    ],
+    "chat": [
+      "https://discord.com/invite/moonbirds"
+    ],
+    "explorer": [
+      "https://solscan.io/token/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG"
+    ],
+    "technical_doc": [
+      "https://x.com/moonbirds/status/2011438210207883605"
+    ],
+    "source_code": [
+      "https://github.com/Moonbirds-OCG"
+    ]
+  },
+  "added": "2022-04-25T20:49:07.000Z",
+  "supply": {
+    "circulating": 285000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

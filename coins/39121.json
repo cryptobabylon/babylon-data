@@ -1,0 +1,47 @@
+{
+  "id": 39121,
+  "symbol": "MAGMA",
+  "name": "Magma Finance",
+  "slug": "magma-finance",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x9f854b3ad20f8161ec0886f15f4a1752bf75d22261556f14cc8d3a1c5d50e529::magma::MAGMA"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://magmafinance.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Magma_Finance"
+    ],
+    "message_board": [
+      "https://medium.com/@MagmaFinance"
+    ],
+    "chat": [
+      "https://discord.com/invite/magmafinance"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0x9f854b3ad20f8161ec0886f15f4a1752bf75d22261556f14cc8d3a1c5d50e529::magma::MAGMA"
+    ],
+    "technical_doc": [
+      "https://magma-finance-1.gitbook.io/magma-finance/"
+    ],
+    "source_code": [
+      "https://github.com/MagmaFinanceIO/magma-core-public"
+    ]
+  },
+  "added": "2025-12-12T08:51:05.000Z",
+  "supply": {
+    "circulating": 306875000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

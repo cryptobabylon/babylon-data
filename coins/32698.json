@@ -1,0 +1,43 @@
+{
+  "id": 32698,
+  "symbol": "DOGS",
+  "name": "DOGS",
+  "slug": "dogs",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Communications & Social Media",
+      "Memes"
+    ],
+    "platform": [
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "TON",
+      "address": "EQCvxJy4eG8hyHBFsZ7eePxrRsUQSFE_jpptRAYBmcG_DOGS"
+    }
+  ],
+  "urls": {
+    "website": [
+      "http://dogs.dev/?utm_source=coinmarketcap",
+      "https://t.me/dogshouse_bot"
+    ],
+    "twitter": [
+      "https://twitter.com/realDogsHouse"
+    ],
+    "chat": [
+      "https://t.me/dogs_community"
+    ],
+    "explorer": [
+      "https://tonviewer.com/EQCvxJy4eG8hyHBFsZ7eePxrRsUQSFE_jpptRAYBmcG_DOGS"
+    ]
+  },
+  "added": "2024-08-26T12:00:00.000Z",
+  "supply": {
+    "circulating": 516750000000,
+    "total": 545217353977.2271,
+    "max": 550000000000
+  }
+}

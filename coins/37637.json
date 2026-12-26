@@ -1,0 +1,72 @@
+{
+  "id": 37637,
+  "symbol": "SOMI",
+  "name": "Somnia",
+  "slug": "somnia",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "industry": [
+      "Entertainment"
+    ],
+    "platform": [
+      "Somnia Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1B0F6590d21dc02B92ad3A7D00F8884dC4f1aed9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa9616e5e23EC1582c2828B025bEcf3Ef610e266F"
+    },
+    {
+      "chain": "Base",
+      "address": "0x47636b3188774a3E7273D85A537b9bA4Ee7b2535"
+    },
+    {
+      "chain": "Somnia",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://somnia.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/somnia_network"
+    ],
+    "message_board": [
+      "https://somnianetwork.substack.com/"
+    ],
+    "chat": [
+      "https://t.me/somnianetwork",
+      "https://discord.com/invite/somnia"
+    ],
+    "explorer": [
+      "https://explorer.somnia.network/",
+      "https://bscscan.com/address/0xa9616e5e23EC1582c2828B025bEcf3Ef610e266F",
+      "https://etherscan.io/address/0x1B0F6590d21dc02B92ad3A7D00F8884dC4f1aed9",
+      "https://basescan.org/address/0x47636b3188774a3E7273D85A537b9bA4Ee7b2535"
+    ],
+    "reddit": [
+      "https://reddit.com/r/SomniaNetwork"
+    ],
+    "technical_doc": [
+      "https://docs.somnia.network/"
+    ],
+    "announcement": [
+      "https://blog.somnia.network/"
+    ]
+  },
+  "added": "2025-08-06T20:46:01.000Z",
+  "supply": {
+    "circulating": 286992647,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

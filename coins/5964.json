@@ -1,0 +1,67 @@
+{
+  "id": 5964,
+  "symbol": "TWT",
+  "name": "Trust Wallet Token",
+  "slug": "trust-wallet-token",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x4b0f1812e5df2a09796481ff14017e6005508003"
+    },
+    {
+      "chain": "BNB Beacon Chain (BEP2)",
+      "address": "TWT-8C2"
+    },
+    {
+      "chain": "Solana",
+      "address": "HZNpqL7RT9gxf9eWoWsWzC5DfjzQ41XTQgEA7p3VzaaD"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://trustwallet.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/TrustWallet"
+    ],
+    "message_board": [
+      "https://trustwallet.com/blog"
+    ],
+    "chat": [
+      "https://t.me/trustwallet",
+      "https://discord.gg/trustwallet"
+    ],
+    "facebook": [
+      "https://www.facebook.com/trustweb3"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x4b0f1812e5df2a09796481ff14017e6005508003",
+      "https://explorer.binance.org/asset/TWT-8C2",
+      "https://solscan.io/token/HZNpqL7RT9gxf9eWoWsWzC5DfjzQ41XTQgEA7p3VzaaD",
+      "https://www.oklink.com/bsc/token/0x4b0f1812e5df2a09796481ff14017e6005508003"
+    ],
+    "reddit": [
+      "https://reddit.com/r/trustapp"
+    ],
+    "source_code": [
+      "https://github.com/trustwallet"
+    ],
+    "announcement": [
+      "https://t.me/trust_announcements"
+    ]
+  },
+  "added": "2020-07-30T00:00:00.000Z",
+  "supply": {
+    "circulating": 429860515.46,
+    "total": 999860531.46,
+    "max": 999860531.46
+  }
+}

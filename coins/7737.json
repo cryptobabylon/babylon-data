@@ -1,0 +1,64 @@
+{
+  "id": 7737,
+  "symbol": "API3",
+  "name": "Api3",
+  "slug": "api3",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polygon Ecosystem",
+      "Fantom Ecosystem",
+      "Cardano Ecosystem",
+      "Cardano",
+      "Injective Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0b38210ea11411557c13457D4dA7dC6ea731B88a"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://api3.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/API3DAO"
+    ],
+    "message_board": [
+      "https://medium.com/api3"
+    ],
+    "chat": [
+      "https://t.me/API3DAO",
+      "https://discord.com/invite/qnRrcfnm5W"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x0b38210ea11411557c13457D4dA7dC6ea731B88a",
+      "https://app.nansen.ai/token-god-mode?chain=ethereum&tab=transactions&tokenAddress=0x0b38210ea11411557c13457D4dA7dC6ea731B88a",
+      "https://ethplorer.io/address/0x0b38210ea11411557c13457D4dA7dC6ea731B88a"
+    ],
+    "reddit": [
+      "https://reddit.com/r/API3"
+    ],
+    "technical_doc": [
+      "https://ivory-general-mouse-678.mypinata.cloud/ipfs/bafybeihrqolxtycbb4oadz5phdvrk6d2m3z6etfcj663mon242qeox26dq"
+    ],
+    "source_code": [
+      "https://github.com/api3dao"
+    ],
+    "announcement": [
+      "https://medium.com/api3/api3-decentralized-apis-for-the-decentralized-web-d711f47190ac"
+    ]
+  },
+  "added": "2020-11-21T00:00:00.000Z",
+  "supply": {
+    "circulating": 86421978,
+    "total": 200000000,
+    "max": 200000000
+  }
+}

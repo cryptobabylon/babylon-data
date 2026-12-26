@@ -1,0 +1,38 @@
+{
+  "id": 42022,
+  "symbol": "STONK",
+  "name": "STONK (stonkfun.xyz)",
+  "slug": "stonk-fun",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.stonkfun.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/LaunchOnSF"
+    ],
+    "chat": [
+      "https://t.me/stonkfunxyz"
+    ],
+    "explorer": [
+      "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+    ]
+  },
+  "added": "2026-09-06T22:40:32.000Z",
+  "supply": {
+    "circulating": 749894742.2901677,
+    "total": 749894742.2901677,
+    "max": 1000000000
+  }
+}

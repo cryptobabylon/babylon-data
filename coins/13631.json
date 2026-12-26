@@ -1,0 +1,52 @@
+{
+  "id": 13631,
+  "symbol": "MANTA",
+  "name": "Manta Network",
+  "slug": "manta-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Manta Pacific Ecosystem"
+    ],
+    "industry": [
+      "Web3"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Manta Pacific",
+      "address": "0x95CeF13441Be50d20cA4558CC0a27B601aC544E5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://manta.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/MantaNetwork"
+    ],
+    "message_board": [
+      "https://mantanetwork.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/mantanetworkofficial"
+    ],
+    "explorer": [
+      "https://pacific-explorer.manta.network/token/0x95CeF13441Be50d20cA4558CC0a27B601aC544E5?tab=token_transfers",
+      "https://www.oklink.com/manta",
+      "https://manta.dex.guru/"
+    ],
+    "technical_doc": [
+      "https://mantanetwork.medium.com/the-manta-pacific-roadmap-d09a9d918553"
+    ],
+    "source_code": [
+      "https://github.com/Manta-Network"
+    ]
+  },
+  "added": "2024-01-18T10:00:24.000Z",
+  "supply": {
+    "circulating": 482016891.6477506,
+    "total": 1000000000
+  }
+}

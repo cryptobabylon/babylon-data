@@ -1,0 +1,63 @@
+{
+  "id": 38417,
+  "symbol": "RIVER",
+  "name": "River",
+  "slug": "river",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3"
+    },
+    {
+      "chain": "Base",
+      "address": "0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://app.riverai.inc/",
+      "https://www.riverai.inc/"
+    ],
+    "twitter": [
+      "https://twitter.com/RiverdotInc"
+    ],
+    "message_board": [
+      "https://x.com/River4fun"
+    ],
+    "chat": [
+      "https://t.me/river_inc",
+      "https://discord.com/invite/river-inc"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3",
+      "https://bscscan.com/token/0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3"
+    ],
+    "technical_doc": [
+      "https://docs.riverai.inc/"
+    ],
+    "source_code": [
+      "https://github.com/Satoshi-Protocol/satoshi-core"
+    ],
+    "announcement": [
+      "https://x.com/River4fun"
+    ]
+  },
+  "added": "2025-09-16T20:02:42.000Z",
+  "supply": {
+    "circulating": 41280556,
+    "total": 100000000,
+    "max": 100000000
+  }
+}
