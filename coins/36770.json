@@ -1,0 +1,49 @@
+{
+  "id": 36770,
+  "symbol": "AIN",
+  "name": "Infinity Ground",
+  "slug": "infinity-ground",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x9558a9254890B2A8B057a789F413631B9084f4a3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.infinityg.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/infinityg_ai"
+    ],
+    "chat": [
+      "https://t.me/InfinityGround_AI"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x9558a9254890B2A8B057a789F413631B9084f4a3",
+      "https://bscscan.com/address/0x9558a9254890B2A8B057a789F413631B9084f4a3#code"
+    ],
+    "technical_doc": [
+      "https://infinity-ground.gitbook.io/whitepaper"
+    ],
+    "announcement": [
+      "https://x.com/infinityg_ai"
+    ]
+  },
+  "added": "2025-06-09T09:31:23.000Z",
+  "supply": {
+    "circulating": 318966866.4485252,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

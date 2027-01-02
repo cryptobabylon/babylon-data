@@ -1,0 +1,54 @@
+{
+  "id": 28829,
+  "symbol": "MAVIA",
+  "name": "Heroes of Mavia",
+  "slug": "heroes-of-mavia",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x24fcFC492C1393274B6bcd568ac9e225BEc93584"
+    },
+    {
+      "chain": "Base",
+      "address": "0x24fcFC492C1393274B6bcd568ac9e225BEc93584"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x24fcfc492c1393274b6bcd568ac9e225bec93584"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://mavia.com"
+    ],
+    "twitter": [
+      "https://twitter.com/MaviaGame"
+    ],
+    "chat": [
+      "http://discord.gg/maviaofficial",
+      "https://t.me/MaviaAnnouncements"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x24fcfc492c1393274b6bcd568ac9e225bec93584",
+      "https://basescan.org/token/0x24fcfc492c1393274b6bcd568ac9e225bec93584",
+      "https://bscscan.com/token/0x24fcFC492C1393274B6bcd568ac9e225BEc93584"
+    ]
+  },
+  "added": "2024-02-06T12:20:20.000Z",
+  "supply": {
+    "circulating": 250000000,
+    "total": 250000000,
+    "max": 256989887.032251
+  }
+}

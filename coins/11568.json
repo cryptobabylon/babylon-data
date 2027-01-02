@@ -1,0 +1,54 @@
+{
+  "id": 11568,
+  "symbol": "AGLD",
+  "name": "Adventure Gold",
+  "slug": "adventure-gold",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x32353a6c91143bfd6c7d363b546e62a9a2489a20"
+    },
+    {
+      "chain": "Solana",
+      "address": "7dnMwS2yE6NE1PX81B9Xpm7zUhFXmQABqUiHHzWXiEBn"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://adventurelayer.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/AdventureLayer"
+    ],
+    "message_board": [
+      "https://medium.com/@aglddao"
+    ],
+    "chat": [
+      "https://discord.com/invite/aJxvgkj"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x32353a6c91143bfd6c7d363b546e62a9a2489a20",
+      "https://solscan.io/token/7dnMwS2yE6NE1PX81B9Xpm7zUhFXmQABqUiHHzWXiEBn",
+      "https://ethplorer.io/address/0x32353a6c91143bfd6c7d363b546e62a9a2489a20"
+    ],
+    "technical_doc": [
+      "https://whitepaper.adventurelayer.xyz"
+    ]
+  },
+  "added": "2021-09-02T10:19:07.000Z",
+  "supply": {
+    "circulating": 92830001,
+    "total": 92830001,
+    "max": 96000000
+  }
+}

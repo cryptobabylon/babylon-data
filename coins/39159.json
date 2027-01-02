@@ -1,0 +1,66 @@
+{
+  "id": 39159,
+  "symbol": "BREV",
+  "name": "Brevis",
+  "slug": "brevis",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Distributed Computing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x086F405146Ce90135750Bbec9A063a8B20A8bfFb"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x086f405146ce90135750bbec9a063a8b20a8bffb"
+    },
+    {
+      "chain": "Base",
+      "address": "0x086f405146ce90135750bbec9a063a8b20a8bffb"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://brevis.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/brevis_zk"
+    ],
+    "message_board": [
+      "https://blog.brevis.network/"
+    ],
+    "chat": [
+      "https://discord.com/invite/brevis"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x086f405146ce90135750bbec9a063a8b20a8bffb",
+      "https://bscscan.com/token/0x086f405146ce90135750bbec9a063a8b20a8bffb",
+      "https://basescan.org/token/0x086f405146ce90135750bbec9a063a8b20a8bffb"
+    ],
+    "technical_doc": [
+      "https://brevis.network/whitepaper/provernet.pdf"
+    ],
+    "source_code": [
+      "https://github.com/brevis-network/brevis-token/tree/main/src"
+    ],
+    "announcement": [
+      "https://x.com/brevis_zk"
+    ]
+  },
+  "added": "2026-01-06T12:00:00.000Z",
+  "supply": {
+    "circulating": 250000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

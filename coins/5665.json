@@ -1,0 +1,61 @@
+{
+  "id": 5665,
+  "symbol": "HNT",
+  "name": "Helium",
+  "slug": "helium",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "Distributed Computing",
+      "IoT",
+      "Web3",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.helium.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/helium"
+    ],
+    "message_board": [
+      "http://blog.helium.com/"
+    ],
+    "chat": [
+      "http://discord.gg/helium"
+    ],
+    "explorer": [
+      "https://solscan.io/token/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "https://world.helium.com/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/HeliumNetwork"
+    ],
+    "technical_doc": [
+      "http://docs.helium.com/"
+    ],
+    "source_code": [
+      "https://github.com/helium/"
+    ],
+    "announcement": [
+      "http://discord.gg/helium"
+    ]
+  },
+  "added": "2020-06-05T00:00:00.000Z",
+  "supply": {
+    "circulating": 186321438.2959488,
+    "total": 186321438.2959488,
+    "max": 223000000
+  }
+}

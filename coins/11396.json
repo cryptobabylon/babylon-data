@@ -1,0 +1,56 @@
+{
+  "id": 11396,
+  "symbol": "JOE",
+  "name": "JOE",
+  "slug": "joe",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Avalanche Ecosystem",
+      "Arbitrum Ecosystem",
+      "Mantle Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0x6e84a6216eA6dACC71eE8E6b0a5B7322EEbC0fDd"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x371c7ec6D8039ff7933a2AA28EB827Ffe1F52f07"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0x371c7ec6D8039ff7933a2AA28EB827Ffe1F52f07"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.lfj.gg/"
+    ],
+    "twitter": [
+      "https://twitter.com/LFJ_gg"
+    ],
+    "message_board": [
+      "https://joecontent.substack.com/"
+    ],
+    "chat": [
+      "https://discord.gg/lfj"
+    ],
+    "explorer": [
+      "https://snowscan.xyz/token/0x6e84a6216eA6dACC71eE8E6b0a5B7322EEbC0fDd",
+      "https://snowtrace.io/token/0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
+      "https://avascan.info/blockchain/c/token/0x6e84a6216eA6dACC71eE8E6b0a5B7322EEbC0fDd"
+    ],
+    "source_code": [
+      "https://github.com/traderjoe-xyz"
+    ]
+  },
+  "added": "2021-08-25T21:39:22.000Z",
+  "supply": {
+    "circulating": 484960836,
+    "total": 464573155,
+    "max": 500000000
+  }
+}

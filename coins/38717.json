@@ -1,0 +1,63 @@
+{
+  "id": 38717,
+  "symbol": "BLUAI",
+  "name": "Bluwhale",
+  "slug": "bluwhale",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xed9Ae3DEF8d6F052971Bb8b6d1975FF267Cf9aaD"
+    },
+    {
+      "chain": "Solana",
+      "address": "6ZnCkq5t8XG4q42b5JiVvU6hV5cZFaNdSBoFq5E7Vf9q"
+    },
+    {
+      "chain": "Sui Network",
+      "address": "0xf8bfaf1cfefdc539a00e0bc37213c8f339cb411a6b0c4c023ed92f36c68d0fb6::bluwhale_ai::BLUWHALE_AI"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.bluwhale.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/bluwhaleai"
+    ],
+    "message_board": [
+      "https://www.linkedin.com/company/bluwhaleai"
+    ],
+    "chat": [
+      "https://t.me/bluwhaleofficial",
+      "https://discord.gg/bluwhale"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xed9Ae3DEF8d6F052971Bb8b6d1975FF267Cf9aaD",
+      "https://suiscan.xyz/mainnet/coin/0xf8bfaf1cfefdc539a00e0bc37213c8f339cb411a6b0c4c023ed92f36c68d0fb6::bluwhale_ai::BLUWHALE_AI/traders",
+      "https://solscan.io/token/6ZnCkq5t8XG4q42b5JiVvU6hV5cZFaNdSBoFq5E7Vf9q"
+    ],
+    "technical_doc": [
+      "https://assets-global.website-files.com/63eeffaede17fe02b68b432c/6566eb457ffbc3832139c739_Bluwhale_Whitepaper.pdf"
+    ],
+    "announcement": [
+      "http://bit.ly/433u5oH"
+    ]
+  },
+  "added": "2025-10-20T03:36:16.000Z",
+  "supply": {
+    "circulating": 1228000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

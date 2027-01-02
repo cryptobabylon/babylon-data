@@ -1,0 +1,45 @@
+{
+  "id": 32684,
+  "symbol": "S",
+  "name": "Sonic",
+  "slug": "sonic",
+  "category": "coin",
+  "contracts": [
+    {
+      "chain": "Sonic",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.soniclabs.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/SonicLabs"
+    ],
+    "message_board": [
+      "https://blog.soniclabs.com/"
+    ],
+    "chat": [
+      "https://t.me/Sonic_English",
+      "https://discord.com/invite/3Ynr2QDSnB"
+    ],
+    "explorer": [
+      "https://sonicscan.org/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/0xSonic"
+    ],
+    "technical_doc": [
+      "https://www.soniclabs.com/litepaper"
+    ],
+    "source_code": [
+      "https://github.com/0xsoniclabs"
+    ]
+  },
+  "added": "2025-01-03T14:11:26.000Z",
+  "supply": {
+    "circulating": 4376635407.74,
+    "total": 4702780612
+  }
+}

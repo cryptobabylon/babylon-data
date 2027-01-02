@@ -1,0 +1,53 @@
+{
+  "id": 38841,
+  "symbol": "UAI",
+  "name": "UnifAI Network",
+  "slug": "unifai-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://unifai.network"
+    ],
+    "twitter": [
+      "https://twitter.com/UnifaiNetwork"
+    ],
+    "message_board": [
+      "https://unifainetwork.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/unifai_network/"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0"
+    ],
+    "technical_doc": [
+      "https://docs.unifai.network/"
+    ],
+    "source_code": [
+      "https://github.com/unifai-network"
+    ],
+    "announcement": [
+      "https://x.com/UnifaiNetwork"
+    ]
+  },
+  "added": "2025-10-30T07:37:46.000Z",
+  "supply": {
+    "circulating": 368847180.10782194,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

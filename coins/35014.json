@@ -1,0 +1,71 @@
+{
+  "id": 35014,
+  "symbol": "DRV",
+  "name": "Derive",
+  "slug": "derive",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x9d0E8f5b25384C7310CB8C6aE32C8fbeb645d083"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xB1D1eae60EEA9525032a6DCb4c1CE336a1dE71BE"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0x33800De7E817A70A694F31476313A7c572BBa100"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x77b7787a09818502305C95d68A2571F090abb135"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.derive.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/derivexyz"
+    ],
+    "message_board": [
+      "https://blog.derive.xyz/"
+    ],
+    "chat": [
+      "https://discord.gg/derive"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xB1D1eae60EEA9525032a6DCb4c1CE336a1dE71BE",
+      "https://explorer.derive.xyz/token/0x2EE0fd70756EDC663AcC9676658A1497C247693A",
+      "https://arbiscan.io/token/0x77b7787a09818502305C95d68A2571F090abb135",
+      "https://optimistic.etherscan.io/token/0x33800De7E817A70A694F31476313A7c572BBa100"
+    ],
+    "technical_doc": [
+      "https://www.derive.xyz/files/v2-whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/derivexyz"
+    ],
+    "announcement": [
+      "https://blog.derive.xyz/announcing-lyra-v2/"
+    ]
+  },
+  "added": "2025-01-14T02:54:55.000Z",
+  "supply": {
+    "circulating": 954230352.237838,
+    "total": 1500000000,
+    "max": 1500000000
+  }
+}

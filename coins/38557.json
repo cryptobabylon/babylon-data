@@ -1,0 +1,38 @@
+{
+  "id": 38557,
+  "symbol": "4",
+  "name": "4",
+  "slug": "4four",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0A43fC31a73013089DF59194872Ecae4cAe14444"
+    }
+  ],
+  "urls": {
+    "twitter": [
+      "https://twitter.com/4onbsc"
+    ],
+    "chat": [
+      "https://t.me/ticker4"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x0a43fc31a73013089df59194872ecae4cae14444"
+    ]
+  },
+  "added": "2025-10-02T09:38:05.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

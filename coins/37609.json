@@ -1,0 +1,60 @@
+{
+  "id": 37609,
+  "symbol": "IN",
+  "name": "INFINIT",
+  "slug": "infinit",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x61fac5f038515572d6f42d4bcb6b581642753d50"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x61fac5f038515572d6f42d4bcb6b581642753d50"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://infinit.tech/"
+    ],
+    "twitter": [
+      "https://twitter.com/Infinit_Labs"
+    ],
+    "message_board": [
+      "https://medium.com/@infinit_labs/introducing-infinit-intelligence-ai-powered-engine-for-defi-e3faf9f5d8b4"
+    ],
+    "chat": [
+      "https://t.me/infinit_labs",
+      "https://discord.com/invite/d24D5kjwj4"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x61fac5f038515572d6f42d4bcb6b581642753d50",
+      "https://bscscan.com/token/0x61fac5f038515572d6f42d4bcb6b581642753d50"
+    ],
+    "technical_doc": [
+      "https://drive.google.com/file/d/1OIXvc2sis97FieGkkjENKvO7MDmUbQlH/view"
+    ],
+    "source_code": [
+      "https://github.com/infinit-xyz/"
+    ],
+    "announcement": [
+      "https://medium.com/@infinit_labs"
+    ]
+  },
+  "added": "2025-08-05T05:52:34.000Z",
+  "supply": {
+    "circulating": 345068683,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

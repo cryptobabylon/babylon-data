@@ -1,0 +1,78 @@
+{
+  "id": 3814,
+  "symbol": "CELR",
+  "name": "Celer Network",
+  "slug": "celer-network",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Enterprise Solutions",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Polkadot",
+      "Arbitrum Ecosystem",
+      "Oasis Ecosystem",
+      "Moonbeam Ecosystem",
+      "Sei Ecosystem",
+      "Metis Andromeda Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x4f9254c83eb525f9fcf346490bbb3ed28a81c667"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1f9f6a696c6fd109cd3956f45dc709d2b3902163"
+    },
+    {
+      "chain": "Moonbeam",
+      "address": "0x3795C36e7D12A8c252A20C5a7B455f7c57b60283"
+    },
+    {
+      "chain": "Oasis Network",
+      "address": "0xf6a939e773fa4a63fd53f86bbbb279caad955035"
+    },
+    {
+      "chain": "Metis Andromeda",
+      "address": "0x516e6D96896Aea92cE5e78B0348FD997F13802ad"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.celer.network/#"
+    ],
+    "twitter": [
+      "https://twitter.com/CelerNetwork"
+    ],
+    "message_board": [
+      "https://blog.celer.network/",
+      "https://blog.celer.network/"
+    ],
+    "chat": [
+      "https://t.me/celernetwork",
+      "https://discord.gg/Trhab5w"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x4f9254c83eb525f9fcf346490bbb3ed28a81c667",
+      "https://bscscan.com/token/0x1f9f6a696c6fd109cd3956f45dc709d2b3902163",
+      "https://explorer.emerald.oasis.dev/token/0xf6a939e773fa4A63fd53f86bbbB279CaAD955035/token-transfers",
+      "https://moonbeam.moonscan.io/token/0x3795C36e7D12A8c252A20C5a7B455f7c57b60283"
+    ],
+    "technical_doc": [
+      "https://im-docs.celer.network/developer/celer-im-overview"
+    ],
+    "source_code": [
+      "https://github.com/celer-network"
+    ]
+  },
+  "added": "2019-03-25T00:00:00.000Z",
+  "supply": {
+    "circulating": 7817424106.9912,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

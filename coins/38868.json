@@ -1,0 +1,49 @@
+{
+  "id": 38868,
+  "symbol": "SENT",
+  "name": "Sentient",
+  "slug": "sentient",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x56A3BA04E95d34268A19b2a4474DC979baBDaf76"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.sentient.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/SentientAGI"
+    ],
+    "message_board": [
+      "https://blog.sentient.xyz/"
+    ],
+    "chat": [
+      "https://discord.com/invite/sentientfoundation"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x56A3BA04E95d34268A19b2a4474DC979baBDaf76"
+    ],
+    "technical_doc": [
+      "https://sentient.foundation/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/sentient-agi"
+    ]
+  },
+  "added": "2026-01-22T10:00:00.000Z",
+  "supply": {
+    "circulating": 7237878887,
+    "total": 34359738368
+  }
+}

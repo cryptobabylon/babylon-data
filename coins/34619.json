@@ -1,0 +1,51 @@
+{
+  "id": 34619,
+  "symbol": "VANA",
+  "name": "Vana",
+  "slug": "vana",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.vana.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/vana"
+    ],
+    "message_board": [
+      "https://www.vana.org/post"
+    ],
+    "chat": [
+      "https://discord.gg/vanabuilders"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7ff7fa94b8b66ef313f7970d4eebd2cb3103a2c0",
+      "https://vanascan.io/"
+    ],
+    "technical_doc": [
+      "https://docs.vana.org/docs/vana-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/vana-com"
+    ],
+    "announcement": [
+      "https://www.vana.org/post"
+    ]
+  },
+  "added": "2024-12-13T12:20:10.000Z",
+  "supply": {
+    "circulating": 30084000,
+    "total": 112641600,
+    "max": 120000000
+  }
+}

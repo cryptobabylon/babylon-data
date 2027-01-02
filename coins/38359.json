@@ -1,0 +1,50 @@
+{
+  "id": 38359,
+  "symbol": "STBL",
+  "name": "STBL",
+  "slug": "stbl",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x8dedf84656fa932157e27c060d8613824e7979e3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.stbl.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/stbl_official"
+    ],
+    "message_board": [
+      "https://www.stbl.com/blog"
+    ],
+    "chat": [
+      "https://discord.gg/3836sSbHMr"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x8dedf84656fa932157e27c060d8613824e7979e3"
+    ],
+    "technical_doc": [
+      "https://docs.stbl.com/overview/introduction/"
+    ],
+    "source_code": [
+      "https://github.com/USD-Pi-Protocol"
+    ],
+    "announcement": [
+      "https://www.coindesk.com/business/2025/09/18/tether-tokenization-pioneers-unveil-startup-focused-on-genius-aligned-digital-dollars"
+    ]
+  },
+  "added": "2025-09-11T04:53:17.000Z",
+  "supply": {
+    "circulating": 700000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

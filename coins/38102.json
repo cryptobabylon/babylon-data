@@ -1,0 +1,50 @@
+{
+  "id": 38102,
+  "symbol": "ARIA",
+  "name": "AriaAI",
+  "slug": "aria-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5d3A12c42E5372B2CC3264AB3cdcF660a1555238"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.playariagame.com"
+    ],
+    "twitter": [
+      "https://twitter.com/PlayAriaGame"
+    ],
+    "message_board": [
+      "https://medium.com/@PlayAriaGame"
+    ],
+    "chat": [
+      "https://t.me/ariagame"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x5d3A12c42E5372B2CC3264AB3cdcF660a1555238"
+    ],
+    "technical_doc": [
+      "https://docs.playariagame.com/"
+    ],
+    "announcement": [
+      "https://t.me/playaria"
+    ]
+  },
+  "added": "2025-08-18T05:12:37.000Z",
+  "supply": {
+    "circulating": 439999667,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

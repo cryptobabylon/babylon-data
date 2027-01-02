@@ -1,0 +1,51 @@
+{
+  "id": 36319,
+  "symbol": "AIOT",
+  "name": "OKZOO",
+  "slug": "okzoo",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "IoT"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://okzoo.app/"
+    ],
+    "twitter": [
+      "https://twitter.com/okzoo_app"
+    ],
+    "chat": [
+      "https://discord.com/invite/okzooapp"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5"
+    ],
+    "technical_doc": [
+      "https://okzoo.app/en/docs"
+    ],
+    "source_code": [
+      "https://github.com/orgs/okzoo-app/"
+    ],
+    "announcement": [
+      "https://t.me/OKZOO_ANN"
+    ]
+  },
+  "added": "2025-04-23T11:09:28.000Z",
+  "supply": {
+    "circulating": 559249999,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

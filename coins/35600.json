@@ -1,0 +1,63 @@
+{
+  "id": 35600,
+  "symbol": "SIGN",
+  "name": "Sign",
+  "slug": "sign",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x868FCEd65edBF0056c4163515dD840e9f287A4c3"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x868fced65edbf0056c4163515dd840e9f287a4c3"
+    },
+    {
+      "chain": "Base",
+      "address": "0x868fced65edbf0056c4163515dd840e9f287a4c3"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://sign.global/"
+    ],
+    "twitter": [
+      "https://twitter.com/sign"
+    ],
+    "message_board": [
+      "https://medium.com/ethsign"
+    ],
+    "chat": [
+      "https://t.me/signeverythingonchain",
+      "https://t.me/orangedynasty"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x868FCEd65edBF0056c4163515dD840e9f287A4c3",
+      "https://bscscan.com/token/0x868fced65edbf0056c4163515dd840e9f287a4c3",
+      "https://basescan.org/token/0x868fced65edbf0056c4163515dd840e9f287a4c3"
+    ],
+    "technical_doc": [
+      "https://docs.sign.global/"
+    ],
+    "source_code": [
+      "http://github.com/ethsign"
+    ],
+    "announcement": [
+      "https://x.com/ethsign"
+    ]
+  },
+  "added": "2025-04-25T14:19:12.000Z",
+  "supply": {
+    "circulating": 2843333332,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

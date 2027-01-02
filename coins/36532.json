@@ -1,0 +1,41 @@
+{
+  "id": 36532,
+  "symbol": "B",
+  "name": "BUILDon",
+  "slug": "buildon",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x6bdcce4a559076e37755a78ce0c06214e59e4444"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://buildon.online/"
+    ],
+    "twitter": [
+      "https://twitter.com/BUILDonBsc_AI"
+    ],
+    "chat": [
+      "https://t.me/BUILDonBsc_AI"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x6bdcce4a559076e37755a78ce0c06214e59e4444",
+      "https://bscscan.com/address/0x6bdcce4a559076e37755a78ce0c06214e59e4444"
+    ]
+  },
+  "added": "2025-05-16T08:07:37.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000
+  }
+}

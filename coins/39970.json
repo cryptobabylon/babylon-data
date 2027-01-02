@@ -1,0 +1,50 @@
+{
+  "id": 39970,
+  "symbol": "ARX",
+  "name": "Arcium",
+  "slug": "arcium",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xd5f6ef5deabe61e6d5cdb49bfb6f156f2c1ca715"
+    },
+    {
+      "chain": "Solana",
+      "address": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.arcium.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/arcium"
+    ],
+    "chat": [
+      "https://discord.gg/arcium"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xd5f6ef5deabe61e6d5cdb49bfb6f156f2c1ca715#transactions",
+      "https://solscan.io/token/ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs"
+    ],
+    "technical_doc": [
+      "https://www.arcium.com/articles/arcium-purplepaper"
+    ],
+    "source_code": [
+      "https://github.com/arcium-hq"
+    ]
+  },
+  "added": "2026-05-08T09:22:30.000Z",
+  "supply": {
+    "circulating": 208831342,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

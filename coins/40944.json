@@ -1,0 +1,45 @@
+{
+  "id": 40944,
+  "symbol": "MARSCOIN",
+  "name": "MarsCoin",
+  "slug": "marscoin-meme-bsc",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xFe189E97832DA1573e4e4Ff034F4fFC3a15c7777"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.marscoinbnb.com/",
+      "https://flap.sh/bnb/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777"
+    ],
+    "twitter": [
+      "https://twitter.com/MarsCoin7777"
+    ],
+    "message_board": [
+      "https://dexscreener.com/bsc/0x94f3ed36706c746ad59fadcaf271b7431ab1d8f1"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777"
+    ],
+    "announcement": [
+      "https://x.com/MarsCoinonBNB/status/2082955328644403553"
+    ]
+  },
+  "added": "2026-07-30T08:32:53.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

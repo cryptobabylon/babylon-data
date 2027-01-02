@@ -1,0 +1,57 @@
+{
+  "id": 37456,
+  "symbol": "OPEN",
+  "name": "OpenLedger",
+  "slug": "openledger",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xa227cc36938f0c9e09ce0e64dfab226cad739447"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xa227cc36938f0c9e09ce0e64dfab226cad739447"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.openledger.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/Openledgerhq"
+    ],
+    "message_board": [
+      "https://www.openledger.xyz/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/OpenLedger"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xa227cc36938f0c9e09ce0e64dfab226cad739447",
+      "https://bscscan.com/address/0xa227cc36938f0c9e09ce0e64dfab226cad739447",
+      "https://etherscan.io/address/0xa227cc36938f0c9e09ce0e64dfab226cad739447"
+    ],
+    "technical_doc": [
+      "https://www.openledgerfoundation.com/white-paper"
+    ],
+    "announcement": [
+      "https://x.com/OpenledgerHQ/status/1963886150403162388"
+    ]
+  },
+  "added": "2025-07-22T08:35:29.000Z",
+  "supply": {
+    "circulating": 356621380,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

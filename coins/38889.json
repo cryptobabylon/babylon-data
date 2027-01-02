@@ -1,0 +1,56 @@
+{
+  "id": 38889,
+  "symbol": "BSB",
+  "name": "Block Street",
+  "slug": "block-street",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xdb6ba5d510f114f9b2ea08bea7d30e32eee33411"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://blockstreet.money/"
+    ],
+    "twitter": [
+      "https://twitter.com/BlockSt_HQ"
+    ],
+    "message_board": [
+      "https://blockst-hq.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/BlockStreet_HQ",
+      "https://discord.gg/blockstreethq"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc"
+    ],
+    "technical_doc": [
+      "https://docs.blockstreet.money/docs/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/BlockStreet-finance"
+    ],
+    "announcement": [
+      "https://x.com/BlockSt_HQ"
+    ]
+  },
+  "added": "2026-03-03T03:20:34.000Z",
+  "supply": {
+    "circulating": 256783334,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

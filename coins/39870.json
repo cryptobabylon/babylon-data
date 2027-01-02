@@ -1,0 +1,59 @@
+{
+  "id": 39870,
+  "symbol": "CHIP",
+  "name": "USD.AI",
+  "slug": "usd-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Arbitrum Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arbitrum",
+      "address": "0x0C1c1C109FE34733fca54b82d7B46B75CFb71F6e"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e"
+    },
+    {
+      "chain": "Base",
+      "address": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e"
+    },
+    {
+      "chain": "Solana",
+      "address": "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://usd.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/USDai_Official"
+    ],
+    "explorer": [
+      "https://arbiscan.io/token/0x0C1c1C109FE34733fca54b82d7B46B75CFb71F6e",
+      "https://solscan.io/token/chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm",
+      "https://etherscan.io/token/0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+      "https://basescan.org/token/0x0C1c1C109FE34733fca54b82d7B46B75CFb71F6e"
+    ],
+    "technical_doc": [
+      "https://docs.usd.ai/"
+    ]
+  },
+  "added": "2026-04-16T10:28:18.000Z",
+  "supply": {
+    "circulating": 2000000000,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

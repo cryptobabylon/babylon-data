@@ -1,0 +1,55 @@
+{
+  "id": 42688,
+  "symbol": "XTEN",
+  "name": "Extended",
+  "slug": "extended",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Arc Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Arc",
+      "address": "0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f380x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://extended.exchange/"
+    ],
+    "twitter": [
+      "https://twitter.com/extendedapp"
+    ],
+    "chat": [
+      "https://t.me/extended_updates",
+      "https://discord.com/invite/extendedapp"
+    ],
+    "explorer": [
+      "https://explorer.arc.io/token/0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38"
+    ],
+    "technical_doc": [
+      "https://docs.extended.exchange/xten/overview"
+    ],
+    "source_code": [
+      "https://github.com/x10xchange"
+    ]
+  },
+  "added": "2026-10-27T09:16:35.000Z",
+  "supply": {
+    "circulating": 300000000,
+    "total": 996052213.377,
+    "max": 1000000000
+  }
+}

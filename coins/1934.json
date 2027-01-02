@@ -1,0 +1,62 @@
+{
+  "id": 1934,
+  "symbol": "LRC",
+  "name": "Loopring",
+  "slug": "loopring",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace",
+      "Web3"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xbbbbca6a901c926f240b89eacb641d8aec7aeafd"
+    },
+    {
+      "chain": "Solana",
+      "address": "HCTVFTzHL21a1dPzKxAUeWwqbE8QMUyvgChFDL4XYoi1"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://loopring.org"
+    ],
+    "twitter": [
+      "https://twitter.com/loopringorg"
+    ],
+    "message_board": [
+      "https://medium.com/loopring-protocol"
+    ],
+    "chat": [
+      "https://t.me/loopring_en",
+      "https://discord.gg/KkYccYp"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xbbbbca6a901c926f240b89eacb641d8aec7aeafd",
+      "https://solscan.io/token/HCTVFTzHL21a1dPzKxAUeWwqbE8QMUyvgChFDL4XYoi1",
+      "https://www.oklink.com/eth/token/0xbbbbca6a901c926f240b89eacb641d8aec7aeafd",
+      "https://explorer.solana.com/address/HCTVFTzHL21a1dPzKxAUeWwqbE8QMUyvgChFDL4XYoi1"
+    ],
+    "reddit": [
+      "https://reddit.com/r/loopringorg"
+    ],
+    "technical_doc": [
+      "https://github.com/Loopring/protocols/blob/master/packages/loopring_v3/DESIGN.md"
+    ],
+    "source_code": [
+      "https://github.com/loopring"
+    ]
+  },
+  "added": "2017-08-30T00:00:00.000Z",
+  "supply": {
+    "circulating": 1368406998.500595,
+    "total": 1373873397.4424574
+  }
+}

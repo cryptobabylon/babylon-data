@@ -1,0 +1,48 @@
+{
+  "id": 11840,
+  "symbol": "OP",
+  "name": "Optimism",
+  "slug": "optimism-ethereum",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Optimism Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Optimism",
+      "address": "0x4200000000000000000000000000000000000042"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.optimism.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/optimism"
+    ],
+    "message_board": [
+      "https://optimism.mirror.xyz/"
+    ],
+    "chat": [
+      "https://discord-gateway.optimism.io/"
+    ],
+    "explorer": [
+      "https://optimistic.etherscan.io/token/0x4200000000000000000000000000000000000042",
+      "https://www.oklink.com/optimism"
+    ],
+    "source_code": [
+      "https://github.com/ethereum-optimism/"
+    ],
+    "announcement": [
+      "https://app.optimism.io/announcement"
+    ]
+  },
+  "added": "2022-05-31T16:19:46.000Z",
+  "supply": {
+    "circulating": 2290771093,
+    "total": 4294967296,
+    "max": 4294967296
+  }
+}

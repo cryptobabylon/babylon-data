@@ -1,0 +1,41 @@
+{
+  "id": 34993,
+  "symbol": "SWARMS",
+  "name": "Swarms",
+  "slug": "swarms",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://swarms.world/"
+    ],
+    "twitter": [
+      "https://twitter.com/swarms_corp"
+    ],
+    "explorer": [
+      "https://solscan.io/token/74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+      "https://solscan.io/account/74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
+    ],
+    "source_code": [
+      "https://github.com/kyegomez/swarms"
+    ]
+  },
+  "added": "2025-01-02T14:14:00.000Z",
+  "supply": {
+    "circulating": 999984830,
+    "total": 999984830
+  }
+}

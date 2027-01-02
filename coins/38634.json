@@ -1,0 +1,55 @@
+{
+  "id": 38634,
+  "symbol": "CLO",
+  "name": "Yei Finance",
+  "slug": "clovis",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Sei Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x81D3A238b02827F62B9f390f947D36d4A5bf89D2"
+    },
+    {
+      "chain": "Sei v2",
+      "address": "0x81D3A238b02827F62B9f390f947D36d4A5bf89D2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.yei.finance/"
+    ],
+    "twitter": [
+      "https://twitter.com/YeiFinance"
+    ],
+    "message_board": [
+      "https://mirror.xyz/0x86fA5fd00219AB3Eb91e191B92095b535add4e04"
+    ],
+    "chat": [
+      "https://discord.com/invite/yei"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x81D3A238b02827F62B9f390f947D36d4A5bf89D2"
+    ],
+    "technical_doc": [
+      "https://docs.yei.finance/"
+    ],
+    "source_code": [
+      "https://github.com/Yei-Finance/core-contracts"
+    ],
+    "announcement": [
+      "https://x.com/YeiFinance/status/1978083750610444550"
+    ]
+  },
+  "added": "2025-10-09T09:38:39.000Z",
+  "supply": {
+    "circulating": 257909133.668302,
+    "total": 253448237.96694028,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 38701,
+  "symbol": "RLS",
+  "name": "Rayls",
+  "slug": "rayls",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Asset Management",
+      "Commodities"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xB5F7b021a78f470d31D762C1DDA05ea549904fbd"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x17ea10b6ae4fde59fdbf471bd28ab9710f508816"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://rayls.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/RaylsLabs"
+    ],
+    "message_board": [
+      "https://www.rayls.com/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/6THZ96357r",
+      "https://t.me/raylsblockchain"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xB5F7b021a78f470d31D762C1DDA05ea549904fbd",
+      "https://app.nansen.ai/token-god-mode?chain=ethereum&tab=transactions&tokenAddress=0xB5F7b021a78f470d31D762C1DDA05ea549904fbd",
+      "https://bscscan.com/token/0x17ea10b6ae4fde59fdbf471bd28ab9710f508816"
+    ],
+    "reddit": [
+      "https://reddit.com/r/Rayls/"
+    ],
+    "technical_doc": [
+      "https://www.rayls.com/litepaper"
+    ],
+    "source_code": [
+      "https://github.com/raylsnetwork"
+    ],
+    "announcement": [
+      "https://www.rayls.com/blog"
+    ]
+  },
+  "added": "2025-10-16T10:24:15.000Z",
+  "supply": {
+    "circulating": 2782166105.391173,
+    "total": 9919119410.11472,
+    "max": 10000000000
+  }
+}

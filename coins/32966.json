@@ -1,0 +1,47 @@
+{
+  "id": 32966,
+  "symbol": "CATI",
+  "name": "Catizen",
+  "slug": "catizen",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Toncoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "TON",
+      "address": "EQD-cvR0Nz6XAyRBvbhz-abTrRC6sI5tvHvvpeQraV9UAAD7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://catizen.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/CatizenAI"
+    ],
+    "message_board": [
+      "https://medium.com/catizen"
+    ],
+    "chat": [
+      "https://t.me/CatizenAnn"
+    ],
+    "explorer": [
+      "https://tonviewer.com/EQD-cvR0Nz6XAyRBvbhz-abTrRC6sI5tvHvvpeQraV9UAAD7"
+    ],
+    "technical_doc": [
+      "https://docs.catizen.ai/"
+    ]
+  },
+  "added": "2024-09-13T11:21:56.000Z",
+  "supply": {
+    "circulating": 565506932,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": 36195,
+  "symbol": "AGT",
+  "name": "Alaya Governance Token",
+  "slug": "alaya-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5dBde81fcE337FF4bcaaEe4Ca3466C00aeCaE274"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.aialaya.io/#/"
+    ],
+    "twitter": [
+      "https://twitter.com/Alaya_AI"
+    ],
+    "message_board": [
+      "https://medium.com/@alaya-ai"
+    ],
+    "chat": [
+      "https://t.me/Alaya_AI"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x5dBde81fcE337FF4bcaaEe4Ca3466C00aeCaE274"
+    ],
+    "technical_doc": [
+      "https://alaya-ai.gitbook.io/alaya-ai/technology"
+    ],
+    "source_code": [
+      "https://github.com/aialaya"
+    ],
+    "announcement": [
+      "https://x.com/Alaya_AI"
+    ]
+  },
+  "added": "2025-04-03T07:25:50.000Z",
+  "supply": {
+    "circulating": 3259912308.18,
+    "total": 5000000000,
+    "max": 5000000000
+  }
+}

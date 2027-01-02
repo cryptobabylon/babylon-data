@@ -1,0 +1,34 @@
+{
+  "id": 35537,
+  "symbol": "JELLYJELLY",
+  "name": "Jelly-My-Jelly",
+  "slug": "jelly-my-jelly",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.jellyjelly.com/"
+    ],
+    "explorer": [
+      "https://solscan.io/token/FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump"
+    ]
+  },
+  "added": "2025-01-30T08:23:28.000Z",
+  "supply": {
+    "circulating": 999999099,
+    "total": 999999099
+  }
+}

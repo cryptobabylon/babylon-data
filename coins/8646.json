@@ -1,0 +1,47 @@
+{
+  "id": 8646,
+  "symbol": "MINA",
+  "name": "Mina",
+  "slug": "mina",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ]
+  },
+  "urls": {
+    "website": [
+      "https://minaprotocol.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/MinaProtocol"
+    ],
+    "message_board": [
+      "https://minaprotocol.com/blog",
+      "https://medium.com/@minaprotocol"
+    ],
+    "chat": [
+      "https://discord.com/invite/Vexf4ED",
+      "http://bit.ly/MinaTelegram"
+    ],
+    "explorer": [
+      "https://minaexplorer.com/",
+      "https://minascan.io/",
+      "https://minataur.net/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/MinaProtocol"
+    ],
+    "technical_doc": [
+      "https://minaprotocol.com/docs"
+    ],
+    "source_code": [
+      "https://github.com/MinaProtocol/mina"
+    ]
+  },
+  "added": "2021-03-02T00:00:00.000Z",
+  "supply": {
+    "circulating": 1311502790.8400393,
+    "total": 1311502790.8400393
+  }
+}

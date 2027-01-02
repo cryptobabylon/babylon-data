@@ -1,0 +1,54 @@
+{
+  "id": 30746,
+  "symbol": "BB",
+  "name": "BounceBit",
+  "slug": "bouncebit",
+  "category": "coin",
+  "tags": {
+    "algorithm": [
+      "PoS"
+    ],
+    "platform": [
+      "Bitcoin Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xe0620aBeA429A66Ba69d9a0cdE9aB93dc15bB9c4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bouncebit.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/bouncebit"
+    ],
+    "message_board": [
+      "https://medium.com/@bouncebit"
+    ],
+    "chat": [
+      "https://discord.com/invite/bouncebit",
+      "https://t.me/bouncebit_io"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xe0620aBeA429A66Ba69d9a0cdE9aB93dc15bB9c4"
+    ],
+    "technical_doc": [
+      "https://docs.bouncebit.io/"
+    ],
+    "source_code": [
+      "https://github.com/BounceBit-Labs"
+    ],
+    "announcement": [
+      "https://x.com/bouncebit"
+    ]
+  },
+  "added": "2024-05-13T10:01:10.000Z",
+  "supply": {
+    "circulating": 1246479459,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

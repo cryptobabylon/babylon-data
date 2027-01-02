@@ -1,0 +1,60 @@
+{
+  "id": 38978,
+  "symbol": "IRYS",
+  "name": "Irys",
+  "slug": "irys",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Data Provenance",
+      "Filesharing",
+      "DePIN"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x50f41F589aFACa2EF41FDF590FE7b90cD26DEe64"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x91152B4Ef635403efBAe860edD0F8c321d7c035d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://irys.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/irys_xyz"
+    ],
+    "message_board": [
+      "https://irys.xyz/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/irys"
+    ],
+    "explorer": [
+      "https://explorer.irys.xyz",
+      "https://bscscan.com/token/0x91152B4Ef635403efBAe860edD0F8c321d7c035d"
+    ],
+    "technical_doc": [
+      "https://irys.xyz/assets/IrysWhitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Irys-xyz/irys"
+    ],
+    "announcement": [
+      "https://x.com/irys_xyz/status/1991840678955885034?s=20"
+    ]
+  },
+  "added": "2025-11-25T11:00:00.000Z",
+  "supply": {
+    "circulating": 2566813162,
+    "total": 10000000000
+  }
+}

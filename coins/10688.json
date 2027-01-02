@@ -1,0 +1,81 @@
+{
+  "id": 10688,
+  "symbol": "YGG",
+  "name": "Yield Guild Games",
+  "slug": "yield-guild-games",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Entertainment"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Harmony Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Ronin Ecosystem",
+      "Abstract Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x25f8087ead173b73d6e8b84329989a8eea16cf73"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x13Ab6739368a4e4abf24695bf52959224367391f"
+    },
+    {
+      "chain": "Solana",
+      "address": "EzZp7LRN1xwu3QsB2RJRrWwEGjJGsuWzuMCeQDB3NSPK"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x82617aA52dddf5Ed9Bb7B370ED777b3182A30fd1"
+    },
+    {
+      "chain": "Harmony",
+      "address": "0x63cf309500d8be0b9fdb8f1fb66c821236c0438c"
+    },
+    {
+      "chain": "Ronin",
+      "address": "0x1c306872bc82525d72bf3562e8f0aa3f8f26e857"
+    },
+    {
+      "chain": "Base",
+      "address": "0xaAC78d1219c08AecC8e37e03858FE885f5EF1799"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://yieldguild.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/YieldGuild"
+    ],
+    "chat": [
+      "https://discord.com/invite/ygg"
+    ],
+    "facebook": [
+      "https://www.facebook.com/yieldguildgames/"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x25f8087ead173b73d6e8b84329989a8eea16cf73",
+      "https://solscan.io/token/EzZp7LRN1xwu3QsB2RJRrWwEGjJGsuWzuMCeQDB3NSPK",
+      "https://etherscan.io/address/0x25f8087ead173b73d6e8b84329989a8eea16cf73"
+    ],
+    "technical_doc": [
+      "https://storage.googleapis.com/external_communication/YGG-GuildProtocol-ConceptPaper-2024Sept.pdf"
+    ]
+  },
+  "added": "2021-06-28T00:00:00.000Z",
+  "supply": {
+    "circulating": 935334500.0358427,
+    "total": 999716389.322777,
+    "max": 1000000000
+  }
+}

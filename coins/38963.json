@@ -1,0 +1,59 @@
+{
+  "id": 38963,
+  "symbol": "FIGHT",
+  "name": "FIGHT",
+  "slug": "fight-id",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Sports",
+      "Entertainment",
+      "Web3"
+    ],
+    "platform": [
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xB2D97C4ed2d0Ef452654F5CAB3da3735B5e6F3ab"
+    },
+    {
+      "chain": "Solana",
+      "address": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.fight.id",
+      "https://read.fight.foundation"
+    ],
+    "twitter": [
+      "https://twitter.com/JoinFightID"
+    ],
+    "chat": [
+      "https://t.me/fightfiofficial"
+    ],
+    "explorer": [
+      "https://solscan.io/token/8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "https://bscscan.com/token/0xB2D97C4ed2d0Ef452654F5CAB3da3735B5e6F3ab"
+    ],
+    "technical_doc": [
+      "https://read.fight.foundation"
+    ],
+    "source_code": [
+      "https://github.com/Fight-Foundation/"
+    ],
+    "announcement": [
+      "https://app.fight.id/"
+    ]
+  },
+  "added": "2025-11-18T08:07:37.000Z",
+  "supply": {
+    "circulating": 3034096877,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

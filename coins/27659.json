@@ -1,0 +1,58 @@
+{
+  "id": 27659,
+  "symbol": "MOG",
+  "name": "Mog Coin",
+  "slug": "mog-coin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xaaeE1A9723aaDB7afA2810263653A34bA2C21C7a"
+    },
+    {
+      "chain": "Base",
+      "address": "0x2Da56AcB9Ea78330f947bD57C54119Debda7AF71"
+    },
+    {
+      "chain": "Solana",
+      "address": "26VfKb7jjtdEdvfovoBijScoZmJbWWasFZkgfUD5w7cy"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1D0A4821FDEf156b0d051D08A166DE5DF2788Cf7"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.mogcoin.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/mogcoin"
+    ],
+    "chat": [
+      "https://t.me/mogcoinYUP"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xaaeE1A9723aaDB7afA2810263653A34bA2C21C7a",
+      "https://solscan.io/token/26VfKb7jjtdEdvfovoBijScoZmJbWWasFZkgfUD5w7cy",
+      "https://basescan.org/token/0x2Da56AcB9Ea78330f947bD57C54119Debda7AF71"
+    ]
+  },
+  "added": "2023-07-21T19:17:41.000Z",
+  "supply": {
+    "circulating": 390567526433216.7,
+    "total": 390567526433216.7,
+    "max": 420690000000000
+  }
+}

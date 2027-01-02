@@ -1,0 +1,59 @@
+{
+  "id": 33439,
+  "symbol": "LUMIA",
+  "name": "Lumia",
+  "slug": "lumia",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+      "Lumia Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xd9343a049d5dbd89cd19dc6bca8c48fb3a0a42a7"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x7F39BcdCa8E0E581c1d43aaa1cB862AA1c8C2047"
+    },
+    {
+      "chain": "Lumia",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://lumia.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/BuildOnLumia"
+    ],
+    "message_board": [
+      "https://blog.lumia.org/"
+    ],
+    "chat": [
+      "https://t.me/lumia_community"
+    ],
+    "explorer": [
+      "https://explorer.lumia.org/",
+      "https://etherscan.io/token/0xd9343a049d5dbd89cd19dc6bca8c48fb3a0a42a7",
+      "https://bscscan.com/token/0x7F39BcdCa8E0E581c1d43aaa1cB862AA1c8C2047"
+    ],
+    "technical_doc": [
+      "https://docs.lumia.org/"
+    ],
+    "announcement": [
+      "https://t.me/lumia_news"
+    ]
+  },
+  "added": "2024-10-17T03:48:13.000Z",
+  "supply": {
+    "circulating": 183676863.5812774,
+    "total": 238888888,
+    "max": 238888888
+  }
+}

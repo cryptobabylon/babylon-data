@@ -1,0 +1,41 @@
+{
+  "id": 3897,
+  "symbol": "OKB",
+  "name": "OKB",
+  "slug": "okb",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "X Layer Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "X Layer",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.okx.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/okx"
+    ],
+    "chat": [
+      "https://t.me/okexofficial_en"
+    ],
+    "explorer": [
+      "https://web3.okx.com/token/x-layer/0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    ],
+    "reddit": [
+      "https://reddit.com/r/okx"
+    ]
+  },
+  "added": "2019-04-30T00:00:00.000Z",
+  "supply": {
+    "circulating": 21000000,
+    "total": 21000000,
+    "max": 21000000
+  }
+}

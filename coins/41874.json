@@ -1,0 +1,48 @@
+{
+  "id": 41874,
+  "symbol": "CP",
+  "name": "Cluster Protocol",
+  "slug": "cluster-protocol",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Mantle Ecosystem"
+    ],
+    "industry": [
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Base",
+      "address": "0x001AAd84c21A5CD4d696C56d44866e9703c43F77"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x001AAd84c21A5CD4d696C56d44866e9703c43F77"
+    },
+    {
+      "chain": "Mantle",
+      "address": "0x001AAd84c21A5CD4d696C56d44866e9703c43F77"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.clusterprotocol.ai/"
+    ],
+    "twitter": [
+      "https://twitter.com/openprotocolfnd"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x001AAd84c21A5CD4d696C56d44866e9703c43F77"
+    ]
+  },
+  "added": "2026-08-27T03:27:30.000Z",
+  "supply": {
+    "circulating": 1446987251.5548859,
+    "total": 5000000000,
+    "max": 5000000000
+  }
+}

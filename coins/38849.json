@@ -1,0 +1,59 @@
+{
+  "id": 38849,
+  "symbol": "PIEVERSE",
+  "name": "Pieverse",
+  "slug": "pieverse",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Payments"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://pieverse.io"
+    ],
+    "twitter": [
+      "https://twitter.com/pieverse_io"
+    ],
+    "message_board": [
+      "https://medium.com/@pieverse"
+    ],
+    "chat": [
+      "https://t.me/pieversechat"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "https://etherscan.io/token/0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
+    ],
+    "technical_doc": [
+      "http://pieverse.io/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/Pieverse-Eng"
+    ],
+    "announcement": [
+      "https://medium.com/@pieverse"
+    ]
+  },
+  "added": "2025-10-31T01:31:02.000Z",
+  "supply": {
+    "circulating": 300352220,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

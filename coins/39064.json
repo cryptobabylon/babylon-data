@@ -1,0 +1,61 @@
+{
+  "id": 39064,
+  "symbol": "NIGHT",
+  "name": "Midnight",
+  "slug": "midnight-network",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Cardano Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Cardano",
+      "address": "0691b2fecca1ac4f53cb6dfb00b7013e561d1f34403b957cbb5af1fa4e49474854"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xfe930c2d63aed9b82fc4dbc801920dd2c1a3224f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://midnight.network/",
+      "https://midnight.foundation"
+    ],
+    "twitter": [
+      "https://twitter.com/MidnightNtwrk"
+    ],
+    "message_board": [
+      "https://midnight.network/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/midnightnetwork",
+      "https://t.me/Midnight_Network_Official"
+    ],
+    "explorer": [
+      "https://cardanoscan.io/token/0691b2fecca1ac4f53cb6dfb00b7013e561d1f34403b957cbb5af1fa4e49474854",
+      "https://bscscan.com/token/0xfe930c2d63aed9b82fc4dbc801920dd2c1a3224f"
+    ],
+    "reddit": [
+      "https://reddit.com/r/GDsihr5jfq"
+    ],
+    "technical_doc": [
+      "https://midnight.network/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/midnightntwrk"
+    ],
+    "announcement": [
+      "https://midnight.network/blog"
+    ]
+  },
+  "added": "2025-12-08T02:23:02.000Z",
+  "supply": {
+    "circulating": 16607399401,
+    "total": 24000000000,
+    "max": 24000000000
+  }
+}

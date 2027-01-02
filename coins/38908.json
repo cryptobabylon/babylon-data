@@ -1,0 +1,71 @@
+{
+  "id": 38908,
+  "symbol": "ALLO",
+  "name": "Allora",
+  "slug": "allora",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Cosmos",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x8408D45b61f5823298F19a09B53b7339c0280489"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xCCe5F304fD043d6A4E8cCB5376A4a4Fb583B98d5"
+    },
+    {
+      "chain": "Base",
+      "address": "0x032d86656Db142138AC97d2c5C4E3766E8c0482d"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.allora.network",
+      "https://explorer.allora.network/"
+    ],
+    "twitter": [
+      "https://twitter.com/alloranetwork"
+    ],
+    "message_board": [
+      "https://www.allora.network/blog"
+    ],
+    "chat": [
+      "https://discord.com/invite/allora",
+      "https://t.me/AlloraNetworkOfficial"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x8408D45b61f5823298F19a09B53b7339c0280489",
+      "https://etherscan.io/address/0x8408D45b61f5823298F19a09B53b7339c0280489",
+      "https://explorer.allora.network/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/AlloraNetwork"
+    ],
+    "technical_doc": [
+      "https://research.assets.allora.network/allora.0x10001.pdf"
+    ],
+    "source_code": [
+      "https://github.com/allora-network"
+    ],
+    "announcement": [
+      "https://www.binance.com/en/support/announcement/detail/ea6c4d237ad14eb38169221c01fbd992"
+    ]
+  },
+  "added": "2025-11-10T01:35:52.000Z",
+  "supply": {
+    "circulating": 200500000,
+    "total": 785499999,
+    "max": 1000000000
+  }
+}

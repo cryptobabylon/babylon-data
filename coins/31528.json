@@ -1,0 +1,50 @@
+{
+  "id": 31528,
+  "symbol": "DBR",
+  "name": "deBridge",
+  "slug": "debridge",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://debridge.finance/",
+      "https://debridge.foundation/"
+    ],
+    "twitter": [
+      "https://twitter.com/deBridge"
+    ],
+    "message_board": [
+      "https://debridge.com/learn/blog/"
+    ],
+    "chat": [
+      "https://discord.com/invite/debridge",
+      "https://www.linkedin.com/company/debridge-finance/"
+    ],
+    "explorer": [
+      "https://solscan.io/token/DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+      "https://app.debridge.com/orders"
+    ],
+    "technical_doc": [
+      "https://docs.debridge.com"
+    ],
+    "source_code": [
+      "https://github.com/debridge-finance"
+    ]
+  },
+  "added": "2024-10-17T14:03:31.000Z",
+  "supply": {
+    "circulating": 1924684519,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

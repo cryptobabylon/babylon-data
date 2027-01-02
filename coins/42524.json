@@ -1,0 +1,49 @@
+{
+  "id": 42524,
+  "symbol": "DNA",
+  "name": "NeoSoul",
+  "slug": "neosoul",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xA991F61940095AEA0724ef54077223B048c5CF7b"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://neosoul.ai/",
+      "https://dune.com/neosoul"
+    ],
+    "twitter": [
+      "https://twitter.com/NeoSoulAI"
+    ],
+    "message_board": [
+      "https://medium.com/@NeoSoul_AI"
+    ],
+    "chat": [
+      "https://discord.gg/neosoul",
+      "https://t.me/neosoulAI"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xA991F61940095AEA0724ef54077223B048c5CF7b"
+    ],
+    "technical_doc": [
+      "https://neosoul.ai/assets/WhitePaper-B1iKuTvm.pdf"
+    ],
+    "source_code": [
+      "https://github.com/NeoSoul-AI"
+    ]
+  },
+  "added": "2026-10-09T07:24:03.000Z",
+  "supply": {
+    "circulating": 90000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

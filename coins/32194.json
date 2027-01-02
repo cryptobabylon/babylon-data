@@ -1,0 +1,59 @@
+{
+  "id": 32194,
+  "symbol": "STO",
+  "name": "StakeStone",
+  "slug": "stakestone",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x1D88713b483A8E45cfF0e5CD7c2e15E5Fab4534d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xdAf1695c41327b61B9b9965Ac6A5843A3198cf07"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://stakestone.io/",
+      "https://app.stakestone.io/u/eth/stake"
+    ],
+    "twitter": [
+      "https://twitter.com/Stake_Stone"
+    ],
+    "message_board": [
+      "https://medium.com/@Stake_Stone_"
+    ],
+    "chat": [
+      "https://t.me/+afYqz2KG_YNlNzNl",
+      "https://discord.com/invite/cswURCh8Nx"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x1D88713b483A8E45cfF0e5CD7c2e15E5Fab4534d",
+      "https://bscscan.com/token/0xdAf1695c41327b61B9b9965Ac6A5843A3198cf07",
+      "https://etherscan.io/address/0x1D88713b483A8E45cfF0e5CD7c2e15E5Fab4534d"
+    ],
+    "technical_doc": [
+      "https://static.stakestone.io/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/stakestone/"
+    ],
+    "announcement": [
+      "https://x.com/Stake_Stone/status/1894714594230460681"
+    ]
+  },
+  "added": "2024-07-15T10:13:52.000Z",
+  "supply": {
+    "circulating": 225333333,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

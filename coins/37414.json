@@ -1,0 +1,67 @@
+{
+  "id": 37414,
+  "symbol": "ESPORTS",
+  "name": "Yooldo",
+  "slug": "yooldo",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming",
+      "Mobile",
+      "Web3"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Linea Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xF39e4b21c84e737Df08e2C3b32541d856f508E48"
+    },
+    {
+      "chain": "Linea",
+      "address": "0x49A0C2366936b115d6877438175EE4b97D6dAb7C"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.yooldo.gg/"
+    ],
+    "twitter": [
+      "https://twitter.com/Yooldo_Games"
+    ],
+    "message_board": [
+      "https://medium.com/cyber-galz"
+    ],
+    "chat": [
+      "https://discord.com/invite/yooldo-esports"
+    ],
+    "facebook": [
+      "https://www.facebook.com/."
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xF39e4b21c84e737Df08e2C3b32541d856f508E48",
+      "https://lineascan.build/address/0x49A0C2366936b115d6877438175EE4b97D6dAb7C"
+    ],
+    "reddit": [
+      "https://reddit.com/r/."
+    ],
+    "technical_doc": [
+      "https://cyber-galz.gitbook.io/yooldo-whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/catze-labs"
+    ],
+    "announcement": [
+      "https://x.com/Yooldo_Games"
+    ]
+  },
+  "added": "2025-07-18T07:57:28.000Z",
+  "supply": {
+    "circulating": 899989849.7999991,
+    "total": 899999019.7999991,
+    "max": 900000000
+  }
+}

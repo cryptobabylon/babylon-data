@@ -1,0 +1,44 @@
+{
+  "id": 14806,
+  "symbol": "PEOPLE",
+  "name": "ConstitutionDAO",
+  "slug": "constitutiondao",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x7a58c0be72be218b41c608b7fe7c5bb630736c71"
+    },
+    {
+      "chain": "Solana",
+      "address": "CobcsUrt3p91FwvULYKorQejgsm5HoQdv5T8RUZ6PnLA"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.constitutiondao.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/constitutiondao"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x7a58c0be72be218b41c608b7fe7c5bb630736c71",
+      "https://solscan.io/token/CobcsUrt3p91FwvULYKorQejgsm5HoQdv5T8RUZ6PnLA",
+      "https://explorer.solana.com/address/CobcsUrt3p91FwvULYKorQejgsm5HoQdv5T8RUZ6PnLA"
+    ]
+  },
+  "added": "2021-11-19T03:12:15.000Z",
+  "supply": {
+    "circulating": 5060137334.7,
+    "total": 5060137334.7
+  }
+}

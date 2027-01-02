@@ -1,0 +1,49 @@
+{
+  "id": 23635,
+  "symbol": "FORM",
+  "name": "Four",
+  "slug": "binaryx-new",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Binance Chain",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://official.four.meme/"
+    ],
+    "twitter": [
+      "https://twitter.com/Four_FORM_"
+    ],
+    "message_board": [
+      "https://four-form.medium.com/"
+    ],
+    "chat": [
+      "https://t.me/binaryxGlobal"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284",
+      "https://bscscan.com/address/0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284"
+    ],
+    "announcement": [
+      "https://four-form.medium.com/"
+    ]
+  },
+  "added": "2023-02-22T12:30:00.000Z",
+  "supply": {
+    "circulating": 381867255.144574,
+    "total": 572301922.0959299,
+    "max": 580000000
+  }
+}

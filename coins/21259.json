@@ -1,0 +1,62 @@
+{
+  "id": 21259,
+  "symbol": "ZETA",
+  "name": "ZetaChain",
+  "slug": "zetachain",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK"
+    },
+    {
+      "chain": "Ethereum",
+      "address": "0xf091867ec603a6628ed83d274e835539d82e9cc8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://zetachain.com",
+      "https://labs.zetachain.com/en"
+    ],
+    "twitter": [
+      "https://twitter.com/zetachain"
+    ],
+    "message_board": [
+      "https://www.zetachain.com/blog",
+      "https://www.zetachain.com/docs/"
+    ],
+    "chat": [
+      "https://discord.gg/zetalabs",
+      "https://t.me/zetachainofficial"
+    ],
+    "explorer": [
+      "https://solscan.io/token/BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK#holders",
+      "https://ethplorer.io/address/0xf091867ec603a6628ed83d274e835539d82e9cc8",
+      "https://etherscan.io/token/0xf091867ec603a6628ed83d274e835539d82e9cc8"
+    ],
+    "reddit": [
+      "https://reddit.com/r/zetablockchain"
+    ],
+    "technical_doc": [
+      "https://www.zetachain.com/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/zeta-chain"
+    ],
+    "announcement": [
+      "https://www.zetachain.com/blog/zeta-is-live-on-solana"
+    ]
+  },
+  "added": "2022-08-05T02:45:23.000Z",
+  "supply": {
+    "circulating": 1801625000,
+    "total": 2100000000,
+    "max": 2100000000
+  }
+}

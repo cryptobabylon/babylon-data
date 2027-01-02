@@ -1,0 +1,68 @@
+{
+  "id": 52,
+  "symbol": "XRP",
+  "name": "XRP",
+  "slug": "xrp",
+  "category": "coin",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Enterprise Solutions"
+    ],
+    "platform": [
+      "XRP Ecosystem",
+      "Solana Ecosystem",
+      "Klaytn Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "XRP Ledger",
+      "address": "xrp"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe"
+    },
+    {
+      "chain": "Solana",
+      "address": "6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2"
+    },
+    {
+      "chain": "KAIA",
+      "address": "0x9eaefb09fe4aabfbe6b1ca316a3c36afc83a393f"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://xrpl.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Ripple"
+    ],
+    "message_board": [
+      "http://www.xrpchat.com/"
+    ],
+    "explorer": [
+      "https://livenet.xrpl.org/",
+      "https://bithomp.com/explorer/",
+      "https://xrpscan.com/",
+      "https://blockchair.com/ripple"
+    ],
+    "reddit": [
+      "https://reddit.com/r/ripple"
+    ],
+    "technical_doc": [
+      "https://ripple.com/files/ripple_consensus_whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/ripple/rippled"
+    ]
+  },
+  "added": "2013-08-04T00:00:00.000Z",
+  "supply": {
+    "circulating": 63746614746,
+    "total": 99985531706,
+    "max": 100000000000
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": 39841,
+  "symbol": "GENIUS",
+  "name": "Genius Terminal",
+  "slug": "genius-terminal",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x1F12B85aAC097E43Aa1555b2881E98a51090e9A6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.tradegenius.com/home"
+    ],
+    "twitter": [
+      "https://twitter.com/GeniusTerminal"
+    ],
+    "chat": [
+      "https://t.me/geniusverification"
+    ],
+    "explorer": [
+      "https://bscscan.com/address/0x1f12b85aac097e43aa1555b2881e98a51090e9a6"
+    ],
+    "technical_doc": [
+      "https://docs.tradegenius.com/"
+    ],
+    "announcement": [
+      "https://x.com/yzilabs/status/2011076096457130108"
+    ]
+  },
+  "added": "2026-04-07T07:20:12.000Z",
+  "supply": {
+    "circulating": 335377059,
+    "total": 953973324.288,
+    "max": 1000000000
+  }
+}

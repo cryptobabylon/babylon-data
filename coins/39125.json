@@ -1,0 +1,43 @@
+{
+  "id": 39125,
+  "symbol": "LIT",
+  "name": "Lighter",
+  "slug": "lighter",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://lighter.xyz/",
+      "https://app.lighter.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/Lighter_xyz"
+    ],
+    "chat": [
+      "https://t.me/lighterxyz_official",
+      "https://discord.com/invite/lighterxyz"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+    ],
+    "technical_doc": [
+      "https://assets.lighter.xyz/whitepaper.pdf"
+    ]
+  },
+  "added": "2025-12-30T06:45:00.000Z",
+  "supply": {
+    "circulating": 250000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

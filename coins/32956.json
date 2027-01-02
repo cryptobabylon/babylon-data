@@ -1,0 +1,45 @@
+{
+  "id": 32956,
+  "symbol": "GRASS",
+  "name": "Grass",
+  "slug": "grass",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data",
+      "DePIN"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.getgrass.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/getgrass_io"
+    ],
+    "chat": [
+      "https://discord.gg/getgrass"
+    ],
+    "explorer": [
+      "https://solscan.io/token/Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+      "https://solana.fm/address/Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
+    ],
+    "technical_doc": [
+      "https://grass-foundation.gitbook.io/grass-docs"
+    ]
+  },
+  "added": "2024-10-28T05:31:00.000Z",
+  "supply": {
+    "circulating": 243905091,
+    "total": 1000000000
+  }
+}

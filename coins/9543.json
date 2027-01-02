@@ -1,0 +1,85 @@
+{
+  "id": 9543,
+  "symbol": "BICO",
+  "name": "Biconomy",
+  "slug": "biconomy",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Arbitrum Ecosystem",
+      "BNB Chain Ecosystem",
+      "Optimism Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xF17e65822b568B3903685a7c9F496CF7656Cc6C2"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x06250a4962558F0F3E69FC07F4c67BB9c9eAc739"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0x91c89A94567980f0e9723b487b0beD586eE96aa7"
+    },
+    {
+      "chain": "Avalanche C-Chain",
+      "address": "0xB2a51E38893F153A5e40AF94958fe782a170a552"
+    },
+    {
+      "chain": "Optimism",
+      "address": "0xd6909e9e702024eb93312b989ee46794c0fb1c9d"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0xa68Ec98D7ca870cF1Dd0b00EBbb7c4bF60A8e74d"
+    },
+    {
+      "chain": "Base",
+      "address": "0xf5Dbaa3DFC5e81405c7306039fB037a3DCD57Ce2"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://biconomy.io"
+    ],
+    "twitter": [
+      "https://twitter.com/biconomy"
+    ],
+    "message_board": [
+      "https://blog.biconomy.io/"
+    ],
+    "chat": [
+      "https://discord.gg/biconomy",
+      "https://t.me/+jG-IDPrMvxYxMWVl"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xf17e65822b568b3903685a7c9f496cf7656cc6c2",
+      "https://www.oklink.com/eth/token/0xf17e65822b568b3903685a7c9f496cf7656cc6c2"
+    ],
+    "reddit": [
+      "https://reddit.com/r/biconomy"
+    ],
+    "technical_doc": [
+      "https://docs.biconomy.io"
+    ],
+    "source_code": [
+      "https://github.com/bcnmy"
+    ],
+    "announcement": [
+      "https://www.binance.com/en/support/announcement/detail/2bd41061311e4ae287ec3e21db9a1fcf"
+    ]
+  },
+  "added": "2021-12-01T10:12:17.000Z",
+  "supply": {
+    "circulating": 1000000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

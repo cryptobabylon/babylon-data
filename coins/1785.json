@@ -1,0 +1,49 @@
+{
+  "id": 1785,
+  "symbol": "GAS",
+  "name": "Gas",
+  "slug": "gas",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Medium of Exchange",
+      "Payments"
+    ],
+    "platform": [
+      "Neo Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Neo",
+      "address": "0xdE41591ED1f8ED1484aC2CD8ca0876428de60EfF"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://neo.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/Neo_Blockchain"
+    ],
+    "chat": [
+      "https://t.me/NEO_EN",
+      "https://discord.com/invite/neosmarteconomy"
+    ],
+    "explorer": [
+      "https://xexplorer.neo.org/address/0xdE41591ED1f8ED1484aC2CD8ca0876428de60EfF",
+      "https://dora.coz.io/",
+      "https://explorer.onegate.space/homepage",
+      "https://neo3.neotube.io/",
+      "https://neoxscan.ngd.network/"
+    ],
+    "technical_doc": [
+      "http://docs.neo.org/en-us/"
+    ]
+  },
+  "added": "2017-07-06T00:00:00.000Z",
+  "supply": {
+    "circulating": 64992331,
+    "total": 64992331
+  }
+}

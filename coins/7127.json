@@ -1,0 +1,51 @@
+{
+  "id": 7127,
+  "symbol": "VELO",
+  "name": "Velo",
+  "slug": "velo",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Stellar Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xf486ad071f3bee968384d2e39e2d8af0fcf6fd46"
+    },
+    {
+      "chain": "Stellar",
+      "address": "VELO-GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://velo.org/"
+    ],
+    "twitter": [
+      "https://twitter.com/veloprotocol"
+    ],
+    "chat": [
+      "https://telegram.me/veloprotocol",
+      "https://www.linkedin.com/company/velolabs/"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0xf486ad071f3bee968384d2e39e2d8af0fcf6fd46",
+      "https://stellar.expert/explorer/public/search?term=GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M"
+    ],
+    "technical_doc": [
+      "https://velo.org/doc/Velo_Whitepaper_EN.pdf"
+    ],
+    "announcement": [
+      "https://medium.com/@VeloProtocol"
+    ]
+  },
+  "added": "2020-09-21T00:00:00.000Z",
+  "supply": {
+    "circulating": 17563876115,
+    "total": 23999804349,
+    "max": 24000000000
+  }
+}

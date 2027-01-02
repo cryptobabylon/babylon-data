@@ -1,0 +1,44 @@
+{
+  "id": 7978,
+  "symbol": "FIDA",
+  "name": "Bonfida",
+  "slug": "bonfida-sns",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://bonfida.org"
+    ],
+    "twitter": [
+      "https://twitter.com/Bonfida"
+    ],
+    "message_board": [
+      "https://bonfida.org/blog"
+    ],
+    "explorer": [
+      "https://solscan.io/token/EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp",
+      "https://explorer.solana.com/address/EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp"
+    ],
+    "technical_doc": [
+      "https://www.bonfida.org/white-paper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/Bonfida/"
+    ]
+  },
+  "added": "2020-12-14T00:00:00.000Z",
+  "supply": {
+    "circulating": 990910813.705268,
+    "total": 990910813.705268
+  }
+}

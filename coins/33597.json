@@ -1,0 +1,41 @@
+{
+  "id": 33597,
+  "symbol": "FARTCOIN",
+  "name": "Fartcoin",
+  "slug": "fartcoin",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Memes"
+    ],
+    "platform": [
+      "Solana Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Solana",
+      "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://fart.dev/"
+    ],
+    "twitter": [
+      "https://twitter.com/FartCoinOfSOL"
+    ],
+    "chat": [
+      "https://t.me/fart"
+    ],
+    "explorer": [
+      "https://solscan.io/token/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
+    ]
+  },
+  "added": "2024-10-23T17:42:55.000Z",
+  "supply": {
+    "circulating": 999998256,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

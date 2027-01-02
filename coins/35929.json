@@ -1,0 +1,60 @@
+{
+  "id": 35929,
+  "symbol": "DOLO",
+  "name": "Dolomite",
+  "slug": "dolomite",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "Arbitrum Ecosystem",
+      "Berachain Ecosystem",
+      "Bera Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654"
+    },
+    {
+      "chain": "Arbitrum",
+      "address": "0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654"
+    },
+    {
+      "chain": "Bera Chain",
+      "address": "0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://dolomite.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/Dolomite_io"
+    ],
+    "message_board": [
+      "https://medium.com/dolomite-official"
+    ],
+    "chat": [
+      "https://discord.gg/uDRzrB2YgP",
+      "https://t.me/dolomite_official"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654",
+      "https://berascan.com/token/0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654"
+    ],
+    "technical_doc": [
+      "https://docs.dolomite.io"
+    ],
+    "source_code": [
+      "https://github.com/dolomite-exchange"
+    ]
+  },
+  "added": "2025-03-04T01:36:48.000Z",
+  "supply": {
+    "circulating": 441621967,
+    "total": 998851995.6451048,
+    "max": 1000000000
+  }
+}

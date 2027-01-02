@@ -1,0 +1,60 @@
+{
+  "id": 39071,
+  "symbol": "CYS",
+  "name": "Cysic",
+  "slug": "cysic",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x0C69199C1562233640e0Db5Ce2c399A88eB507C7"
+    },
+    {
+      "chain": "Base",
+      "address": "0x19e8d59ff3D7A31289e0Dc04Db48d43b02c7ffa6"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://cysic.xyz"
+    ],
+    "twitter": [
+      "https://twitter.com/cysic_xyz"
+    ],
+    "message_board": [
+      "https://medium.com/@cysic",
+      "https://cysic.xyz/academy"
+    ],
+    "chat": [
+      "https://discord.com/invite/cysic",
+      "https://t.me/Cysic_Korea_Official",
+      "https://t.me/CysicHQ"
+    ],
+    "explorer": [
+      "https://explorer.cysic.xyz/",
+      "https://bscscan.com/token/0x0C69199C1562233640e0Db5Ce2c399A88eB507C7",
+      "https://basescan.org/token/0x19e8d59ff3D7A31289e0Dc04Db48d43b02c7ffa6"
+    ],
+    "technical_doc": [
+      "https://hackmd.io/@Cysic/H1XlGr0jle"
+    ],
+    "source_code": [
+      "https://github.com/cysic-tech"
+    ],
+    "announcement": [
+      "https://github.com/cysic-tech"
+    ]
+  },
+  "added": "2025-12-08T10:31:59.000Z",
+  "supply": {
+    "circulating": 160800000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

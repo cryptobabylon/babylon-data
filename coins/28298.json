@@ -1,0 +1,72 @@
+{
+  "id": 28298,
+  "symbol": "BEAM",
+  "name": "Beam",
+  "slug": "onbeam",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Gaming"
+    ],
+    "platform": [
+      "Ethereum Ecosystem",
+      "Binance Chain",
+      "BNB Chain Ecosystem",
+      "Base Ecosystem",
+      "Beam Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE"
+    },
+    {
+      "chain": "Base",
+      "address": "0x2a66d51407b84b82b5aff3dec4d49f72cbcd322a"
+    },
+    {
+      "chain": "Beam",
+      "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.onbeam.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/BeamFDN"
+    ],
+    "message_board": [
+      "https://medium.com/@onbeam"
+    ],
+    "chat": [
+      "https://t.me/buildonbeam",
+      "https://discord.com/invite/beamgamers"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE",
+      "https://bscscan.com/token/0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE",
+      "https://www.okx.com/web3/explorer/eth/token/0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE"
+    ],
+    "technical_doc": [
+      "https://docs.onbeam.com/"
+    ],
+    "source_code": [
+      "https://github.com/BuildOnBeam/beam-subnet"
+    ],
+    "announcement": [
+      "https://t.me/buildonbeam_news"
+    ]
+  },
+  "added": "2021-10-29T04:07:32.000Z",
+  "supply": {
+    "circulating": 57485935307,
+    "total": 58470184687,
+    "max": 58470184687
+  }
+}

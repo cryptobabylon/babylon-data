@@ -1,0 +1,60 @@
+{
+  "id": 40092,
+  "symbol": "O",
+  "name": "o1.exchange",
+  "slug": "o1-exchange",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "BNB Chain Ecosystem",
+      "Base Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x500A02a20B0B0A3F3efCCFc0559543F5743bd1C4"
+    },
+    {
+      "chain": "Base",
+      "address": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2"
+    },
+    {
+      "chain": "Robinhood Chain",
+      "address": "0x500A02a20B0B0A3F3efCCFc0559543F5743bd1C4"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://o1.exchange/"
+    ],
+    "twitter": [
+      "https://twitter.com/o1_exchange"
+    ],
+    "message_board": [
+      "https://insights.o1.exchange/"
+    ],
+    "chat": [
+      "https://discord.com/invite/o1exchange",
+      "https://www.linkedin.com/company/o1exchange"
+    ],
+    "explorer": [
+      "https://basescan.org/token/0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2"
+    ],
+    "technical_doc": [
+      "https://docs.o1.exchange/introduction"
+    ],
+    "source_code": [
+      "https://github.com/o1exchange/"
+    ],
+    "announcement": [
+      "https://x.com/o1_exchange/status/2064824230823477498?s=20"
+    ]
+  },
+  "added": "2026-06-15T10:15:31.000Z",
+  "supply": {
+    "circulating": 160000000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

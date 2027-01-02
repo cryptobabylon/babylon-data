@@ -1,0 +1,53 @@
+{
+  "id": 1214,
+  "symbol": "LSK",
+  "name": "Lisk",
+  "slug": "lisk",
+  "category": "coin",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "HyperEVM Ecosystem"
+    ],
+    "industry": [
+      "DePIN"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6033F7f88332B8db6ad452B7C6D5bB643990aE3f"
+    },
+    {
+      "chain": "Base",
+      "address": "0xac485391EB2d7D88253a7F1eF18C37f4242D1A24"
+    },
+    {
+      "chain": "HyperEVM",
+      "address": "0x502c7b9a06b509532f969eb4d2419af52d762bf8"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://lisk.com"
+    ],
+    "twitter": [
+      "https://twitter.com/Lisk"
+    ],
+    "message_board": [
+      "https://lisk.com/blog"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6033F7f88332B8db6ad452B7C6D5bB643990aE3f"
+    ],
+    "announcement": [
+      "https://lisk.com/blog/posts/introducing-the-new-lisk/"
+    ]
+  },
+  "added": "2016-04-06T00:00:00.000Z",
+  "supply": {
+    "circulating": 193433971.34324488,
+    "total": 294770639,
+    "max": 294770639
+  }
+}

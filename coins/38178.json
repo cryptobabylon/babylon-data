@@ -1,0 +1,52 @@
+{
+  "id": 38178,
+  "symbol": "TRUTH",
+  "name": "Swarm Network",
+  "slug": "swarm-network-ai",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Media",
+      "AI & Big Data"
+    ],
+    "platform": [
+      "Sui Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Sui Network",
+      "address": "0x0a48f85a3905cfa49a652bdb074d9e9fabad27892d54afaa5c9e0adeb7ac3cdf::swarm_network_token::SWARM_NETWORK_TOKEN"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://swarmnetwork.ai",
+      "https://rollup.news"
+    ],
+    "twitter": [
+      "https://twitter.com/GetSwarmed"
+    ],
+    "message_board": [
+      "https://swarmnetwork.ai/blog"
+    ],
+    "chat": [
+      "https://t.me/getswarmed"
+    ],
+    "explorer": [
+      "https://suivision.xyz/coin/0x0a48f85a3905cfa49a652bdb074d9e9fabad27892d54afaa5c9e0adeb7ac3cdf::swarm_network_token::SWARM_NETWORK_TOKEN"
+    ],
+    "technical_doc": [
+      "https://gitbook.swarmnetwork.ai"
+    ],
+    "announcement": [
+      "https://t.me/SwarmNews"
+    ]
+  },
+  "added": "2025-08-25T06:06:23.000Z",
+  "supply": {
+    "circulating": 2085305300,
+    "total": 10000000000,
+    "max": 10000000000
+  }
+}

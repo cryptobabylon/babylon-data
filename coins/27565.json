@@ -1,0 +1,50 @@
+{
+  "id": 27565,
+  "symbol": "ARKM",
+  "name": "Arkham",
+  "slug": "arkham",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "Marketplace",
+      "AI & Big Data",
+      "Research"
+    ],
+    "platform": [
+      "Ethereum Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0x6e2a43be0b1d33b726f0ca3b8de60b3482b8b050"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://arkm.com/"
+    ],
+    "twitter": [
+      "https://twitter.com/arkham"
+    ],
+    "chat": [
+      "https://discord.com/invite/arkham"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x6e2a43be0b1d33b726f0ca3b8de60b3482b8b050",
+      "https://intel.arkm.com/explorer/token/arkham"
+    ],
+    "technical_doc": [
+      "https://info.arkm.com/whitepaper"
+    ],
+    "announcement": [
+      "https://t.me/arkhamintelligence"
+    ]
+  },
+  "added": "2023-07-18T00:20:00.000Z",
+  "supply": {
+    "circulating": 225100000,
+    "total": 1000000000,
+    "max": 1000000000
+  }
+}

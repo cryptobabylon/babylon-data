@@ -1,0 +1,58 @@
+{
+  "id": 4120,
+  "symbol": "PROM",
+  "name": "Prom",
+  "slug": "prom",
+  "category": "token",
+  "tags": {
+    "platform": [
+      "Ethereum Ecosystem",
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xfc82bb4ba86045af6f327323a46e80412b91b27d"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xaf53d56ff99f1322515e54fdde93ff8b3b7dafd5"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://prom.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/prom_io"
+    ],
+    "message_board": [
+      "https://prom.io/blog",
+      "https://www.linkedin.com/company/prom-io/"
+    ],
+    "chat": [
+      "https://t.me/prom_io"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0xfc82bb4ba86045af6f327323a46e80412b91b27d",
+      "https://ethplorer.io/address/0xfc82bb4ba86045af6f327323a46e80412b91b27d",
+      "https://bscscan.com/token/0xaf53d56ff99f1322515e54fdde93ff8b3b7dafd5"
+    ],
+    "technical_doc": [
+      "https://prom.io/whitepaper.pdf"
+    ],
+    "source_code": [
+      "https://github.com/prom-io"
+    ],
+    "announcement": [
+      "https://t.me/prom_ann"
+    ]
+  },
+  "added": "2019-07-17T00:00:00.000Z",
+  "supply": {
+    "circulating": 18250000,
+    "total": 19250000,
+    "max": 19250000
+  }
+}

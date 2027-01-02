@@ -1,0 +1,58 @@
+{
+  "id": 41773,
+  "symbol": "KII",
+  "name": "KiiChain",
+  "slug": "kiichain",
+  "category": "coin",
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xEEC6574eAbBa52bac3f0277F2cD5Ac7e67197886"
+    },
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886"
+    },
+    {
+      "chain": "Polygon",
+      "address": "0xEEC6574eAbBa52bac3f0277F2cD5Ac7e67197886"
+    },
+    {
+      "chain": "Base",
+      "address": "0x3EBA6644819546C44Eb3e7c3A92f034f921dcA80"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://kiichain.io/"
+    ],
+    "twitter": [
+      "https://twitter.com/kiichainio"
+    ],
+    "message_board": [
+      "https://medium.com/@kiichain"
+    ],
+    "chat": [
+      "https://discord.com/invite/kiichain"
+    ],
+    "explorer": [
+      "https://blockscout.kiichain.io/",
+      "https://etherscan.io/token/0xEEC6574eAbBa52bac3f0277F2cD5Ac7e67197886",
+      "https://polygonscan.com/token/0xEEC6574eAbBa52bac3f0277F2cD5Ac7e67197886",
+      "https://basescan.org/token/0x3EBA6644819546C44Eb3e7c3A92f034f921dcA80",
+      "https://bscscan.com/token/0xeec6574eabba52bac3f0277f2cd5ac7e67197886"
+    ],
+    "technical_doc": [
+      "https://docs.kiiglobal.io/docs/learn/kiichain/whitepaper"
+    ],
+    "source_code": [
+      "https://github.com/KiiChain/Kiichain"
+    ]
+  },
+  "added": "2026-08-14T13:00:00.000Z",
+  "supply": {
+    "circulating": 312450000,
+    "total": 1800000000,
+    "max": 1800000000
+  }
+}

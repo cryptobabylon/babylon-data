@@ -1,0 +1,43 @@
+{
+  "id": 34958,
+  "symbol": "TAG",
+  "name": "Tagger",
+  "slug": "tagger",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ],
+    "platform": [
+      "BNB Chain Ecosystem"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "BNB Smart Chain (BEP20)",
+      "address": "0x208bf3e7da9639f1eaefa2de78c23396b0682025"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.tagger.pro"
+    ],
+    "twitter": [
+      "https://twitter.com/TaggerAI"
+    ],
+    "chat": [
+      "https://t.me/Tagger_DATA"
+    ],
+    "explorer": [
+      "https://bscscan.com/token/0x208bf3e7da9639f1eaefa2de78c23396b0682025"
+    ],
+    "technical_doc": [
+      "https://tagger.gitbook.io/tagger-documentation"
+    ]
+  },
+  "added": "2024-12-31T03:48:26.000Z",
+  "supply": {
+    "circulating": 108404572594,
+    "total": 405380800000
+  }
+}

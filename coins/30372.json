@@ -1,0 +1,53 @@
+{
+  "id": 30372,
+  "symbol": "SAGA",
+  "name": "Saga",
+  "slug": "saga",
+  "category": "token",
+  "tags": {
+    "industry": [
+      "AI & Big Data"
+    ]
+  },
+  "contracts": [
+    {
+      "chain": "Ethereum",
+      "address": "0xf42fcffc27a5b8d0afec45659407b82f9f32fa98"
+    },
+    {
+      "chain": "SagaEVM",
+      "address": "0xa19377761fed745723b90993988e04d641c2cffe"
+    }
+  ],
+  "urls": {
+    "website": [
+      "https://www.saga.xyz/"
+    ],
+    "twitter": [
+      "https://twitter.com/Sagaxyz__"
+    ],
+    "message_board": [
+      "https://medium.com/sagaxyz"
+    ],
+    "chat": [
+      "https://discord.com/invite/UCRsTy82Ub"
+    ],
+    "explorer": [
+      "https://www.mintscan.io/saga"
+    ],
+    "technical_doc": [
+      "https://sagaxyz.cdn.prismic.io/sagaxyz/08e727f2-88a2-4c95-ad17-b0b9579d2b69_saga-litepaper-march-2022.pdf"
+    ],
+    "source_code": [
+      "https://github.com/sagaxyz/ssc"
+    ],
+    "announcement": [
+      "https://x.com/Sagaxyz__"
+    ]
+  },
+  "added": "2024-04-04T06:12:54.000Z",
+  "supply": {
+    "circulating": 465112792,
+    "total": 1115377512
+  }
+}
